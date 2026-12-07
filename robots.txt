@@ -101,7 +101,5 @@ Allow: /
 User-agent: FacebookBot
 Allow: /
 
-# Sitemap & LLMs Knowledge Discovery for GEO
+# Sitemap Discovery (LLMs knowledge files are linked via HTML <link rel="alternate"> and /llms.txt)
 Sitemap: https://k2j.net/sitemap.xml
-LLMs-Txt: https://k2j.net/llms.txt
-LLMs-Full-Txt: https://k2j.net/llms-full.txt
