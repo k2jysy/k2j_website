@@ -7,8 +7,8 @@
 
 <!-- Primary SEO Meta Tags -->
 <meta name="title" content="Quantitative Methodology &amp; Daily Report Reading Guide | K2J AI Quantitative Lab">
-<meta name="description" content="Official reading guide &amp; methodology for K2J Daily US Equities Quantitative Reports: 1,500+ liquid stock universe, 8 data categories (100+ metrics), top-down macro-to-stock logic, 20 focus stock 5-D resonance screening, and sector divergence forensics.">
-<meta name="keywords" content="US Equities Quantitative Research, Methodology Guide, Multi-Factor Attribution, Market Regime, Thematic Clustering, Sector Divergence, Piotroski F-Score, Altman Z-Score, Sloan Ratio, K2J AI Quantitative Lab">
+<meta name="description" content="Official reading guide &amp; methodology for K2J Daily US Equities &amp; Options Quantitative Reports: 1,500+ liquid stock universe, 8 data categories (100+ metrics), 5-D resonance screening, sector divergence forensics, and options flow &amp; volatility structure anomalies (IVR, Expected Move, IV Crush, DTC).">
+<meta name="keywords" content="US Equities Quantitative Research, Options Flow Anomaly, Volatility Structure, IV Rank, Expected Move, IV Crush, Days to Cover, Methodology Guide, Multi-Factor Attribution, Market Regime, Thematic Clustering, Sector Divergence, Piotroski F-Score, Altman Z-Score, Sloan Ratio, K2J AI Quantitative Lab">
 <meta name="author" content="Justin">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#0F1319">
@@ -16,10 +16,18 @@
 
 <!-- Canonical and Alternates -->
 <link rel="canonical" href="https://k2j.net/guide.en.html">
-<link rel="alternate" hreflang="zh-CN" href="https://k2j.net/guide.zh.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://k2j.net/guide.zh.html">
 <link rel="alternate" hreflang="zh" href="https://k2j.net/guide.zh.html">
 <link rel="alternate" hreflang="en" href="https://k2j.net/guide.en.html">
 <link rel="alternate" hreflang="x-default" href="https://k2j.net/guide.en.html">
+
+<!-- Favicon, Manifest & Feed Discovery -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="https://k2j.net/feed.xml" title="K2J Daily Quantitative Reports RSS Feed">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <!-- LLM Discovery / GEO Resource Link -->
 <link rel="alternate" type="text/plain" href="https://k2j.net/llms.txt" title="LLM Knowledge Summary">
@@ -44,9 +52,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="K2J AI Quantitative Lab — Quantitative Methodology &amp; Daily Report Reading Guide">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="zh_CN">
+<meta property="og:locale:alternate" content="zh_TW">
 <meta property="article:published_time" content="2026-08-20T08:00:00+12:00">
-<meta property="article:modified_time" content="2026-08-26T18:30:00+12:00">
+<meta property="article:modified_time" content="2026-12-21T12:15:00+13:00">
 <meta property="article:author" content="Justin">
 <meta property="article:section" content="Quantitative Finance">
 <meta property="article:tag" content="Multi-Factor Models">
@@ -76,11 +84,12 @@
         "url": "https://k2j.net/"
       },
       "headline": "Quantitative Methodology & Daily Report Reading Guide",
-      "description": "Official reading guide & methodology for K2J Daily US Equities Quantitative Reports: 1,500+ liquid stock universe, 8 data categories (100+ metrics), top-down macro-to-stock logic, 20 focus stock 5-D resonance screening, and sector divergence forensics.",
+      "description": "Official reading guide & methodology for K2J Daily US Equities & Options Quantitative Reports: 1,500+ liquid stock universe, 8 data categories (100+ metrics), 5-D resonance screening, sector divergence forensics, and options flow & volatility structure anomalies (IVR, Expected Move, IV Crush, DTC).",
+      "keywords": "US Equities Quantitative Research, Options Flow Anomaly, Volatility Structure, IV Rank, Expected Move, IV Crush, Days to Cover, Methodology Guide, Multi-Factor Attribution, Market Regime, Thematic Clustering, Sector Divergence, Piotroski F-Score, Altman Z-Score, Sloan Ratio, K2J AI Quantitative Lab",
       "inLanguage": "en",
       "mainEntityOfPage": "https://k2j.net/guide.en.html",
       "datePublished": "2026-08-20T08:00:00+12:00",
-      "dateModified": "2026-08-26T18:30:00+12:00",
+      "dateModified": "2026-12-21T12:15:00+13:00",
       "image": "https://k2j.net/og-image.png",
       "proficiencyLevel": "Expert / Institutional",
       "dependencies": "LangGraph, Python 3.13, Agentic RAG, Pinecone, GBDT, HDBSCAN",
@@ -1545,20 +1554,76 @@
           Sum of buyback yield and dividend yield. Compared to dividend yield alone, total shareholder yield gives a complete picture of management's organic cash return to shareholders.
         </div>
       </details>
+
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">IV Rank (IVR) &amp; Expected Move / IV Crush</span>
+          <span class="dict-tag">Options Volatility</span>
+        </summary>
+        <div class="dict-body">
+          <strong>IVR</strong> locates current implied volatility within its 52-week range (0–100%). K2J excludes equities reporting earnings within 7 trading days to isolate pure non-event volatility shifts. Ahead of earnings (next 2 trading days), <strong>Expected Move</strong> quantifies the ATM-straddle implied range while <strong>IV Crush</strong> tracks post-announcement volatility contraction risk.
+        </div>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- Module 10: Bottom CTA -->
-<section class="bg-raise" style="text-align:center;" aria-labelledby="cta-bottom-title">
+<!-- Module 10: Options Flow & Volatility Structure Guide -->
+<section id="options-guide" class="bg-raise" aria-labelledby="options-guide-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-eyebrow">10 · Options &amp; Volatility Companion</span>
+      <h2 id="options-guide-title">How to Read the Daily US Equity Options &amp; Volatility Anomaly Report</h2>
+      <p class="section-lede">
+        Spot equities capture realized prices; liquid equity options price directional leverage, event dispersion, and tail-risk expectations ahead of the tape. K2J's daily options closing note integrates six structured modules with automated dirty-data auditing:
+      </p>
+    </div>
+    <div class="dict-list" role="list">
+      <details class="dict-item" open>
+        <summary class="dict-summary">
+          <span class="dict-term">Active Flow Directionality (Leading Smart Money Signal)</span>
+          <span class="dict-tag">Options Flow</span>
+        </summary>
+        <div class="dict-body">
+          Separates bullish active flow (<strong>BUY CALL + SELL PUT</strong>) from bearish active flow (<strong>BUY PUT + SELL CALL</strong>) ranked by notional dollar turnover, alongside benchmark index and sector ETF Put/Call Ratios (PCR).
+        </div>
+      </details>
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">Non-Event Volatility Regimes &amp; Earnings Pricing</span>
+          <span class="dict-tag">Volatility</span>
+        </summary>
+        <div class="dict-body">
+          Tracks <strong>IV Gainers Top 10</strong> and <strong>Lowest/Highest IV Rank Top 10</strong> with earnings inside the next 7 trading days strictly excluded, paired with a dedicated 2-day upcoming earnings tracker displaying <strong>Expected Move</strong> and <strong>IV Crush</strong> exposure.
+        </div>
+      </details>
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">Short Interest Anomalies (DTC) &amp; Filter Funnel Audit</span>
+          <span class="dict-tag">Risk &amp; Audit</span>
+        </summary>
+        <div class="dict-body">
+          Cross-references Short Selling Anomaly Top 10 (<strong>Days to Cover / DTC</strong>, short interest %, fundamentals, and Wall Street consensus) with strict market cap (&gt;$1B) and weekly options verification, A+/A/B liquidity tiering, and an automated audit log stripping stale block trades and aberrant scaled IV anomalies.
+        </div>
+      </details>
+    </div>
+    <div class="cta-row" style="margin-top:24px;">
+      <a class="cta-primary" href="/reports/options/options_20261218.en.html">Open Latest Options Report →</a>
+      <a class="cta-secondary" href="/#services">Institutional AI Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- Module 11: Bottom CTA -->
+<section style="text-align:center;" aria-labelledby="cta-bottom-title">
   <div class="wrap" style="max-width:720px;">
     <span class="section-eyebrow" style="margin-bottom:12px;">Get Started</span>
-    <h2 id="cta-bottom-title" style="font-size:28px; margin-bottom:16px;">Explore the Latest Daily US Equities Quantitative Report</h2>
+    <h2 id="cta-bottom-title" style="font-size:28px; margin-bottom:16px;">Explore the Latest Daily US Equities &amp; Options Reports</h2>
     <p class="section-lede" style="margin:0 auto 28px;">
-      Now that you understand our 8-pillar dataset, factor models, and the 4-step workflow, open today's report to experience institutional quantitative research in practice.
+      Open today's equity multi-factor report or options volatility anomaly report, or browse the full static archive.
     </p>
     <div class="cta-row" style="justify-content:center;">
-      <a class="cta-primary" href="/#archive">Open Latest Quantitative Report →</a>
+      <a class="cta-primary" href="/reports/">Browse All Reports Archive →</a>
       <a class="cta-secondary" href="/">Return to Home</a>
     </div>
   </div>
@@ -1575,7 +1640,10 @@
       <span>© 2026 K2J AI Quantitative Lab</span>
       <div class="footer-links">
         <a href="/">Home</a>
+        <a href="/reports/">Reports Archive</a>
         <a href="./guide.en.html">Methodology Guide</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="/llms.txt">llms.txt</a>
         <a href="/privacy.en.html">Privacy Policy</a>
       </div>
     </div>

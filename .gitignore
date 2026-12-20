@@ -1,0 +1,28 @@
+# macOS 系统杂项文件
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows 缩略图缓存
+Thumbs.db
+Desktop.ini
+
+# IDE 与编辑器配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+
+# 临时文件与日志
+*.tmp
+*.log

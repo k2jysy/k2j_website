@@ -7,8 +7,8 @@
 
 <!-- Primary SEO Meta Tags -->
 <meta name="title" content="量化投研方法論與研報導讀指南 | K2J AI Quantitative Lab">
-<meta name="description" content="K2J 美股每日多因子量化研報導讀指南：全景拆解 1,500+ 只高流動性核心標的的 8 大維度 100+ 項底層數據體系、「宏觀→板塊→個股」自上而下分析邏輯、13F/SEC 監管申報與聰明錢追蹤、20 支焦點股票 5 維共振遴選機制與「板塊逆勢背離」量化破案。">
-<meta name="keywords" content="美股量化, 投研方法論, 研報導讀, 13F機構持倉, SEC申報, 聰明錢追蹤, 多因子歸因, 宏觀體制, 主題聚類, 板塊逆勢背離, Piotroski, Altman Z, Sloan Ratio, K2J AI Quantitative Lab">
+<meta name="description" content="K2J 美股每日多因子量化與期權異動研報導讀指南：全景拆解 1,500+ 隻高流動性核心標的的 8 大維度 100+ 項底層數據體系、「宏觀→板塊→個股」分析邏輯、13F/SEC 聰明錢追蹤、20 隻焦點股票 5 維共振遴選，以及期權異動與波動率結構異常（IVR、Expected Move、IV Crush、DTC）。">
+<meta name="keywords" content="美股量化, 期權異動, 波動率結構, IV Rank, Expected Move, IV Crush, DTC, 投研方法論, 研報導讀, 13F機構持倉, SEC申報, 聰明錢追蹤, 多因子歸因, 宏觀體制, 主題聚類, 板塊逆勢背離, Piotroski, Altman Z, Sloan Ratio, K2J AI Quantitative Lab">
 <meta name="author" content="Justin">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="theme-color" content="#0F1319">
@@ -20,6 +20,14 @@
 <link rel="alternate" hreflang="zh" href="https://k2j.net/guide.zh.html">
 <link rel="alternate" hreflang="en" href="https://k2j.net/guide.en.html">
 <link rel="alternate" hreflang="x-default" href="https://k2j.net/guide.en.html">
+
+<!-- Favicon, Manifest & Feed Discovery -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="alternate" type="application/rss+xml" href="https://k2j.net/feed.xml" title="K2J Daily Quantitative Reports RSS Feed">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <!-- LLM Discovery / GEO Resource Link -->
 <link rel="alternate" type="text/plain" href="https://k2j.net/llms.txt" title="LLM Knowledge Summary">
@@ -46,7 +54,7 @@
 <meta property="og:locale" content="zh_TW">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="article:published_time" content="2026-08-20T08:00:00+12:00">
-<meta property="article:modified_time" content="2026-08-26T18:30:00+12:00">
+<meta property="article:modified_time" content="2026-12-21T12:15:00+13:00">
 <meta property="article:author" content="Justin">
 <meta property="article:section" content="Quantitative Finance">
 <meta property="article:tag" content="Multi-Factor Models">
@@ -76,11 +84,12 @@
         "url": "https://k2j.net/"
       },
       "headline": "量化投研方法論與研報導讀指南",
-      "description": "K2J 美股每日多因子量化研報導讀指南：全景拆解 1,500+ 只高流動性核心標的的 8 大維度 100+ 項底層數據體系、「宏觀→板塊→個股」自上而下分析邏輯、13F/SEC 監管申報與聰明錢追蹤、20 支焦點股票 5 維共振遴選機制與「板塊逆勢背離」量化破案。",
+      "description": "K2J 美股每日多因子量化與期權異動研報導讀指南：全景拆解 1,500+ 隻高流動性核心標的的 8 大維度 100+ 項底層數據體系、「宏觀→板塊→個股」分析邏輯、13F/SEC 聰明錢追蹤、20 隻焦點股票 5 維共振遴選，以及期權異動與波動率結構異常（IVR、Expected Move、IV Crush、DTC）。",
+      "keywords": "美股量化, 期權異動, 波動率結構, IV Rank, Expected Move, IV Crush, DTC, 投研方法論, 研報導讀, 13F機構持倉, SEC申報, 聰明錢追蹤, 多因子歸因, 宏觀體制, 主題聚類, 板塊逆勢背離, Piotroski, Altman Z, Sloan Ratio, K2J AI Quantitative Lab",
       "inLanguage": "zh-Hant",
       "mainEntityOfPage": "https://k2j.net/guide.zh.html",
       "datePublished": "2026-08-20T08:00:00+12:00",
-      "dateModified": "2026-08-26T18:30:00+12:00",
+      "dateModified": "2026-12-21T12:15:00+13:00",
       "image": "https://k2j.net/og-image.png",
       "proficiencyLevel": "Expert / Institutional",
       "dependencies": "LangGraph, Python 3.13, Agentic RAG, Pinecone, GBDT, HDBSCAN",
@@ -1411,7 +1420,7 @@
           <span class="case-type">🔴 空頭破位殺跌 · 財務排雷預警</span>
           <h3>破位新低 + 資金加速出逃</h3>
           <p>
-            電子科技光模塊賽道。單邊破位殺跌，盤中較開盤 -7.8%，CMF 資金流加速爲負，多週期技術指標全面破位，模型提示警惕流動性失速與接飛刀風險。
+            電子科技光模組賽道。單邊破位殺跌，盤中較開盤 -7.8%，CMF 資金流加速爲負，多週期技術指標全面破位，模型提示警惕流動性失速與接飛刀風險。
           </p>
         </div>
         <div class="case-metrics">
@@ -1547,20 +1556,76 @@
           股票回購收益率 (Buyback Yield) 與現金股息率 (Dividend Yield) 的加總。相比單一股息率，股東綜合回報率更真實地反映了成熟企業通過自由現金流回饋股東的資本配置綜合實力。
         </div>
       </details>
+
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">IV Rank (IVR) 與財報 Expected Move / IV Crush</span>
+          <span class="dict-tag">期權波動率</span>
+        </summary>
+        <div class="dict-body">
+          <strong>IVR</strong> 度量當前隱含波動率處於過去 52 週區間的相對分位（0–100%）。K2J 排行會自動排除未來 7 個交易日內有財報的標的，以還原純粹的非事件型波動率切換。對於未來 2 個交易日的財報股，<strong>Expected Move</strong> 反映平值跨式期權定價的預期波動幅度，<strong>IV Crush</strong> 則追蹤財報落地後的隱波回落風險。
+        </div>
+      </details>
     </div>
   </div>
 </section>
 
-<!-- Module 10: Bottom CTA -->
-<section class="bg-raise" style="text-align:center;" aria-labelledby="cta-bottom-title">
+<!-- Module 10: 期權異動與波動率結構導讀 -->
+<section id="options-guide" class="bg-raise" aria-labelledby="options-guide-title">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="section-eyebrow">10 · 期權異動與波動率導讀</span>
+      <h2 id="options-guide-title">如何閱讀每日美股期權異動與波動率異常研報</h2>
+      <p class="section-lede">
+        現貨反映已實現價格，而高流動性期權市場往往提前定價方向性槓桿、事件分歧與尾部風險。K2J 每日美股期權收盤研報透過 6 大結構化模組與自動化髒值審計，與現貨多因子日報形成跨市場共振：
+      </p>
+    </div>
+    <div class="dict-list" role="list">
+      <details class="dict-item" open>
+        <summary class="dict-summary">
+          <span class="dict-term">主動期權大單方向性（領先價格發現信號）</span>
+          <span class="dict-tag">期權流向</span>
+        </summary>
+        <div class="dict-body">
+          按大單美元成交額排行，明確拆解主動多頭資金（<strong>BUY CALL + SELL PUT</strong>）與主動空頭資金（<strong>BUY PUT + SELL CALL</strong>），並輔以基準指數與重點板塊 ETF 的全鏈多空比（PCR）。
+        </div>
+      </details>
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">純 IV 波動率體制與財報定價監控</span>
+          <span class="dict-tag">波動率結構</span>
+        </summary>
+        <div class="dict-body">
+          同步追蹤排除未來 7 個交易日財報干擾的 <strong>IV 上漲 Top 10</strong> 與 <strong>IV Rank 最低/最高 Top 10</strong>；另設未來 2 個交易日財報專區，量化 <strong>Expected Move</strong> 與 <strong>IV Crush</strong> 風險。
+        </div>
+      </details>
+      <details class="dict-item">
+        <summary class="dict-summary">
+          <span class="dict-term">做空異動（DTC）與數據過濾審計漏斗</span>
+          <span class="dict-tag">風控審計</span>
+        </summary>
+        <div class="dict-body">
+          結合做空異動 Top 10（<strong>空頭回補天數 DTC</strong>、做空比例、基本面與華爾街評級），並強制執行市值 &gt;$1B 與週期權雙重校驗、A+/A/B 流動性分級，以及自動化髒值審計（剔除非當日歷史大單與縮放異常 IV）。
+        </div>
+      </details>
+    </div>
+    <div class="cta-row" style="margin-top:24px;">
+      <a class="cta-primary" href="/reports/options/options_20261218.zh.html">打開最新期權異動研報 →</a>
+      <a class="cta-secondary" href="/#services">瞭解機構級 AI 服務</a>
+    </div>
+  </div>
+</section>
+
+<!-- Module 11: Bottom CTA -->
+<section style="text-align:center;" aria-labelledby="cta-bottom-title">
   <div class="wrap" style="max-width:720px;">
     <span class="section-eyebrow" style="margin-bottom:12px;">立即體驗</span>
-    <h2 id="cta-bottom-title" style="font-size:28px; margin-bottom:16px;">開始閱讀最新的美股量化多因子日報</h2>
+    <h2 id="cta-bottom-title" style="font-size:28px; margin-bottom:16px;">探索最新美股多因子與期權異動日報</h2>
     <p class="section-lede" style="margin:0 auto 28px;">
-      現在您已經掌握了 K2J 的底層數據底座、量化分析邏輯與 4 步閱讀法，點擊下方按鈕，直接打開最新一期報告開始實戰體驗。
+      立即打開最新一期現貨多因子或期權波動率異常研報，或前往完整靜態歸檔頁面瀏覽全部歷史期刊。
     </p>
     <div class="cta-row" style="justify-content:center;">
-      <a class="cta-primary" href="/#archive">打開最新美股量化研報 →</a>
+      <a class="cta-primary" href="/reports/">瀏覽全部研報總覽 →</a>
       <a class="cta-secondary" href="/">返回實驗室首頁</a>
     </div>
   </div>
@@ -1577,7 +1642,10 @@
       <span>© 2026 K2J AI Quantitative Lab</span>
       <div class="footer-links">
         <a href="/">首頁</a>
+        <a href="/reports/">研報總覽</a>
         <a href="./guide.zh.html">研報導讀指南</a>
+        <a href="/feed.xml">RSS</a>
+        <a href="/llms.txt">llms.txt</a>
         <a href="/privacy.zh.html">隱私政策</a>
       </div>
     </div>

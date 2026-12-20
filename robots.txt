@@ -10,6 +10,9 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+User-agent: BingPreview
+Allow: /
+
 User-agent: Baiduspider
 Allow: /
 
@@ -22,13 +25,16 @@ Allow: /
 User-agent: DuckDuckBot
 Allow: /
 
+User-agent: KagiBot
+Allow: /
+
 User-agent: Sogou web spider
 Allow: /
 
 User-agent: 360Spider
 Allow: /
 
-# Generative Engine Optimization (GEO) & AI Search Crawlers
+# Generative Engine Optimization (GEO) & AI Search / Retrieval Crawlers
 User-agent: GPTBot
 Allow: /
 
@@ -44,13 +50,22 @@ Allow: /
 User-agent: Claude-Web
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: Google-Extended
+Allow: /
+
+User-agent: Google-CloudVertexBot
 Allow: /
 
 User-agent: Applebot-Extended
@@ -63,6 +78,9 @@ User-agent: deepseek-ai
 Allow: /
 
 User-agent: MistralAI
+Allow: /
+
+User-agent: MistralAI-User
 Allow: /
 
 User-agent: GrokBot
@@ -86,6 +104,9 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+User-agent: Meta-ExternalFetcher
+Allow: /
+
 User-agent: Bytespider
 Allow: /
 
@@ -101,5 +122,9 @@ Allow: /
 User-agent: FacebookBot
 Allow: /
 
-# Sitemap Discovery (LLMs knowledge files are linked via HTML <link rel="alternate"> and /llms.txt)
+# Discovery Resources
+# RSS 2.0 Feed: https://k2j.net/feed.xml
+# LLMs Summary: https://k2j.net/llms.txt
+# LLMs Full KB: https://k2j.net/llms-full.txt
+# Static Archive Hub: https://k2j.net/reports/
 Sitemap: https://k2j.net/sitemap.xml

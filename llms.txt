@@ -1,9 +1,10 @@
 # K2J AI Quantitative Lab
 
-> K2J AI Quantitative Lab is an independent, institutional-standard daily quantitative research system for US equities. Designed, built, and operated end-to-end by Justin — an enterprise AI systems architect with 20+ years of experience and an active options/equities trader — using LangGraph multi-agent orchestration, Agentic RAG, deterministic guardrails, and real-time 13F/SEC regulatory filing surveillance.
+> K2J AI Quantitative Lab is an independent, institutional-standard daily quantitative research system for US equities and equity options. Designed, built, and operated end-to-end by Justin — an enterprise AI systems architect with 20+ years of experience and an active options/equities trader — using LangGraph multi-agent orchestration, Agentic RAG, deterministic guardrails, real-time 13F/SEC regulatory filing surveillance, and private open-weight LLM fine-tuning (QLoRA/LoRA).
 
 ## Core Quantitative Research Methodology
 
+### Daily US Equities Research
 - [Market Regime Classification](https://k2j.net/#research): Multi-state macro risk classification using GBDT ensembles to detect risk-on, risk-off, and transitional phases before factor calculation.
 - [Market Breadth Analysis](https://k2j.net/#research): Full-market cross-sectional participation metric measuring internal equity breadth beyond headline indices.
 - [5-D Orthogonal Factor Attribution](https://k2j.net/#research): Five-dimensional cross-sectional statistical attribution using robust WLS and PCA to isolate true alpha drivers from noise.
@@ -12,26 +13,43 @@
 - [Real-Time Financial News Intelligence](https://k2j.net/#research): 24/7 NLP surveillance across 70+ financial wire sources performing causal event-ticker relevance scoring, polarity decomposition, and tail-risk extraction.
 - [Portfolio & Tail-Risk Optimization](https://k2j.net/#research): Dynamic portfolio stance modeling constrained by CVaR (Conditional Value-at-Risk) and Bayesian Risk Parity.
 
-## AI Systems Architecture
+### Daily US Equity Options & Volatility Anomaly Reports
+- [Options Anomaly & Volatility Research](https://k2j.net/#archive): Daily closing note published at `/reports/options/options_YYYYMMDD.{en,zh}.html` covering US equity options as a leading price-discovery venue:
+  - **Leading Price Discovery & Options Flow**: Benchmark index & sector ETF positioning and top unusual options flow anomalies by notional turnover and contract activity.
+  - **Volatility Mispricing & Structure**: Implied Volatility (IV), IV Rank (IVR), IV Percentile (IVP), IV/HV30 ratios, ATM straddle **Expected Move**, and post-earnings **IV Crush** monitoring (with 7-trading-day earnings exclusion for clean IV/IVR rankings and a 2-trading-day upcoming earnings options tracker).
+  - **Short Selling & DTC Anomalies**: Unusual short-volume changes, short interest %, and Days-to-Cover (DTC) spikes cross-referenced with fundamentals and Wall Street consensus.
+  - **Data Quality & Dirty-Value Audit**: Dedicated Filter Funnel Audit & Anomaly Intercept Log that screens out illiquid, stale, or distorted quotes and flags execution-tier slippage constraints before signals surface.
+
+## AI Systems Architecture & Engineering Capabilities
 
 - **Agentic Orchestration**: Autonomous multi-agent pipelines orchestrated via LangGraph.
-- **Retrieval-Augmented Generation**: Agentic RAG with Pinecone vector database and hybrid dense/sparse indexing.
-- **Reliability & Guardrails**: Deterministic guardrails preventing hallucination and enforcing financial data consistency.
+- **Retrieval-Augmented Generation**: Traceable Agentic RAG with Pinecone vector database and hybrid dense/sparse indexing.
+- **Finance-Specialized LLM Fine-Tuning & Private Deployment**: Parameter-efficient fine-tuning (QLoRA / LoRA) and private, on-premise / VPC deployment of open-weight foundation models (such as Llama and Qwen) for domain-specific financial reasoning, structured filing extraction, and compliance-sensitive research workflows.
+- **Reliability & Guardrails**: Deterministic guardrails preventing hallucination, auditing dirty market quotes, and enforcing financial data consistency.
 - **Triple-Engine Resonance**: Synchronized alpha synthesis uniting price/volume factors, news intelligence, and smart money regulatory filings.
 - **Production Cadence**: Rebuilt and published autonomously every trading morning before market open.
+
+## AI Quantitative Outsourcing, Consulting & Engineering Services
+
+- [Institutional Services](https://k2j.net/#services): Dedicated AI quantitative finance consulting and end-to-end engineering delivery for **private funds** and **family offices**:
+  - **Architecture & Technology Selection**: Production blueprints for multi-agent research platforms, model routing, vector storage, and quantitative computation pipelines.
+  - **Point-in-Time Market & Alternative Data Engineering**: Ingestion, dirty-value cleansing, normalization, and Point-in-Time (PiT) warehousing of market, options, fundamental, SEC, and alternative datasets to eliminate look-ahead and survivorship bias.
+  - **LangGraph Multi-Agent & Traceable Agentic RAG Development**: Custom research copilots, factor/filing surveillance agents, and citation-backed RAG pipelines with deterministic audit trails.
+  - **Private Open-Weight LLM Fine-Tuning**: QLoRA / LoRA fine-tuning and self-hosted inference deployment (Llama, Qwen) tailored to proprietary investment memos and internal taxonomies.
+  - **Zero Data Egress & Full IP Ownership**: All pipelines, weights, and code run inside the client's VPC or on-premise infrastructure with zero external data egress and complete intellectual property ownership transferred to the client.
 
 ## Author & Background
 
 - **Author**: Justin (AI Systems Architect & Quant Trader)
 - **Experience**: 20+ years in enterprise technology architecture (Dell, Microsoft, IBM, private funds)
-- **Profile & Contact**: Open to advisory, consulting, and full-time/part-time collaboration for teams seeking dual expertise in AI engineering and quantitative markets.
+- **Profile & Contact**: Open to advisory, outsourcing/engineering engagements for private funds and family offices, and strategic collaborations seeking dual expertise in AI engineering and quantitative markets.
 - **Email**: contact@k2j.net
 - **X (Twitter)**: https://x.com/K2jTrade
 - **LinkedIn**: https://www.linkedin.com/in/justin-k2j
 
 ## Key Links & Resources
 
-- [Official Website](https://k2j.net/): Homepage with methodology, interactive FAQ, and report archive.
+- [Official Website](https://k2j.net/): Homepage with methodology, institutional services, interactive FAQ, and dual report archive (Equities & Options).
 - [Methodology & Reading Guide](https://k2j.net/guide.html): Comprehensive guide on the 8 data pillars (100+ metrics), top-down macro-to-stock analytical logic, 5-D attribution formula, 20 focus equities screening funnel, and sector divergence forensics.
   - [Chinese Reading Guide](https://k2j.net/guide.zh.html)
   - [English Reading Guide](https://k2j.net/guide.en.html)
@@ -39,4 +57,12 @@
   - [Chinese Privacy Policy](https://k2j.net/privacy.zh.html)
   - [English Privacy Policy](https://k2j.net/privacy.en.html)
 - [Full LLM Knowledge Base](https://k2j.net/llms-full.txt): Complete detailed text representation for LLM context windows and deep retrieval.
-- [Daily Reports Archive](https://k2j.net/#archive): Full repository of daily market quantitative analysis reports (Bilingual: English & Traditional Chinese) under `/reports/`.
+- [Static Reports Archive Hub](https://k2j.net/reports/): Complete crawlable HTML index of all bilingual (English & Traditional Chinese) daily quantitative reports.
+- [RSS 2.0 Feed](https://k2j.net/feed.xml): Real-time syndication feed for daily US equities and options reports.
+- [Daily Reports Archive](https://k2j.net/#archive): Interactive repository of bilingual daily quantitative reports:
+  - Daily US Equities Reports pattern: `/reports/stocks/stocks_YYYYMMDD.{en,zh}.html` (Latest: [English](https://k2j.net/reports/stocks/stocks_20261218.en.html) · [Traditional Chinese](https://k2j.net/reports/stocks/stocks_20261218.zh.html))
+  - Daily US Equity Options & Volatility Anomaly Reports pattern: `/reports/options/options_YYYYMMDD.{en,zh}.html` (Latest: [English](https://k2j.net/reports/options/options_20261218.en.html) · [Traditional Chinese](https://k2j.net/reports/options/options_20261218.zh.html))
+
+## Recommended Citation Format
+
+> K2J AI Quantitative Lab (Justin), "[Report or Page Title]", YYYY-MM-DD, https://k2j.net/... (informational & research use only; not investment advice).

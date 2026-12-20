@@ -1,0 +1,512 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>K2J AI Quantitative Lab — Daily US Equities &amp; Options Reports</title>
+    <link>https://k2j.net/</link>
+    <description>Daily US equities multi-factor resonance reports and options flow &amp; volatility structure anomaly reports (English &amp; Traditional Chinese), plus institutional AI research engineering for private funds and family offices.</description>
+    <language>en-us</language>
+    <lastBuildDate>Mon, 21 Dec 2026 12:15:00 +0000</lastBuildDate>
+    <atom:link href="https://k2j.net/feed.xml" rel="self" type="application/rss+xml" />
+    <image>
+      <url>https://k2j.net/og-image.png</url>
+      <title>K2J AI Quantitative Lab</title>
+      <link>https://k2j.net/</link>
+    </image>
+    <item>
+      <title>US Equity Options &amp; Volatility Anomaly Report (2026-12-18 ET)</title>
+      <link>https://k2j.net/reports/options/options_20261218.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/options/options_20261218.en.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
+      <category>US Equity Options</category>
+      <description>Daily US equity options flow &amp; volatility structure anomaly report for 2026-12-18 ET: benchmark index &amp; sector ETF positioning, unusual options flow Top 10, IV gainers &amp; IV Rank extremes (excluding next 7 trading days earnings), upcoming 2-day earnings Expected Move &amp; IV Crush, and short selling DTC anomalies with automated dirty-data auditing.</description>
+    </item>
+    <item>
+      <title>美股期權異動與波動率異常研報 (2026-12-18 ET)</title>
+      <link>https://k2j.net/reports/options/options_20261218.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/options/options_20261218.zh.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:30:00 +0000</pubDate>
+      <category>US Equity Options</category>
+      <description>K2J 美股期權異動與波動率結構異常日報（2026-12-18 美東）：涵蓋股指與重點板塊 ETF 基準概覽、期權大單異動排行 Top 10、IV 上漲與 IV Rank 極值 Top 10（排除未來 7 交易日財報）、未來 2 交易日財報 Expected Move 與 IV Crush、做空異動 DTC Top 10 及自動化髒值攔截審計。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-18)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261218.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261218.en.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 18, 2026] Market regime operates under &quot;Strong Bullish&quot; with 69.1% advancing (1098/1588 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: IEP(+29.4%), VOYG(+19.1%), RGTI(+17.4%); Bearish &amp; divergence highlights: GTBIF(-24.3%), TRLV(-19.3%), TOP(-10.4%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-18)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261218.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261218.zh.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-18】宏觀體制評定爲「強多頭牛市」，全市場 1588 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1098 只上漲 (佔比 69.1%)。5 維共振多頭主線重點包含 IEP(+29.4%)、VOYG(+19.1%)、RGTI(+17.4%)；承壓與逆勢背離聚焦 GTBIF(-24.3%)、TRLV(-19.3%)、TOP(-10.4%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-17)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261217.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261217.en.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 17, 2026] Market regime operates under &quot;Strong Bullish&quot; with 83.8% advancing (1284/1533 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: WOLF(+36.7%), AGLT(+23.8%), UNIT(+17.8%); Bearish &amp; divergence highlights: GRAL(-8.5%), DIDIY(-7.3%), FA(-6.2%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-17)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261217.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261217.zh.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-17】宏觀體制評定爲「強多頭牛市」，全市場 1533 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1284 只上漲 (佔比 83.8%)。5 維共振多頭主線重點包含 WOLF(+36.7%)、AGLT(+23.8%)、UNIT(+17.8%)；承壓與逆勢背離聚焦 GRAL(-8.5%)、DIDIY(-7.3%)、FA(-6.2%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-16)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261216.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261216.en.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 16, 2026] Market regime operates under &quot;Strong Bullish&quot; with 55.6% advancing (838/1506 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: ALKS(+27.2%), XENE(+24.9%), FRVO(+22.6%); Bearish &amp; divergence highlights: IEP(-15.5%), TOP(-12.3%), BKV(-12.0%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-16)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261216.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261216.zh.html</guid>
+      <pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-16】宏觀體制評定爲「強多頭牛市」，全市場 1506 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 838 只上漲 (佔比 55.6%)。5 維共振多頭主線重點包含 ALKS(+27.2%)、XENE(+24.9%)、FRVO(+22.6%)；承壓與逆勢背離聚焦 IEP(-15.5%)、TOP(-12.3%)、BKV(-12.0%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-15)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261215.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261215.en.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 15, 2026] Market regime operates under &quot;Strong Bearish&quot; with 23.6% advancing (351/1487 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: RLAY(+16.5%), WOLF(+13.1%), XXI(+12.0%); Bearish &amp; divergence highlights: ABSI(-33.3%), IEP(-24.6%), SLS(-19.6%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-15)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261215.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261215.zh.html</guid>
+      <pubDate>Tue, 15 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-15】宏觀體制評定爲「系統性承壓」，全市場 1487 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 351 只上漲 (佔比 23.6%)。5 維共振多頭主線重點包含 RLAY(+16.5%)、WOLF(+13.1%)、XXI(+12.0%)；承壓與逆勢背離聚焦 ABSI(-33.3%)、IEP(-24.6%)、SLS(-19.6%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-14)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261214.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261214.en.html</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 14, 2026] Market regime operates under &quot;Strong Bearish&quot; with 32.1% advancing (478/1489 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: HESAY(+394.2%), PSQL(+29.7%), ORKA(+16.3%); Bearish &amp; divergence highlights: USAR(-15.2%), IMNM(-14.7%), SLS(-14.5%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-14)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261214.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261214.zh.html</guid>
+      <pubDate>Mon, 14 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-14】宏觀體制評定爲「系統性承壓」，全市場 1489 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 478 只上漲 (佔比 32.1%)。5 維共振多頭主線重點包含 HESAY(+394.2%)、PSQL(+29.7%)、ORKA(+16.3%)；承壓與逆勢背離聚焦 USAR(-15.2%)、IMNM(-14.7%)、SLS(-14.5%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-11)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261211.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261211.en.html</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 11, 2026] Market regime operates under &quot;Mild Bullish&quot; with 49.5% advancing (748/1510 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: IEP(+16.7%), JBLU(+14.7%), AGLT(+14.1%); Bearish &amp; divergence highlights: RH(-22.6%), GME(-17.6%), BHF(-15.9%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-11)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261211.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261211.zh.html</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-11】宏觀體制評定爲「溫和偏多」，全市場 1510 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 748 只上漲 (佔比 49.5%)。5 維共振多頭主線重點包含 IEP(+16.7%)、JBLU(+14.7%)、AGLT(+14.1%)；承壓與逆勢背離聚焦 RH(-22.6%)、GME(-17.6%)、BHF(-15.9%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-10)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261210.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261210.en.html</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 10, 2026] Market regime operates under &quot;Strong Bearish&quot; with 8.0% advancing (116/1448 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: VKTX(+15.6%), LCID(+15.6%), IEP(+13.6%); Bearish &amp; divergence highlights: BIRK(-23.0%), COTY(-16.8%), UEC(-15.8%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-10)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261210.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261210.zh.html</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-10】宏觀體制評定爲「系統性承壓」，全市場 1448 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 116 只上漲 (佔比 8.0%)。5 維共振多頭主線重點包含 VKTX(+15.6%)、LCID(+15.6%)、IEP(+13.6%)；承壓與逆勢背離聚焦 BIRK(-23.0%)、COTY(-16.8%)、UEC(-15.8%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-09)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261209.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261209.en.html</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 09, 2026] Market regime operates under &quot;Mild Bullish&quot; with 57.8% advancing (838/1450 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: MBX(+64.1%), AVAV(+33.8%), CHWY(+28.2%); Bearish &amp; divergence highlights: PLAB(-22.9%), RPD(-12.9%), ORA(-9.7%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-09)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261209.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261209.zh.html</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-09】宏觀體制評定爲「溫和偏多」，全市場 1450 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 838 只上漲 (佔比 57.8%)。5 維共振多頭主線重點包含 MBX(+64.1%)、AVAV(+33.8%)、CHWY(+28.2%)；承壓與逆勢背離聚焦 PLAB(-22.9%)、RPD(-12.9%)、ORA(-9.7%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-08)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261208.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261208.en.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 08, 2026] Market regime operates under &quot;Strong Bullish&quot; with 46.7% advancing (677/1451 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: LUMN(+13.3%), CHTR(+11.5%), APP(+11.4%); Bearish &amp; divergence highlights: COGT(-31.9%), CYTK(-13.3%), SMMT(-10.4%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-08)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261208.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261208.zh.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-08】宏觀體制評定爲「強多頭牛市」，全市場 1451 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 677 只上漲 (佔比 46.7%)。5 維共振多頭主線重點包含 LUMN(+13.3%)、CHTR(+11.5%)、APP(+11.4%)；承壓與逆勢背離聚焦 COGT(-31.9%)、CYTK(-13.3%)、SMMT(-10.4%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-04)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261204.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261204.en.html</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 04, 2026] Market regime operates under &quot;Strong Bearish&quot; with 46.5% advancing (686/1474 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: S(+20.0%), ALVO(+19.3%), DOCU(+15.1%); Bearish &amp; divergence highlights: IEP(-18.5%), CBRS(-17.7%), WULF(-14.5%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-04)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261204.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261204.zh.html</guid>
+      <pubDate>Fri, 04 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-04】宏觀體制評定爲「系統性承壓」，全市場 1474 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 686 只上漲 (佔比 46.5%)。5 維共振多頭主線重點包含 S(+20.0%)、ALVO(+19.3%)、DOCU(+15.1%)；承壓與逆勢背離聚焦 IEP(-18.5%)、CBRS(-17.7%)、WULF(-14.5%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-03)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261203.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261203.en.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 03, 2026] Market regime operates under &quot;Mild Bullish&quot; with 50.8% advancing (757/1489 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: NTSK(+30.8%), QNT(+27.6%), IONQ(+20.3%); Bearish &amp; divergence highlights: AI(-34.5%), VSXY(-28.3%), BLBD(-24.2%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-03)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261203.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261203.zh.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-03】宏觀體制評定爲「溫和偏多」，全市場 1489 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 757 只上漲 (佔比 50.8%)。5 維共振多頭主線重點包含 NTSK(+30.8%)、QNT(+27.6%)、IONQ(+20.3%)；承壓與逆勢背離聚焦 AI(-34.5%)、VSXY(-28.3%)、BLBD(-24.2%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-02)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261202.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261202.en.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 02, 2026] Market regime operates under &quot;Neutral&quot; with 59.0% advancing (880/1491 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: SMMT(+17.9%), NWL(+17.7%), INFQ(+13.9%); Bearish &amp; divergence highlights: MDB(-19.4%), M(-15.4%), GRFS(-11.0%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-02)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261202.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261202.zh.html</guid>
+      <pubDate>Wed, 02 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-02】宏觀體制評定爲「中性震盪」，全市場 1491 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 880 只上漲 (佔比 59.0%)。5 維共振多頭主線重點包含 SMMT(+17.9%)、NWL(+17.7%)、INFQ(+13.9%)；承壓與逆勢背離聚焦 MDB(-19.4%)、M(-15.4%)、GRFS(-11.0%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-12-01)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261201.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261201.en.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report December 01, 2026] Market regime operates under &quot;Strong Bullish&quot; with 58.8% advancing (880/1496 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: SHAZ(+20.2%), BE(+18.1%), FRVO(+17.7%); Bearish &amp; divergence highlights: PCVX(-23.1%), RBRK(-13.6%), GO(-9.1%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-12-01)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261201.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261201.zh.html</guid>
+      <pubDate>Tue, 01 Dec 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-12-01】宏觀體制評定爲「強多頭牛市」，全市場 1496 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 880 只上漲 (佔比 58.8%)。5 維共振多頭主線重點包含 SHAZ(+20.2%)、BE(+18.1%)、FRVO(+17.7%)；承壓與逆勢背離聚焦 PCVX(-23.1%)、RBRK(-13.6%)、GO(-9.1%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-30)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261130.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261130.en.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 30, 2026] Market regime operates under &quot;Strong Bullish&quot; with 45.4% advancing (671/1477 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: SMMT(+92.0%), NLST(+33.3%), LIND(+24.8%); Bearish &amp; divergence highlights: OPEN(-9.0%), BBWI(-8.6%), URBN(-8.6%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-30)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261130.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261130.zh.html</guid>
+      <pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-30】宏觀體制評定爲「強多頭牛市」，全市場 1477 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 671 只上漲 (佔比 45.4%)。5 維共振多頭主線重點包含 SMMT(+92.0%)、NLST(+33.3%)、LIND(+24.8%)；承壓與逆勢背離聚焦 OPEN(-9.0%)、BBWI(-8.6%)、URBN(-8.6%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-27)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261127.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261127.en.html</guid>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 27, 2026] Market regime operates under &quot;Strong Bullish&quot; with 83.8% advancing (1209/1443 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: KXIAY(+18.9%), BDORY(+18.3%), XP(+18.1%); Bearish &amp; divergence highlights: ALVO(-12.4%), VRTX(-5.2%), EROC(-4.1%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-27)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261127.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261127.zh.html</guid>
+      <pubDate>Fri, 27 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-27】宏觀體制評定爲「強多頭牛市」，全市場 1443 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1209 只上漲 (佔比 83.8%)。5 維共振多頭主線重點包含 KXIAY(+18.9%)、BDORY(+18.3%)、XP(+18.1%)；承壓與逆勢背離聚焦 ALVO(-12.4%)、VRTX(-5.2%)、EROC(-4.1%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-25)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261125.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261125.en.html</guid>
+      <pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 25, 2026] Market regime operates under &quot;Mild Bearish&quot; with 72.1% advancing (1063/1475 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: AGLT(+20.4%), PLUG(+14.3%), BZ(+12.6%); Bearish &amp; divergence highlights: AMBA(-19.8%), NTNX(-15.2%), URBN(-10.3%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-25)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261125.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261125.zh.html</guid>
+      <pubDate>Wed, 25 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-25】宏觀體制評定爲「結構性分化承壓」，全市場 1475 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1063 只上漲 (佔比 72.1%)。5 維共振多頭主線重點包含 AGLT(+20.4%)、PLUG(+14.3%)、BZ(+12.6%)；承壓與逆勢背離聚焦 AMBA(-19.8%)、NTNX(-15.2%)、URBN(-10.3%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-24)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261124.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261124.en.html</guid>
+      <pubDate>Tue, 24 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 24, 2026] Market regime operates under &quot;Mild Bearish&quot; with 59.6% advancing (874/1467 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: AMTM(+20.1%), ANF(+19.7%), KSS(+19.5%); Bearish &amp; divergence highlights: AMBA(-20.0%), ADI(-17.4%), SMTC(-17.0%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-24)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261124.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261124.zh.html</guid>
+      <pubDate>Tue, 24 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-24】宏觀體制評定爲「結構性分化承壓」，全市場 1467 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 874 只上漲 (佔比 59.6%)。5 維共振多頭主線重點包含 AMTM(+20.1%)、ANF(+19.7%)、KSS(+19.5%)；承壓與逆勢背離聚焦 AMBA(-20.0%)、ADI(-17.4%)、SMTC(-17.0%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-20)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261120.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261120.en.html</guid>
+      <pubDate>Fri, 20 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 20, 2026] Market regime operates under &quot;Strong Bearish&quot; with 16.4% advancing (240/1467 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: GAP(+11.4%), GPN(+9.9%), MPT(+6.7%); Bearish &amp; divergence highlights: MARA(-18.6%), IREN(-18.0%), APLD(-17.8%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-20)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261120.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261120.zh.html</guid>
+      <pubDate>Fri, 20 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-20】宏觀體制評定爲「系統性承壓」，全市場 1467 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 240 只上漲 (佔比 16.4%)。5 維共振多頭主線重點包含 GAP(+11.4%)、GPN(+9.9%)、MPT(+6.7%)；承壓與逆勢背離聚焦 MARA(-18.6%)、IREN(-18.0%)、APLD(-17.8%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-19)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261119.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261119.en.html</guid>
+      <pubDate>Thu, 19 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 19, 2026] Market regime operates under &quot;Strong Bearish&quot; with 11.0% advancing (163/1486 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: INSM(+20.6%), OPEN(+15.0%), TU(+13.4%); Bearish &amp; divergence highlights: SA(-29.3%), SNEX(-26.7%), SLS(-17.2%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-19)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261119.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261119.zh.html</guid>
+      <pubDate>Thu, 19 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-19】宏觀體制評定爲「系統性承壓」，全市場 1486 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 163 只上漲 (佔比 11.0%)。5 維共振多頭主線重點包含 INSM(+20.6%)、OPEN(+15.0%)、TU(+13.4%)；承壓與逆勢背離聚焦 SA(-29.3%)、SNEX(-26.7%)、SLS(-17.2%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-17)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261117.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261117.en.html</guid>
+      <pubDate>Tue, 17 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 17, 2026] Market regime operates under &quot;Strong Bearish&quot; with 19.6% advancing (308/1569 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: SLS(+156.4%), BILL(+12.6%), ENR(+12.6%); Bearish &amp; divergence highlights: OMER(-16.5%), SHLS(-12.2%), NXT(-12.1%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-17)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261117.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261117.zh.html</guid>
+      <pubDate>Tue, 17 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-17】宏觀體制評定爲「系統性承壓」，全市場 1569 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 308 只上漲 (佔比 19.6%)。5 維共振多頭主線重點包含 SLS(+156.4%)、BILL(+12.6%)、ENR(+12.6%)；承壓與逆勢背離聚焦 OMER(-16.5%)、SHLS(-12.2%)、NXT(-12.1%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-16)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261116.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261116.en.html</guid>
+      <pubDate>Mon, 16 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 16, 2026] Market regime operates under &quot;Strong Bearish&quot; with 23.9% advancing (376/1574 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: CGON(+14.0%), TU(+12.2%), HTHT(+8.9%); Bearish &amp; divergence highlights: IEP(-24.1%), BTDR(-19.7%), AADX(-18.7%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-16)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261116.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261116.zh.html</guid>
+      <pubDate>Mon, 16 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-16】宏觀體制評定爲「系統性承壓」，全市場 1574 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 376 只上漲 (佔比 23.9%)。5 維共振多頭主線重點包含 CGON(+14.0%)、TU(+12.2%)、HTHT(+8.9%)；承壓與逆勢背離聚焦 IEP(-24.1%)、BTDR(-19.7%)、AADX(-18.7%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-13)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261113.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261113.en.html</guid>
+      <pubDate>Fri, 13 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 13, 2026] Market regime operates under &quot;Strong Bearish&quot; with 53.1% advancing (849/1598 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: NMAX(+31.4%), LFTO(+30.6%), MOD(+27.9%); Bearish &amp; divergence highlights: HTFL(-19.1%), VIR(-17.8%), NLST(-11.8%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-13)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261113.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261113.zh.html</guid>
+      <pubDate>Fri, 13 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-13】宏觀體制評定爲「系統性承壓」，全市場 1598 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 849 只上漲 (佔比 53.1%)。5 維共振多頭主線重點包含 NMAX(+31.4%)、LFTO(+30.6%)、MOD(+27.9%)；承壓與逆勢背離聚焦 HTFL(-19.1%)、VIR(-17.8%)、NLST(-11.8%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-11)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261111.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261111.en.html</guid>
+      <pubDate>Wed, 11 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 11, 2026] Market regime operates under &quot;Strong Bullish&quot; with 61.0% advancing (991/1624 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: CRWV(+24.7%), RSKD(+22.3%), DJT(+21.3%); Bearish &amp; divergence highlights: AADX(-13.2%), RGTI(-8.6%), MIR(-8.1%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-11)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261111.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261111.zh.html</guid>
+      <pubDate>Wed, 11 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-11】宏觀體制評定爲「強多頭牛市」，全市場 1624 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 991 只上漲 (佔比 61.0%)。5 維共振多頭主線重點包含 CRWV(+24.7%)、RSKD(+22.3%)、DJT(+21.3%)；承壓與逆勢背離聚焦 AADX(-13.2%)、RGTI(-8.6%)、MIR(-8.1%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-10)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261110.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261110.en.html</guid>
+      <pubDate>Tue, 10 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 10, 2026] Market regime operates under &quot;Strong Bearish&quot; with 38.6% advancing (634/1642 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: SECZ(+22.4%), AAON(+19.3%), CSQR(+14.7%); Bearish &amp; divergence highlights: HIMS(-16.6%), WGS(-16.6%), EQPT(-16.5%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-10)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261110.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261110.zh.html</guid>
+      <pubDate>Tue, 10 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-10】宏觀體制評定爲「系統性承壓」，全市場 1642 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 634 只上漲 (佔比 38.6%)。5 維共振多頭主線重點包含 SECZ(+22.4%)、AAON(+19.3%)、CSQR(+14.7%)；承壓與逆勢背離聚焦 HIMS(-16.6%)、WGS(-16.6%)、EQPT(-16.5%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-09)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261109.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261109.en.html</guid>
+      <pubDate>Mon, 09 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 09, 2026] Market regime operates under &quot;Strong Bullish&quot; with 84.1% advancing (1385/1646 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: GFR(+38.0%), FRVO(+26.1%), QXO(+19.2%); Bearish &amp; divergence highlights: ACAD(-22.3%), IONS(-21.4%), IBRX(-17.7%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-09)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261109.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261109.zh.html</guid>
+      <pubDate>Mon, 09 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-09】宏觀體制評定爲「強多頭牛市」，全市場 1646 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1385 只上漲 (佔比 84.1%)。5 維共振多頭主線重點包含 GFR(+38.0%)、FRVO(+26.1%)、QXO(+19.2%)；承壓與逆勢背離聚焦 ACAD(-22.3%)、IONS(-21.4%)、IBRX(-17.7%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-06)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261106.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261106.en.html</guid>
+      <pubDate>Fri, 06 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 06, 2026] Market regime operates under &quot;Strong Bullish&quot; with 49.5% advancing (808/1631 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: KRMN(+42.1%), FLY(+36.8%), FROG(+35.3%); Bearish &amp; divergence highlights: IRTC(-30.7%), BL(-23.1%), OPEN(-21.8%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-06)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261106.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261106.zh.html</guid>
+      <pubDate>Fri, 06 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-06】宏觀體制評定爲「強多頭牛市」，全市場 1631 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 808 只上漲 (佔比 49.5%)。5 維共振多頭主線重點包含 KRMN(+42.1%)、FLY(+36.8%)、FROG(+35.3%)；承壓與逆勢背離聚焦 IRTC(-30.7%)、BL(-23.1%)、OPEN(-21.8%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-05)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261105.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261105.en.html</guid>
+      <pubDate>Thu, 05 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 05, 2026] Market regime operates under &quot;Strong Bearish&quot; with 15.5% advancing (250/1612 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: APP(+31.0%), ADMA(+26.0%), XERS(+25.0%); Bearish &amp; divergence highlights: VCYT(-54.3%), FSLY(-26.9%), HIMX(-26.4%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-05)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261105.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261105.zh.html</guid>
+      <pubDate>Thu, 05 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-05】宏觀體制評定爲「系統性承壓」，全市場 1612 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 250 只上漲 (佔比 15.5%)。5 維共振多頭主線重點包含 APP(+31.0%)、ADMA(+26.0%)、XERS(+25.0%)；承壓與逆勢背離聚焦 VCYT(-54.3%)、FSLY(-26.9%)、HIMX(-26.4%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-04)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261104.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261104.en.html</guid>
+      <pubDate>Wed, 04 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 04, 2026] Market regime operates under &quot;Strong Bullish&quot; with 72.5% advancing (1160/1599 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: CRCT(+48.7%), KD(+30.1%), RYTM(+28.0%); Bearish &amp; divergence highlights: NRIX(-38.2%), SUPN(-32.7%), DOX(-30.1%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-04)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261104.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261104.zh.html</guid>
+      <pubDate>Wed, 04 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-04】宏觀體制評定爲「強多頭牛市」，全市場 1599 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 1160 只上漲 (佔比 72.5%)。5 維共振多頭主線重點包含 CRCT(+48.7%)、KD(+30.1%)、RYTM(+28.0%)；承壓與逆勢背離聚焦 NRIX(-38.2%)、SUPN(-32.7%)、DOX(-30.1%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-03)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261103.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261103.en.html</guid>
+      <pubDate>Tue, 03 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 03, 2026] Market regime operates under &quot;Strong Bullish&quot; with 44.0% advancing (683/1553 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: AEHR(+26.5%), CLVT(+25.9%), GPK(+21.2%); Bearish &amp; divergence highlights: SUPN(-32.8%), XPRO(-15.9%), XIFR(-15.5%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-03)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261103.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261103.zh.html</guid>
+      <pubDate>Tue, 03 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-03】宏觀體制評定爲「強多頭牛市」，全市場 1553 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 683 只上漲 (佔比 44.0%)。5 維共振多頭主線重點包含 AEHR(+26.5%)、CLVT(+25.9%)、GPK(+21.2%)；承壓與逆勢背離聚焦 SUPN(-32.8%)、XPRO(-15.9%)、XIFR(-15.5%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+    <item>
+      <title>US Equity Multi-Factor Resonance Report (2026-11-02)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261102.en.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261102.en.html</guid>
+      <pubDate>Mon, 02 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>[K2J AI Quantitative Lab US Equity Quant Report November 02, 2026] Market regime operates under &quot;Mild Bearish&quot; with 58.0% advancing (892/1539 high-liquidity equities, Daily Volume &gt; 1M). Top 5D resonance bullish leaders: ULCC(+15.2%), NWL(+15.1%), NXT(+14.9%); Bearish &amp; divergence highlights: CMPS(-27.3%), PGEN(-25.9%), ALSMY(-25.9%). Comprehensive cross-sectional attribution, thematic rotation &amp; selection roster.</description>
+    </item>
+    <item>
+      <title>美股多因子共振市場研究報告 (2026-11-02)</title>
+      <link>https://k2j.net/reports/stocks/stocks_20261102.zh.html</link>
+      <guid isPermaLink="true">https://k2j.net/reports/stocks/stocks_20261102.zh.html</guid>
+      <pubDate>Mon, 02 Nov 2026 21:00:00 +0000</pubDate>
+      <category>US Equities Multi-Factor</category>
+      <description>【K2J AI Quantitative Lab 美股量化研報 2026-11-02】宏觀體制評定爲「結構性分化承壓」，全市場 1539 只高流動性標的（篩選准入：日均成交量 &gt; 100萬股）中 892 只上漲 (佔比 58.0%)。5 維共振多頭主線重點包含 ULCC(+15.2%)、NWL(+15.1%)、NXT(+14.9%)；承壓與逆勢背離聚焦 CMPS(-27.3%)、PGEN(-25.9%)、ALSMY(-25.9%)。包含大盤宏觀圖景、產業主題簇資金流向、20 支標的 5 維歸因深度解析與精選總覽表。</description>
+    </item>
+  </channel>
+</rss>

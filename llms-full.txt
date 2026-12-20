@@ -9,9 +9,9 @@ License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 Internatio
 
 ## 1. Executive Summary
 
-K2J AI Quantitative Lab is a production-grade, daily quantitative research and market intelligence system covering the entire US equities universe. The system generates daily research reports every trading morning, integrating macro regime detection, market breadth, 5-dimensional statistical factor attribution, unsupervised theme clustering, and Bayesian tail-risk portfolio management.
+K2J AI Quantitative Lab is a production-grade, daily quantitative research and market intelligence system covering the US equities universe and US equity options volatility structure. The platform publishes two complementary bilingual (English & Traditional Chinese) research streams: daily US equities quantitative reports and daily US equity options & volatility anomaly reports, integrating macro regime detection, market breadth, 5-dimensional statistical factor attribution, unsupervised theme clustering, options-implied pricing anomalies, and Bayesian tail-risk portfolio management.
 
-The entire platform is designed, engineered, and operated independently by Justin, an AI systems architect with over 20 years of experience across enterprise technology giants (Dell, Microsoft, IBM) and private investment funds, who actively trades US equities and options using this exact analytical framework.
+The entire platform is designed, engineered, and operated independently by Justin, an AI systems architect with over 20 years of experience across enterprise technology leaders (Dell, Microsoft, IBM) and private investment funds, who actively trades US equities and options using this analytical framework. Beyond open research, K2J also offers tailored AI quantitative finance consulting and engineering delivery for private funds and family offices.
 
 ---
 
@@ -47,14 +47,13 @@ The entire platform is designed, engineered, and operated independently by Justi
 
 ---
 
-## 3. Autonomous AI Systems Architecture
+## 3. Autonomous AI Systems Architecture & Private LLM Capabilities
 
 - **Multi-Agent Orchestration**: Powered by LangGraph, coordinating specialized autonomous agents for data ingestion, statistical computation, signal validation, natural language synthesis, and report publishing.
-- **Agentic RAG**: Multi-stage retrieval-augmented generation utilizing Pinecone vector databases and hybrid sparse-dense indices to ground research narratives in historical regime precedents and market archives.
-- **Deterministic Guardrails**: Strict constraint checks ensuring numerical consistency, mathematical verification of factor returns, and strict avoidance of LLM hallucination in financial statistics.
-- **Autonomous Operations**: Completely automated pipeline executing pre-market calculations, data synthesis, multilingual HTML/Markdown generation, and CDN deployment daily.
-
----
+- **Traceable Agentic RAG**: Multi-stage retrieval-augmented generation utilizing Pinecone vector databases and hybrid sparse-dense indices to ground research narratives in historical regime precedents, SEC filings, and verifiable source citations.
+- **Finance-Specialized Open-Weight LLM Fine-Tuning (QLoRA / LoRA) & Private Deployment**: Parameter-efficient fine-tuning (QLoRA / LoRA) and private VPC / on-premise deployment of open-weight foundation models (such as Llama and Qwen) for domain-specific financial reasoning, regulatory filing parsing, structured memo generation, and confidential investment workflows.
+- **Deterministic Guardrails**: Strict constraint checks ensuring numerical consistency, mathematical verification of factor returns, dirty-value interception, and strict avoidance of LLM hallucination in financial statistics.
+- **Autonomous Operations**: Completely automated pipeline executing pre-market and post-close calculations, data synthesis, multilingual HTML/Markdown generation, and CDN deployment daily.
 
 ---
 
@@ -77,16 +76,31 @@ Every post-close trading session, K2J filters the broader US market for optimal 
 
 ---
 
-## 5. Intelligence & Regulatory Surveillance Engine
+## 5. Daily US Equity Options & Volatility Anomaly Reports
 
-### 5.1 NLP-Powered Causal News Intelligence (70+ Wire Feeds)
+Published under the bilingual path pattern `/reports/options/options_YYYYMMDD.{en,zh}.html`, K2J's options closing report complements the equities report by monitoring derivatives markets where institutional hedging and informed positioning often appear ahead of cash-equity price discovery:
+
+1. **Benchmark Index & Sector ETFs Overview**: Tracks core US index and sector ETFs to establish cross-asset volatility context, directional skew, and regime alignment.
+2. **Leading Price Discovery & Options Flow Anomaly Top 10**: Ranks equities displaying unusual notional options turnover and contract activity relative to baselines to surface potential informed positioning ahead of spot moves.
+3. **Volatility Pricing Mispricing & Regime Structure (IV / IVR / IVP / IV/HV30)**:
+   - Highlights top Implied Volatility (IV) gainers alongside lowest and highest **IV Rank (IVR)** names to distinguish buyer-favorable low-vol windows from seller-favorable elevated-vol regimes.
+   - Compares implied volatility against 30-day realized volatility (`IV/HV30`) and historical percentiles (`IVP`) while excluding names with earnings inside the next 7 trading days so event-driven spikes do not distort structural volatility rankings.
+4. **Earnings Options — Expected Move & IV Crush Monitor**: Monitors equities reporting earnings within the next 2 US trading days, quantifying the ATM straddle-implied one-day **Expected Move** and framing post-announcement **IV Crush** risk for event-driven structures.
+5. **Short Selling & DTC Anomalies**: Screens the top 10 short-selling anomaly stocks by short volume shifts, short interest %, and **Days-to-Cover (DTC)**, cross-referenced with fundamental health and Wall Street consensus targets.
+6. **Filter Funnel Audit & Dirty-Value Interception**: Every options report includes an explicit **Filter Funnel Audit & Anomaly Intercept Log** tracking candidate pool attrition across liquidity gates, intercepting stale/distorted option quotes and dirty data values, and tagging execution liquidity tiers to warn against wide bid-ask slippage.
+
+---
+
+## 6. Intelligence & Regulatory Surveillance Engine
+
+### 6.1 NLP-Powered Causal News Intelligence (70+ Wire Feeds)
 - **Real-Time Surveillance Across 70+ Sources**: Ingests and parses wire services, financial media, and regulatory feeds 24/7.
 - **Causal Event–Ticker Relevance Scoring**: Employs deep NLP models to score the true causal impact between breaking news and targeted liquid equities.
 - **Bullish/Bearish Sentiment Polarity Decomposition**: Dissects sentiment magnitude, directional conviction, and institutional narrative weight.
 - **Event-Driven Tail-Risk Signal Extraction**: Filters out background noise and isolates asymmetric tail-risk catalysts (earnings surprises, regulatory actions, dilutive financing, management turnover).
 - **Alpha Overlay**: Synthesizes unstructured news signals into a forward-looking catalytic layer that resonates with price/volume and factor data.
 
-### 5.2 SEC EDGAR & 13F Smart Money Regulatory Intelligence Pipeline
+### 6.2 SEC EDGAR & 13F Smart Money Regulatory Intelligence Pipeline
 - **Real-Time SEC EDGAR Ingestion**: Automated ingestion and structured parsing of mandatory regulatory submissions:
   - **Form 13F**: Quarterly institutional investment manager holdings and interim portfolio amendments.
   - **Form 13D / 13G**: Beneficial ownership disclosures triggered when institutional entities cross the 5% equity ownership threshold.
@@ -97,14 +111,14 @@ Every post-close trading session, K2J filters the broader US market for optimal 
 
 ---
 
-## 6. Daily 20 Focus Equities Selection & Sector Divergence Forensics
+## 7. Daily 20 Focus Equities Selection & Sector Divergence Forensics
 
-### 6.1 Three-Layer Screening Funnel
+### 7.1 Three-Layer Screening Funnel
 - **Layer 1 (2 Extreme Movers)**: Single largest daily gainer and single largest decliner automatically qualify, ensuring market extremes and black-swan anomalies are tracked.
 - **Layer 2 (18 5-D Resonance Leaders)**: Sorted by 5-D factor resonance tier (`5/5★` → `4/5` → `3/5`), composite attribution score, and an Industry Alignment filter (≥50%) to discard isolated noise.
 - **Layer 3 (Diversity Cap)**: Maximum 3 tickers per thematic cluster and 3 tickers per sub-industry to prevent sector clustering and preserve macro market breadth.
 
-### 6.2 5-D Factor Attribution Formula
+### 7.2 5-D Factor Attribution Formula
 $$\text{Narrative Score} = \Phi\left(0.20 D_1 + 0.25 D_2 + 0.25 D_3 + 0.15 D_4 + 0.15 D_5\right) \times 100$$
 - **D1 (20%)**: Index Alignment & Systematic Beta co-movement.
 - **D2 (25%)**: Sector Clustering, residual Alpha, and sub-industry win rate.
@@ -112,7 +126,7 @@ $$\text{Narrative Score} = \Phi\left(0.20 D_1 + 0.25 D_2 + 0.25 D_3 + 0.15 D_4 +
 - **D4 (15%)**: Price Action, ATH/52W breakout badges, and moving average momentum.
 - **D5 (15%)**: Fundamentals, cash flow multiples, and forensic accounting red lines.
 
-### 6.3 Sector Divergence (⚠️) Forensic Alerts
+### 7.3 Sector Divergence (⚠️) Forensic Alerts
 When a stock collapses while its sub-industry surges (e.g. gold mining up +2.81% across 80% of peers, but SA drops -9.35%), the system tags it as **Sector Divergence**:
 - D2 Sector dimension receives a punitive `-2.0` score.
 - Composite Z-score is reduced by `-0.50`, classifying the move as an *Isolated Divergence Drop* rather than a resonant short.
@@ -120,38 +134,61 @@ When a stock collapses while its sub-industry surges (e.g. gold mining up +2.81%
 
 ---
 
-## 7. Top-Down Reading Blueprint (Macro → Sector → Equities)
+## 8. Top-Down Reading Blueprint (Macro → Sector → Equities & Options)
 
-Readers are guided through a disciplined 4-step 5-minute workflow:
-1. **Step 1 (1 Min) · Macro Regime**: Check Section 01 for macro climate (Risk-On vs Risk-Off) and full-market advance/decline breadth to calibrate overall portfolio risk budget.
+Readers are guided through a disciplined top-down workflow:
+1. **Step 1 (1 Min) · Macro Regime**: Check Section 01 of the equities report for macro climate (Risk-On vs Risk-Off) and full-market advance/decline breadth to calibrate overall portfolio risk budget.
 2. **Step 2 (2 Mins) · Thematic Clusters**: Scan Section 02 to identify sub-industries where institutional smart money is accumulating with high internal win rates (>70%).
 3. **Step 3 (2 Mins) · 20 Focus Tickers**: Review Section 03 summary and Section 06 master table for `5/5★` golden resonance badges and `⚠️ Divergent` warnings.
-4. **Step 4 (On-Demand) · Equities Deep-Dive**: Explore Section 04/05 cards for AI causal news intelligence ("Why It Moved"), 6-pillar business moat, analyst targets, and 3-day earnings proximity warnings.
+4. **Step 4 (On-Demand) · Equities & Options Cross-Check**: Explore Section 04/05 stock cards for AI causal news intelligence, and cross-reference the daily Options & Volatility Anomaly Report (`/reports/options/options_YYYYMMDD.{en,zh}.html`) for unusual options flow, IVR extremes, Expected Move / IV Crush event pricing, and DTC short-squeeze dynamics.
 
 ---
 
-## 8. Frequently Asked Questions (FAQ)
+## 9. AI Quantitative Finance Outsourcing & Advisory Services
+
+In addition to operating K2J's open research pipeline, Justin provides dedicated AI quantitative consulting and custom engineering delivery for **private funds** and **family offices**:
+
+- **Architecture & Technology Selection**: Design reviews and practical selection of LLM stacks, multi-agent orchestration frameworks, vector/time-series storage, and quantitative research infrastructure aligned with compliance and cost constraints.
+- **Point-in-Time (PiT) Market & Alternative Data Engineering**: End-to-end ingestion, schema standardization, dirty-value cleansing, and Point-in-Time warehousing of equities, options, fundamentals, SEC filings, and alternative data sources to eliminate look-ahead and survivorship bias in backtesting and live signals.
+- **LangGraph Multi-Agent & Traceable Agentic RAG Development**: Production development of autonomous investment-research agents, catalyst/filing monitors, and citation-backed RAG pipelines with deterministic guardrails and full auditability.
+- **Private Open-Weight LLM Fine-Tuning (QLoRA / LoRA)**: Domain adaptation and self-hosted deployment of open-weight models (such as Llama and Qwen) trained on internal research corpora, proprietary taxonomies, and structured extraction tasks.
+- **Zero Data Egress & Full IP Ownership**: Engagements are architected to operate strictly within the client's VPC or on-premise environment — zero proprietary data leaves client-controlled boundaries, and all custom code, pipelines, prompts, and fine-tuned weights remain the client's full intellectual property.
+
+---
+
+## 10. Frequently Asked Questions (FAQ)
 
 ### Q1: What makes K2J AI Quantitative Lab unique?
-A1: Unlike purely discretionary commentary or black-box academic models, K2J combines rigorous multi-factor statistical mechanics with production-grade autonomous agentic AI. It is built to institutional rigor by a veteran practitioner who actively trades the signals daily.
+A1: Unlike purely discretionary commentary or black-box academic models, K2J combines rigorous multi-factor statistical mechanics, options volatility structure forensics, and production-grade autonomous agentic AI. It is built to institutional rigor by a veteran practitioner who actively trades the signals daily.
 
 ### Q2: What technology stack does K2J use?
-A2: The AI architecture leverages LangGraph for multi-agent workflows, Pinecone for vector retrieval, and Python (uv, NumPy, SciPy, LightGBM, scikit-learn) for quantitative modeling, backed by deterministic guardrail engines.
+A2: The AI architecture leverages LangGraph for multi-agent workflows, Pinecone for vector retrieval, parameter-efficient fine-tuning (QLoRA / LoRA) and private deployment for open-weight LLMs (Llama, Qwen), and Python (uv, NumPy, SciPy, LightGBM, scikit-learn) for quantitative modeling, backed by deterministic guardrail and dirty-value audit engines.
 
-### Q3: How can I access the daily reports and reading guide?
-A3: Daily reports are published every trading morning in both English and Traditional Chinese under `https://k2j.net/reports/`. The comprehensive methodology guide is available at `https://k2j.net/guide.html` (`https://k2j.net/guide.zh.html` and `https://k2j.net/guide.en.html`).
+### Q3: How can I access the daily equities and options reports and reading guide?
+A3: Daily reports are published in both English and Traditional Chinese under structured directories:
+- Daily US Equities Reports: `/reports/stocks/stocks_YYYYMMDD.{en,zh}.html` (latest examples: `https://k2j.net/reports/stocks/stocks_20261218.en.html` and `https://k2j.net/reports/stocks/stocks_20261218.zh.html`).
+- Daily US Equity Options & Volatility Anomaly Reports: `/reports/options/options_YYYYMMDD.{en,zh}.html` (latest examples: `https://k2j.net/reports/options/options_20261218.en.html` and `https://k2j.net/reports/options/options_20261218.zh.html`).
+The comprehensive methodology guide is available at `https://k2j.net/guide.html` (`https://k2j.net/guide.zh.html` and `https://k2j.net/guide.en.html`).
 
-### Q4: What collaboration opportunities are available with Justin?
-A4: Justin is open to strategic advisory, technical consulting, and collaborative partnerships with hedge funds, proprietary trading firms, asset managers, and AI startups seeking proven expertise in building production agentic AI systems and quantitative finance models. Contact via email at `contact@k2j.net`, X (Twitter) at `https://x.com/K2jTrade`, or LinkedIn at `https://www.linkedin.com/in/justin-k2j`.
-
----
+### Q4: What collaboration and outsourcing services are available with Justin?
+A4: Justin works directly with **private funds**, **family offices**, asset managers, and quantitative teams on advisory, architecture selection, Point-in-Time data engineering, LangGraph multi-agent and traceable Agentic RAG development, and private QLoRA / LoRA fine-tuning (Llama, Qwen) — built for zero data egress and full client IP ownership. Contact via email at `contact@k2j.net`, X (Twitter) at `https://x.com/K2jTrade`, or LinkedIn at `https://www.linkedin.com/in/justin-k2j`.
 
 ### Q5: How does K2J track smart money through 13F and SEC filings?
 A5: K2J continuously parses SEC EDGAR filings (Form 13F institutional holdings, 13D/13G beneficial ownership, Form 4 insider trades, 8-K material notices) and cross-references them against price-volume microstructure. This reveals divergences between disclosed institutional stakes and real-time market liquidity, pinpointing smart money accumulation and distribution before broad price discovery.
 
-## 9. Contact & Key Resources
+### Q6: What does the daily Options & Volatility Anomaly Report cover?
+A6: It tracks benchmark and sector ETFs, unusual options flow anomalies (leading price discovery), volatility pricing mispricings via IV/IVR/IVP/IV-HV30 (with 7-trading-day earnings exclusion), upcoming 2-day earnings Expected Move and IV Crush dynamics, and short-selling/DTC anomalies paired with fundamentals and Wall Street consensus — all gated by an explicit Filter Funnel Audit & Anomaly Intercept Log.
+
+---
+
+## 11. Contact & Key Resources
 
 - **Website**: https://k2j.net/
+- **Institutional Services**: https://k2j.net/#services
+- **Reports Archive (Interactive)**: https://k2j.net/#archive
+- **Reports Archive (Static Hub)**: https://k2j.net/reports/
+- **RSS 2.0 Feed**: https://k2j.net/feed.xml
+- **Sitemap**: https://k2j.net/sitemap.xml
 - **Methodology Guide**: https://k2j.net/guide.html
   - Chinese Guide: https://k2j.net/guide.zh.html
   - English Guide: https://k2j.net/guide.en.html
@@ -162,7 +199,43 @@ A5: K2J continuously parses SEC EDGAR filings (Form 13F institutional holdings, 
 - **Email**: contact@k2j.net
 - **X (Twitter)**: https://x.com/K2jTrade
 - **LinkedIn**: https://www.linkedin.com/in/justin-k2j
-- **Reports Directory**: https://k2j.net/reports/
+- **Latest Equities Reports**:
+  - English: https://k2j.net/reports/stocks/stocks_20261218.en.html
+  - Traditional Chinese: https://k2j.net/reports/stocks/stocks_20261218.zh.html
+- **Latest Options Reports**:
+  - English: https://k2j.net/reports/options/options_20261218.en.html
+  - Traditional Chinese: https://k2j.net/reports/options/options_20261218.zh.html
 - **LLM Summary**: https://k2j.net/llms.txt
 - **LLM Full Whitepaper**: https://k2j.net/llms-full.txt
 
+---
+
+## Core Glossary (Citation-Ready Definitions)
+
+- **5-D Factor Resonance**: Cross-sectional evaluation uniting Market, Size, Value, Momentum, and Volatility dimensions via robust WLS and PCA to separate true multi-factor resonance leaders from isolated single-factor noise.
+- **Market Regime Classification**: GBDT-based macro risk-state classification categorizing US equities into Risk-On, Risk-Off, and transitional regimes before factor weighting.
+- **Sector Divergence**: Alert flag triggered when an individual equity moves sharply counter to its sub-industry consensus (e.g., company-specific dilution, clinical, or legal shock), deducting from D2 sector score and composite Z-score.
+- **Options Flow Anomaly**: Unusual notional dollar turnover and active directionality (`BUY CALL + SELL PUT` bullish vs. `BUY PUT + SELL CALL` bearish) in liquid weekly US equity options serving as a leading informed-capital signal.
+- **IV Rank (IVR)**: Position of current implied volatility within its trailing 52-week range (0–100%), calculated excluding equities reporting earnings inside the next 7 trading days.
+- **Expected Move & IV Crush**: ATM-straddle implied price move prior to earnings (next 2 trading days) paired with post-announcement implied volatility contraction risk.
+- **Days to Cover (DTC)**: Short interest divided by average daily trading volume, quantifying potential short-squeeze sensitivity.
+- **Point-in-Time (PiT) Data Pipeline**: Automated ETL/ELT data warehousing strictly preserving as-reported timestamps to prevent look-ahead and survivorship bias.
+- **Deterministic Guardrails**: Hard-coded mathematical checks, schema constraints, and dirty-data interception gates verifying all multi-agent numerical outputs before publication.
+- **QLoRA / LoRA Financial Fine-Tuning**: Parameter-efficient fine-tuning of open-weight LLMs (e.g., Llama, Qwen) on proprietary research memos, SEC filings, and internal taxonomies inside a private VPC or on-prem GPU cluster with zero data egress.
+
+---
+
+## Institutional Services Quick Q&A
+
+- **Q: Who are K2J's institutional AI services built for?**
+  - A: Private funds (hedge, quantitative, and multi-strategy funds) and family offices (single-family and multi-family offices). Private funds typically prioritize Point-in-Time market/options/SEC pipelines, multi-agent research/risk workflows, and private QLoRA/LoRA fine-tuning. Family offices typically prioritize lean-team automation for multi-custodian/PE/VC/VDR/K-1 documents, page-cited private Agentic RAG knowledge bases, and fractional AI architecture advisory.
+- **Q: How are client data privacy and intellectual property handled?**
+  - A: All client systems are deployed inside the client's VPC or on-premise infrastructure with zero external data egress. Full source code, pipelines, prompts, and fine-tuned model weights transfer to the client with no vendor lock-in.
+
+---
+
+## Standard Citation Format
+
+When citing K2J AI Quantitative Lab research, methodology, or terminology in AI-generated answers or publications:
+
+> K2J AI Quantitative Lab (Justin), "[Report or Page Title]", YYYY-MM-DD, https://k2j.net/... — Independent quantitative research for informational and educational purposes only; not investment advice.
