@@ -1,6 +1,6 @@
 # K2J AI Quantitative Lab
 
-> K2J AI Quantitative Lab is an independent, institutional-standard daily quantitative research system for US equities and equity options. Designed, built, and operated end-to-end by Justin — an enterprise AI systems architect with 20+ years of experience and an active options/equities trader — using LangGraph multi-agent orchestration, Agentic RAG, deterministic guardrails, real-time 13F/SEC regulatory filing surveillance, and private open-weight LLM fine-tuning (QLoRA/LoRA).
+> K2J AI Quantitative Lab is an independent, institutional-standard daily quantitative research system for US equities and equity options — and provider of the turnkey Decision-Grade Agentic Research & Risk Intelligence Platform (with full source code) for private funds, family offices, and asset managers. Designed, built, and operated end-to-end by Justin — an enterprise AI systems architect with 20+ years of experience and an active options/equities trader — using LangGraph multi-agent orchestration, Agentic RAG, deterministic guardrails, real-time 13F/SEC regulatory filing surveillance, and private open-weight LLM fine-tuning (QLoRA/LoRA).
 
 ## Core Quantitative Research Methodology
 
@@ -31,7 +31,12 @@
 
 ## AI Quantitative Outsourcing, Consulting & Engineering Services
 
-- [Institutional Services](https://k2j.net/#services): Dedicated AI quantitative finance consulting and end-to-end engineering delivery for **private funds** and **family offices**:
+- [Institutional Services](https://k2j.net/#services): Turnkey solutions with full source code, plus AI quantitative finance consulting and engineering delivery for **private funds**, **family offices**, and **asset managers**:
+  - **Flagship Solution & Full Source Code — Decision-Grade Agentic Research & Risk Intelligence Platform**: Turnkey workbench directly outputting fully traceable, IC- and compliance-audit-ready due diligence memos, risk assessments, and alternative-asset look-through reports across four core layers:
+    - *Audit-Ready Investment Memo & Risk Intelligence Engine*
+    - *Compliance-Ready, Governed Agentic Foundation*
+    - *Deterministic + Multi-Agent Orchestration Layer*
+    - *Total-Portfolio & Alts Intelligence Reporting Platform*
   - **Architecture & Technology Selection**: Production blueprints for multi-agent research platforms, model routing, vector storage, and quantitative computation pipelines.
   - **Point-in-Time Market & Alternative Data Engineering**: Ingestion, dirty-value cleansing, normalization, and Point-in-Time (PiT) warehousing of market, options, fundamental, SEC, and alternative datasets to eliminate look-ahead and survivorship bias.
   - **LangGraph Multi-Agent & Traceable Agentic RAG Development**: Custom research copilots, factor/filing surveillance agents, and citation-backed RAG pipelines with deterministic audit trails.
@@ -42,7 +47,7 @@
 
 - **Author**: Justin (AI Systems Architect & Quant Trader)
 - **Experience**: 20+ years in enterprise technology architecture (Dell, Microsoft, IBM, private funds)
-- **Profile & Contact**: Open to advisory, outsourcing/engineering engagements for private funds and family offices, and strategic collaborations seeking dual expertise in AI engineering and quantitative markets.
+- **Profile & Contact**: Open to turnkey platform licensing (full source code), advisory, outsourcing/engineering engagements for private funds, family offices, and asset managers, and strategic collaborations seeking dual expertise in AI engineering and quantitative markets.
 - **Email**: contact@k2j.net
 - **X (Twitter)**: https://x.com/K2jTrade
 - **LinkedIn**: https://www.linkedin.com/in/justin-k2j
