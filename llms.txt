@@ -31,7 +31,7 @@
 
 ## AI Quantitative Outsourcing, Consulting & Engineering Services
 
-- [Institutional Services](https://k2j.net/#services): Turnkey solutions with full source code, plus AI quantitative finance consulting and engineering delivery for **private funds**, **family offices**, and **asset managers**:
+- [Services & Collaboration](https://k2j.net/#services): Direct offerings from Justin & K2J — turnkey solutions with full source code, plus AI quantitative finance consulting and engineering delivery for **private funds**, **family offices**, and **asset managers**:
   - **Flagship Solution & Full Source Code — Decision-Grade Agentic Research & Risk Intelligence Platform**: Turnkey workbench directly outputting fully traceable, IC- and compliance-audit-ready due diligence memos, risk assessments, and alternative-asset look-through reports across four core layers:
     - *Audit-Ready Investment Memo & Risk Intelligence Engine*
     - *Compliance-Ready, Governed Agentic Foundation*
@@ -54,7 +54,7 @@
 
 ## Key Links & Resources
 
-- [Official Website](https://k2j.net/): Homepage with methodology, institutional services, interactive FAQ, and dual report archive (Equities & Options).
+- [Official Website](https://k2j.net/): Homepage with methodology, services & collaboration, interactive FAQ, and dual report archive (Equities & Options).
 - [Methodology & Reading Guide](https://k2j.net/guide.html): Comprehensive guide on the 8 data pillars (100+ metrics), top-down macro-to-stock analytical logic, 5-D attribution formula, 20 focus equities screening funnel, and sector divergence forensics.
   - [Chinese Reading Guide](https://k2j.net/guide.zh.html)
   - [English Reading Guide](https://k2j.net/guide.en.html)
