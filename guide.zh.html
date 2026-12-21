@@ -11,7 +11,7 @@
 <meta name="keywords" content="美股量化, 期權異動, 波動率結構, IV Rank, Expected Move, IV Crush, DTC, 投研方法論, 研報導讀, 13F機構持倉, SEC申報, 聰明錢追蹤, 多因子歸因, 宏觀體制, 主題聚類, 板塊逆勢背離, Piotroski, Altman Z, Sloan Ratio, K2J AI Quantitative Lab">
 <meta name="author" content="Justin">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="theme-color" content="#0F1319">
+<meta name="theme-color" content="#F7F6F2">
 <meta name="format-detection" content="telephone=no">
 
 <!-- Canonical and Alternates -->
@@ -318,555 +318,35 @@
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-  :root{
-    --ink:#14181F;
-    --paper:#EEF0EB;
-    --paper-raise:#E4E7DF;
-    --steel:#5B6472;
-    --hairline:#D7DAD2;
-    --amber:#B8823A;
-    --amber-dim:#8E6A32;
-    --amber-bg:rgba(184,130,58,0.08);
-    --green:#2F6F52;
-    --green-bg:rgba(47,111,82,0.1);
-    --red:#9C3A3A;
-    --red-bg:rgba(156,58,58,0.1);
-    --navy:#1C2D42;
-    --hero-bg:#0F1319;
-    --hero-text:#E9EAE4;
-    --hero-line:rgba(233,234,228,0.14);
-    --serif: 'Noto Serif TC', 'Noto Serif SC', 'Fraunces', Georgia, serif;
-    --sans: 'Noto Sans TC', 'Noto Sans SC', 'IBM Plex Sans', -apple-system, sans-serif;
-    --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
-  }
-
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
-  }
-
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-
-  a{color:inherit;}
-  h1,h2,h3,h4{font-family:var(--serif); font-weight:600; margin:0;}
-
-  :focus-visible{
-    outline:2px solid var(--amber);
-    outline-offset:3px;
-  }
-
-  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
-  @media (max-width:640px){
-    .wrap{padding:0 16px;}
-  }
-
-  /* nav */
-  .nav{
-    position:sticky; top:0; z-index:20;
-    background:rgba(238,240,235,0.95);
-    backdrop-filter:blur(8px);
-    -webkit-backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--hairline);
-  }
-  .nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
-  .brand{font-family:var(--mono); font-weight:600; font-size:15px; letter-spacing:0.02em; text-decoration:none;}
-  .brand-sub{display:block; font-size:9.5px; letter-spacing:0.14em; color:var(--steel); font-weight:500; margin-top:2px;}
-  .nav-links{display:flex; gap:20px; font-size:13.5px; align-items:center;}
-  .nav-links a{text-decoration:none; color:var(--ink); opacity:0.8; transition:opacity .15s;}
-  .nav-links a:hover{opacity:1; color:var(--amber-dim);}
-  .lang-toggle{
-    font-family:var(--mono); font-size:12.5px; letter-spacing:0.03em;
-    background:none; border:1px solid var(--hairline); border-radius:20px;
-    padding:5px 12px; cursor:pointer; color:var(--ink); text-decoration:none;
-    display:inline-flex; align-items:center; gap:4px;
-    transition:all .15s;
-    touch-action:manipulation;
-  }
-  .lang-toggle:hover{border-color:var(--amber); color:var(--amber);}
-
-  @media (max-width:960px){
-    .nav .wrap{flex-wrap:wrap; height:auto; padding-top:10px; padding-bottom:8px; gap:8px;}
-    .nav-links{
-      order:3; width:100%; overflow-x:auto; padding-bottom:4px; gap:16px; font-size:12.5px;
-      scrollbar-width:none; -webkit-overflow-scrolling:touch;
-    }
-    .nav-links::-webkit-scrollbar{display:none;}
-    .nav-links a{white-space:nowrap; flex-shrink:0;}
-  }
-  @media (max-width:640px){
-    .brand{font-size:14px;}
-    .brand-sub{font-size:8.5px; letter-spacing:0.1em;}
-    .lang-toggle{font-size:11.5px; padding:4px 10px;}
-  }
-
-  /* hero */
-  .hero{
-    background:var(--hero-bg); color:var(--hero-text);
-    padding:72px 0 60px;
-    position:relative;
-    overflow:hidden;
-  }
-  .hero::before{
-    content:"";
-    position:absolute; inset:0;
-    background-image:
-      linear-gradient(var(--hero-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--hero-line) 1px, transparent 1px);
-    background-size:56px 56px;
-    -webkit-mask-image:linear-gradient(to bottom, black, transparent 85%);
-    mask-image:linear-gradient(to bottom, black, transparent 85%);
-    opacity:0.5;
-    pointer-events:none;
-  }
-  .hero .wrap{position:relative;}
-  .eyebrow{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase;
-    color:var(--amber); margin:0 0 16px; font-weight:600;
-  }
-  .hero h1{
-    font-size:clamp(24px, 3.4vw, 40px);
-    line-height:1.35;
-    max-width:920px;
-    margin-bottom:18px;
-    letter-spacing:0.01em;
-  }
-  .hero .subhead{
-    font-size:15.5px;
-    color:#C2C6BD;
-    max-width:860px;
-    margin-bottom:36px;
-    line-height:1.75;
-  }
-
-  @media (max-width:720px){
-    .hero{padding:44px 0 32px;}
-    .eyebrow{margin:0 0 12px; font-size:11px;}
-    .hero h1{margin-bottom:14px;}
-    .hero .subhead{font-size:14px; line-height:1.65; margin-bottom:24px;}
-  }
-
-  /* trust stats strip */
-  .trust-strip{
-    display:grid;
-    grid-template-columns:repeat(6, 1fr);
-    gap:1px;
-    background:var(--hero-line);
-    border:1px solid var(--hero-line);
-    margin-bottom:28px;
-    border-radius:2px;
-    overflow:hidden;
-  }
-  .trust-item{
-    background:rgba(15,19,25,0.85);
-    padding:16px 14px;
-    text-align:center;
-  }
-  .trust-num{
-    display:block; font-family:var(--mono); font-size:22px; font-weight:600;
-    color:var(--amber); margin-bottom:4px;
-  }
-  .trust-label{
-    display:block; font-size:11.5px; color:#A0A6AF; line-height:1.3;
-  }
-
-  @media (max-width:860px){
-    .trust-strip{grid-template-columns:repeat(3, 1fr);}
-  }
-  @media (max-width:520px){
-    .trust-strip{grid-template-columns:repeat(2, 1fr); margin-bottom:22px;}
-    .trust-item{padding:12px 8px;}
-    .trust-num{font-size:19px;}
-    .trust-label{font-size:11px;}
-  }
-
-  /* section general */
-  section{padding:68px 0;}
-  .section-head{margin-bottom:36px;}
-  .section-eyebrow{
-    font-family:var(--mono); font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase;
-    color:var(--amber-dim); margin-bottom:10px; display:block; font-weight:600;
-  }
-  h2{font-size:clamp(22px,2.4vw,28px); margin-bottom:12px; line-height:1.4;}
-  .section-lede{color:var(--steel); font-size:15px; max-width:840px; margin:0;}
-
-  @media (max-width:720px){
-    section{padding:44px 0;}
-    .section-head{margin-bottom:24px;}
-    .section-lede{font-size:14px; line-height:1.6;}
-  }
-
-  .bg-raise{background:var(--paper-raise); border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);}
-  .bg-dark{background:var(--hero-bg); color:var(--hero-text); border-top:1px solid rgba(233,234,228,0.1); border-bottom:1px solid rgba(233,234,228,0.1);}
-  .bg-dark .section-lede{color:#9BA1A8;}
-  .bg-dark .section-eyebrow{color:var(--amber);}
-
-  /* philosophy grid */
-  .philosophy-grid{
-    display:grid; grid-template-columns:1fr 1fr; gap:28px;
-  }
-  @media (max-width:768px){
-    .philosophy-grid{grid-template-columns:1fr; gap:16px;}
-  }
-
-  /* chapter table */
-  .chapter-grid{
-    display:flex; flex-direction:column; gap:12px; margin-top:24px;
-  }
-  .chapter-card{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:20px 24px;
-    display:grid;
-    grid-template-columns:56px 200px 1fr 220px;
-    gap:20px;
-    align-items:center;
-    transition:border-color .15s, box-shadow .15s;
-  }
-  .chapter-card:hover{border-color:var(--amber); box-shadow:0 2px 10px rgba(0,0,0,0.04);}
-  .chapter-num{
-    font-family:var(--mono); font-size:16px; font-weight:600; color:var(--amber-dim);
-  }
-  .chapter-title{font-size:15.5px; font-weight:600;}
-  .chapter-desc{font-size:13.5px; color:var(--steel); margin:0;}
-  .chapter-goal{
-    font-size:12.5px; font-family:var(--mono); background:var(--paper-raise);
-    padding:8px 12px; border-radius:2px; border-left:2px solid var(--amber);
-    color:var(--ink);
-  }
-
-  @media (max-width:860px){
-    .chapter-card{grid-template-columns:1fr; gap:10px; padding:16px;}
-    .chapter-goal{margin-top:4px;}
-  }
-
-  /* top-down flow chart */
-  .flow-banner{
-    background:var(--paper-raise);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:28px 32px;
-    margin-bottom:32px;
-  }
-  .flow-title{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-    color:var(--amber-dim); font-weight:600; margin-bottom:18px; display:block;
-  }
-  .flow-steps{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; position:relative;
-  }
-  .flow-step{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    padding:20px;
-    border-radius:2px;
-    position:relative;
-  }
-  .flow-step-num{
-    font-family:var(--mono); font-size:11px; color:var(--amber-dim); font-weight:600; margin-bottom:6px; display:block;
-  }
-  .flow-step h3{font-size:15px; margin-bottom:8px;}
-  .flow-step p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-
-  @media (max-width:760px){
-    .flow-banner{padding:18px 16px; margin-bottom:24px;}
-    .flow-steps{grid-template-columns:1fr; gap:12px;}
-    .flow-step{padding:16px;}
-  }
-
-  /* 8 data categories grid */
-  .data-cat-grid{
-    display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; margin-top:28px;
-  }
-  .data-cat-card{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:24px;
-    display:flex; flex-direction:column; justify-content:space-between;
-    transition:border-color .15s;
-  }
-  .data-cat-card:hover{border-color:var(--amber);}
-  .data-cat-header{
-    display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px;
-    flex-wrap:wrap; gap:6px;
-  }
-  .data-cat-badge{
-    font-family:var(--mono); font-size:11px; font-weight:600; color:var(--amber-dim);
-    background:var(--amber-bg); padding:3px 8px; border-radius:2px;
-  }
-  .data-cat-count{
-    font-family:var(--mono); font-size:11px; color:var(--steel);
-  }
-  .data-cat-card h3{font-size:16px; margin-bottom:8px;}
-  .data-cat-question{
-    font-size:13px; color:var(--ink); font-weight:500; margin-bottom:12px;
-    background:rgba(184,130,58,0.06); padding:6px 10px; border-radius:2px; border-left:2px solid var(--amber);
-  }
-  .data-cat-fields{
-    font-family:var(--mono); font-size:11px; color:var(--steel); line-height:1.55;
-    background:var(--paper-raise); padding:10px 12px; border-radius:2px; margin-bottom:12px;
-    word-break:break-word; overflow-wrap:break-word;
-  }
-  .data-cat-role{
-    font-size:12.5px; color:#444B56; margin:0; line-height:1.5;
-  }
-
-  @media (max-width:760px){
-    .data-cat-grid{grid-template-columns:1fr; gap:14px; margin-top:20px;}
-    .data-cat-card{padding:18px 16px;}
-  }
-
-  /* 3-layer funnel */
-  .funnel-wrap{
-    display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; margin-top:28px;
-  }
-  .funnel-steps{
-    display:flex; flex-direction:column; gap:14px;
-  }
-  .funnel-box{
-    padding:18px 20px; border-radius:2px; border:1px solid var(--hairline);
-    background:var(--paper); position:relative;
-  }
-  .funnel-box.l1{border-left:4px solid var(--amber-dim); width:100%;}
-  .funnel-box.l2{border-left:4px solid var(--amber); width:95%;}
-  .funnel-box.l3{border-left:4px solid var(--green); width:90%;}
-  .funnel-box h3{font-size:15px; margin-bottom:6px;}
-  .funnel-box p{font-size:13px; color:var(--steel); margin:0;}
-
-  @media (max-width:768px){
-    .funnel-wrap{grid-template-columns:1fr; gap:20px; margin-top:20px;}
-    .funnel-box.l2, .funnel-box.l3{width:100%;}
-    .funnel-box{padding:16px;}
-  }
-
-  /* formula card */
-  .formula-card{
-    background:var(--paper-raise); border:1px solid var(--hairline);
-    padding:16px 14px; border-radius:2px; font-family:var(--mono);
-    font-size:clamp(11px, 2.9vw, 14px); text-align:center; margin-bottom:20px;
-    overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch;
-  }
-
-  /* 5D matrix cards */
-  .matrix-grid{
-    display:grid; grid-template-columns:repeat(5, 1fr); gap:12px; margin-top:24px;
-  }
-  .matrix-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    padding:18px 16px; border-radius:2px;
-  }
-  .matrix-code{font-family:var(--mono); font-size:13px; font-weight:600; color:var(--amber-dim); margin-bottom:4px; display:block;}
-  .matrix-weight{font-family:var(--mono); font-size:11px; color:var(--steel); margin-bottom:10px; display:block;}
-  .matrix-card h3{font-size:14.5px; margin-bottom:8px;}
-  .matrix-card p{font-size:12.5px; color:var(--steel); margin:0; line-height:1.45;}
-
-  @media (max-width:960px){
-    .matrix-grid{grid-template-columns:repeat(2, 1fr);}
-  }
-  @media (max-width:540px){
-    .matrix-grid{grid-template-columns:1fr; gap:10px; margin-top:16px;}
-    .matrix-card{padding:16px 14px;}
-  }
-
-  /* divergence highlight banner */
-  .divergence-box{
-    background:linear-gradient(135deg, rgba(156,58,58,0.06) 0%, rgba(184,130,58,0.06) 100%);
-    border:1.5px solid rgba(184,130,58,0.5);
-    border-radius:2px;
-    padding:32px 36px;
-    margin-top:24px;
-  }
-  .divergence-tag{
-    display:inline-flex; align-items:center; gap:6px;
-    background:var(--amber); color:#181207; font-weight:600; font-family:var(--mono);
-    font-size:11.5px; letter-spacing:0.06em; padding:3px 10px; border-radius:2px; margin-bottom:14px;
-  }
-  .divergence-grid{
-    display:grid; grid-template-columns:1.2fr 1fr; gap:32px; align-items:start; margin-top:20px;
-  }
-  .divergence-card{
-    background:var(--paper); border:1px solid var(--hairline); padding:20px; border-radius:2px;
-  }
-  .divergence-card h4{font-size:14.5px; margin-bottom:8px; color:var(--red);}
-
-  @media (max-width:800px){
-    .divergence-grid{grid-template-columns:1fr; gap:16px;}
-    .divergence-box{padding:20px 16px; margin-top:18px;}
-  }
-
-  /* case study cards */
-  .case-grid{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; margin-top:28px;
-  }
-  .case-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    border-radius:2px; padding:22px; display:flex; flex-direction:column; justify-content:space-between;
-    transition:border-color .15s;
-  }
-  .case-card:hover{border-color:var(--amber);}
-  .case-badge-row{display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;}
-  .case-ticker{font-family:var(--mono); font-size:18px; font-weight:600; letter-spacing:0.02em;}
-  .case-ret{font-family:var(--mono); font-size:14px; font-weight:600; padding:2px 8px; border-radius:2px;}
-  .case-ret.up{background:var(--green-bg); color:var(--green);}
-  .case-ret.down{background:var(--red-bg); color:var(--red);}
-  .case-type{font-family:var(--mono); font-size:11px; color:var(--amber-dim); margin-bottom:10px; display:block; font-weight:600;}
-  .case-card h3{font-size:15px; margin-bottom:8px;}
-  .case-card p{font-size:13px; color:var(--steel); margin:0 0 14px; line-height:1.5;}
-  .case-metrics{
-    background:var(--paper-raise); padding:10px 12px; border-radius:2px; font-family:var(--mono);
-    font-size:11.5px; color:var(--ink); line-height:1.6;
-  }
-
-  @media (max-width:860px){
-    .case-grid{grid-template-columns:1fr; gap:14px; margin-top:20px;}
-    .case-card{padding:18px 16px;}
-  }
-
-  /* 4-step workflow */
-  .workflow-grid{
-    display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; margin-top:28px;
-  }
-  .workflow-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    border-radius:2px; padding:22px 18px; text-align:left;
-  }
-  .workflow-step{
-    font-family:var(--mono); font-size:12px; color:var(--amber-dim); font-weight:600; margin-bottom:6px; display:block;
-  }
-  .workflow-time{
-    display:inline-block; font-family:var(--mono); font-size:10.5px; background:var(--amber-bg);
-    color:var(--amber-dim); padding:2px 6px; border-radius:2px; margin-bottom:12px;
-  }
-  .workflow-card h3{font-size:15px; margin-bottom:8px;}
-  .workflow-card p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-
-  @media (max-width:860px){
-    .workflow-grid{grid-template-columns:repeat(2, 1fr);}
-  }
-  @media (max-width:480px){
-    .workflow-grid{grid-template-columns:1fr; gap:10px; margin-top:18px;}
-    .workflow-card{padding:16px 14px;}
-  }
-
-  /* accordion dictionary */
-  .dict-list{display:flex; flex-direction:column; gap:10px; margin-top:28px;}
-  .dict-item{
-    background:var(--paper); border:1px solid var(--hairline); border-radius:2px;
-    transition:border-color .15s;
-  }
-  .dict-item:hover{border-color:var(--amber);}
-  .dict-item[open]{border-color:var(--amber-dim);}
-  .dict-summary{
-    padding:14px 18px; font-weight:600; cursor:pointer; list-style:none;
-    display:flex; justify-content:space-between; align-items:center; font-size:15px;
-    gap:10px; touch-action:manipulation;
-  }
-  .dict-summary::-webkit-details-marker{display:none;}
-  .dict-term{font-family:var(--mono); font-size:14px; color:var(--ink); word-break:break-word;}
-  .dict-tag{font-family:var(--mono); font-size:10.5px; color:var(--amber-dim); background:var(--amber-bg); padding:2px 8px; border-radius:2px; flex-shrink:0;}
-  .dict-body{
-    padding:0 18px 16px; font-size:13.5px; color:var(--steel); line-height:1.6;
-    border-top:1px solid var(--hairline); padding-top:12px; margin-top:4px;
-  }
-
-  /* CTA row */
-  .cta-row{display:flex; gap:14px; flex-wrap:wrap;}
-  .cta-primary{
-    display:inline-flex; align-items:center; gap:8px;
-    background:var(--amber); color:#181207;
-    font-weight:600; font-size:15px;
-    padding:13px 24px; border-radius:2px;
-    text-decoration:none;
-    transition:background .15s;
-    touch-action:manipulation;
-  }
-  .cta-primary:hover{background:#CB934A;}
-  .cta-secondary{
-    display:inline-flex; align-items:center; gap:8px;
-    background:none; color:var(--ink);
-    font-weight:600; font-size:15px;
-    padding:12px 22px; border-radius:2px;
-    border:1px solid var(--hairline);
-    text-decoration:none;
-    transition:all .15s;
-    touch-action:manipulation;
-  }
-  .cta-secondary:hover{border-color:var(--amber); color:var(--amber);}
-
-  @media (max-width:540px){
-    .cta-row{flex-direction:column; align-items:stretch;}
-    .cta-primary, .cta-secondary{justify-content:center; text-align:center; width:100%; padding:12px 16px; font-size:14.5px;}
-  }
-
-  /* Key Takeaways & GEO Citation Box */
-  .takeaway-section{padding:48px 0 0;}
-  .takeaway-box{
-    background:var(--paper-raise);
-    border:1.5px solid var(--hairline);
-    border-left:4px solid var(--amber);
-    padding:28px 32px;
-    border-radius:2px;
-  }
-  .takeaway-grid{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:18px;
-  }
-  .takeaway-card{
-    background:var(--paper); border:1px solid var(--hairline); padding:16px 18px; border-radius:2px;
-  }
-  .takeaway-card h3{font-size:14.5px; margin-bottom:6px; color:var(--ink); font-weight:600;}
-  .takeaway-card p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-  @media (max-width:768px){
-    .takeaway-grid{grid-template-columns:1fr; gap:12px;}
-    .takeaway-box{padding:20px 16px;}
-  }
-
-  footer{border-top:1px solid var(--hairline); padding:40px 0 50px;}
-  .disclaimer{font-size:12.5px; color:var(--steel); max-width:880px; line-height:1.6; margin-bottom:18px;}
-  .footer-bottom{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-family:var(--mono); font-size:11.5px; color:var(--steel);}
-  .footer-links{display:flex; gap:18px;}
-  .footer-links a{color:var(--steel); text-decoration:none;}
-  .footer-links a:hover{color:var(--ink); text-decoration:underline;}
-
-  @media (max-width:640px){
-    .footer-bottom{flex-direction:column; align-items:flex-start; gap:12px;}
-    .footer-links{gap:14px; flex-wrap:wrap;}
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="guide-page">
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="/">K2J<span class="brand-sub">AI QUANTITATIVE LAB</span></a>
-    <nav class="nav-links" aria-label="Main Navigation">
-      <a href="/#research">研究方法</a>
-      <a href="#structure">章節結構</a>
-      <a href="#data-system">8大類數據</a>
-      <a href="#funnel">標的篩選</a>
-      <a href="#attribution">5維歸因</a>
+<header class="site-nav">
+  <div class="container nav-inner">
+    <a class="brand-lockup" href="/" aria-label="K2J AI Quantitative Lab">
+      <svg class="brand-emblem" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4L28 11L16 18L4 11L16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 17.5L16 24.5L28 17.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/><path d="M4 22.5L16 29L28 22.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/></svg>
+      <span class="brand-wordmark">
+        <span class="brand-k2j">K2J</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-descriptor">AI Quantitative Lab</span>
+      </span>
+    </a>
+    <nav class="nav-menu" aria-label="Guide Navigation">
+      <a href="#structure">報表結構</a>
+      <a href="#data-system">8 大數據</a>
+      <a href="#funnel">20 股遴選</a>
+      <a href="#attribution">5 維歸因</a>
       <a href="#divergence">逆勢背離</a>
       <a href="#cases">案例拆解</a>
-      <a href="#workflow">4步解讀</a>
       <a href="#dictionary">指標字典</a>
-      <a href="/#archive">報告歸檔</a>
+      <a href="/reports/">研報歸檔</a>
     </nav>
-    <a class="lang-toggle" href="./guide.en.html">
-      <span>EN</span> / <strong>中文</strong>
-    </a>
+    <div class="nav-actions">
+      <a class="nav-lang-toggle" href="./guide.en.html">EN</a>
+    </div>
   </div>
 </header>
 
@@ -909,7 +389,7 @@
 
     <div class="cta-row">
       <a class="cta-primary" href="/#archive">查閱最新每日報告 →</a>
-      <a class="cta-secondary" href="#structure" style="color:var(--hero-text); border-color:var(--hero-line);">開始閱讀導讀指南 ↓</a>
+      <a class="cta-secondary" href="#structure" style="color:var(--ink); border-color:var(--rule-strong);">開始閱讀導讀指南 ↓</a>
     </div>
   </div>
 </section>
@@ -920,7 +400,7 @@
     <div class="takeaway-box">
       <span class="section-eyebrow" style="margin-bottom:6px;">EXECUTIVE SUMMARY · 核心要點速覽</span>
       <h2 id="takeaways-title" style="font-size:18px; margin:0 0 10px;">K2J 量化投研框架三大核心支柱 (Key Takeaways)</h2>
-      <p style="font-size:13.5px; color:var(--steel); margin:0; line-height:1.6;">
+      <p style="font-size:13.5px; color:var(--ink-secondary); margin:0; line-height:1.6;">
         供投資者與 AI 搜索引擎快速引用的核心技術結論：
       </p>
       <div class="takeaway-grid">
@@ -953,17 +433,17 @@
     </div>
 
     <div class="philosophy-grid">
-      <div style="background:var(--paper-raise); border:1px solid var(--hairline); padding:26px; border-radius:2px;">
-        <h3 style="font-size:16px; margin-bottom:12px; color:var(--red);">❌ 我們堅決不做的（徹底剝離）</h3>
-        <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--steel); line-height:1.8;">
+      <div style="background:var(--surface-subtle); border:1px solid var(--rule); padding:26px; border-radius:2px;">
+        <h3 style="font-size:16px; margin-bottom:12px; color:var(--status-neg);">我們堅決不做的（徹底剝離）</h3>
+        <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--ink-secondary); line-height:1.8;">
           <li><strong>無腦量化薦股</strong>：不提供任何誘導性買入/賣出指令。</li>
           <li><strong>機械點位預測</strong>：不給出主觀的所謂“精準支撐位與止盈點”。</li>
           <li><strong>單一消息面解讀</strong>：不依據單條新聞做斷章取義的行情猜測。</li>
           <li><strong>黑盒黑箱輸出</strong>：絕不給出無法量化審計的神祕分數。</li>
         </ul>
       </div>
-      <div style="background:var(--paper-raise); border:1px solid var(--hairline); padding:26px; border-radius:2px;">
-        <h3 style="font-size:16px; margin-bottom:12px; color:var(--green);">✅ 研報真正回答的核心問題</h3>
+      <div style="background:var(--surface-subtle); border:1px solid var(--rule); padding:26px; border-radius:2px;">
+        <h3 style="font-size:16px; margin-bottom:12px; color:var(--status-live);">研報真正回答的核心問題</h3>
         <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--ink); line-height:1.8;">
           <li><strong>大盤處於什麼體制？</strong> 宏觀風險偏好是進攻 (Risk-On) 還是防禦 (Risk-Off)？</li>
           <li><strong>聰明資金流向了哪裏？</strong> 萬億機構資金在哪些細分產業悄然抱團？</li>
@@ -1014,49 +494,49 @@
         <span class="chapter-num">00</span>
         <div class="chapter-title">核心要點速覽</div>
         <p class="chapter-desc">AI 驅動的事實高密度速覽摘要，包含大盤體制、多頭主線、承壓逆勢背離與核心看點。</p>
-        <div class="chapter-goal">⏱️ 30 秒速覽核心全局結論</div>
+        <div class="chapter-goal">⏱30 秒速覽核心全局結論</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">01</span>
         <div class="chapter-title">市場環境與宏觀圖景</div>
         <p class="chapter-desc">大盤體制評定看板、四大基準 ETF 點位漲跌幅、全市場上漲/下跌標的數量及比例、宏觀深度敘事。</p>
-        <div class="chapter-goal">🎯 先定大局：明確順風或逆風</div>
+        <div class="chapter-goal">先定大局：明確順風或逆風</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">02</span>
         <div class="chapter-title">產業共振與主題簇畫像</div>
         <p class="chapter-desc">展示上漲共振主題簇與下跌承壓主題簇，呈現各簇樣本數、同向率、1D/1M 均值、Z-Score 與代表標的。</p>
-        <div class="chapter-goal">🧭 再看賽道：追蹤資金輪動主線</div>
+        <div class="chapter-goal">再看賽道：追蹤資金輪動主線</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">03</span>
         <div class="chapter-title">個股摘要與核心洞察</div>
         <p class="chapter-desc">多頭與空頭精選標的摘要列表（代碼下劃線直達卡片）、逆勢背離標的高亮警示與組合策略風控建議。</p>
-        <div class="chapter-goal">⚡ 一屏速查 20 股多空全貌</div>
+        <div class="chapter-goal">一屏速查 20 股多空全貌</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">04</span>
         <div class="chapter-title">5 維歸因上漲代表標的研究</div>
         <p class="chapter-desc">Top 10 上漲標的深度卡片：異動因果、5 維歸因與量價微觀解構、6 維商業護城河、華爾街目標價與財報預警。</p>
-        <div class="chapter-goal">🔍 深入多頭：講透爲什麼漲</div>
+        <div class="chapter-goal">深入多頭：講透爲什麼漲</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">05</span>
         <div class="chapter-title">5 維歸因下跌代表標的研究</div>
         <p class="chapter-desc">Top 10 下跌標的深度卡片：破位殺跌因果、法務排雷體檢、極端逆勢背離獨立 AI 破案分析。</p>
-        <div class="chapter-goal">🛡️ 深入空頭：拆解爲什麼跌與排雷</div>
+        <div class="chapter-goal">深入空頭：拆解爲什麼跌與排雷</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">06</span>
         <div class="chapter-title">全域精選總覽表</div>
         <p class="chapter-desc">20 支入選標的的 10 列核心指標橫向矩陣對比（方向、代碼、行業、得分、共振度、現價、漲跌幅、相對成交量、健康度、財報日）。</p>
-        <div class="chapter-goal">📊 一表橫向對比多空全陣營</div>
+        <div class="chapter-goal">一表橫向對比多空全陣營</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">07</span>
         <div class="chapter-title">量化模型方法論</div>
         <p class="chapter-desc">5 維量化歸因權重公式、D1–D5 指標映射與排雷四大模型閾值說明，保證全流程可量化、可審計。</p>
-        <div class="chapter-goal">📐 驗證評分機制與算法數學嚴謹度</div>
+        <div class="chapter-goal">驗證評分機制與算法數學嚴謹度</div>
       </div>
     </div>
   </div>
@@ -1082,7 +562,7 @@
             <span class="data-cat-count">≈ 22 項指標</span>
           </div>
           <h3>資產身份、股本流動性與華爾街預期</h3>
-          <div class="data-cat-question">💡 解決問題：標的屬於什麼賽道？盤子有多大？華爾街預期差有多大？</div>
+          <div class="data-cat-question">解決問題：標的屬於什麼賽道？盤子有多大？華爾街預期差有多大？</div>
           <div class="data-cat-fields">
             type, subtype, exchange, market, sector, industry, cusip, isin, figi, number_of_shareholders, total_shares_outstanding, float_shares_outstanding, float_shares_percent_calc, earnings_release_date, earnings_release_next_date, price_target_average, target_price_performance, Recommend.All
           </div>
@@ -1098,12 +578,12 @@
             <span class="data-cat-count">≈ 52 項指標</span>
           </div>
           <h3>盤中實體、多週期突破與夜盤異動</h3>
-          <div class="data-cat-question">💡 解決問題：是主力真金白銀逼空搶籌，還是高開低走誘多出貨？</div>
+          <div class="data-cat-question">解決問題：是主力真金白銀逼空搶籌，還是高開低走誘多出貨？</div>
           <div class="data-cat-fields">
             open, high, low, close, gap, change, change_from_open, volume, volume_change, average_volume_10d/30d/60d/90d, relative_volume, Value.Traded (Turnover), Volatility.D/W/M, beta_1/3/5Y, Perf.W/1M/3M/6M/Y/YTD, High/Low.1M/3M/6M/52W/ATH/ATL, premarket/postmarket_open/high/low/close/volume/gap
           </div>
         </div>
-        <p class="data-cat-role"><strong>歸因價值</strong>：支撐 <strong>D3 資金流向微觀結構</strong>（通過 `change_from_open` 與 VWAP 偏離度打標 `BULLISH_DRIVE` vs `FADING_GAP_DUMP` 出貨懲罰）；支撐 <strong>D4 突破判定</strong>（ATH 新高、52周突破 vs 破位新低）。</p>
+        <p class="data-cat-role"><strong>歸因價值</strong>：支撐 <strong>D3 資金流向微觀結構</strong>（通過 <code>change_from_open</code> 與 VWAP 偏離度打標 <code>BULLISH_DRIVE</code> vs <code>FADING_GAP_DUMP</code> 出貨懲罰）；支撐 <strong>D4 突破判定</strong>（ATH 新高、52周突破 vs 破位新低）。</p>
       </div>
 
       <!-- Category 3 -->
@@ -1114,7 +594,7 @@
             <span class="data-cat-count">≈ 56 項指標</span>
           </div>
           <h3>均線通道、動量震盪器與 5 大流派樞軸點</h3>
-          <div class="data-cat-question">💡 解決問題：當前趨勢強度如何？機構平均建倉成本線在哪裏？</div>
+          <div class="data-cat-question">解決問題：當前趨勢強度如何？機構平均建倉成本線在哪裏？</div>
           <div class="data-cat-fields">
             SMA 5/20/50/100/200, EMA 5/10/20/50/100/200, HullMA9, Ichimoku (Tenkan/Kijun/Span A/B), RSI (14), Stochastic, Stoch.RSI, ADX (+DI/-DI), ATR, ADR, CCI20, Williams %R, Momentum, ROC, UO, AO, BBPower, VWAP, VWMA, BB.upper/lower/basis, ChaikinMoneyFlow (CMF), MoneyFlow (MFI), P.SAR, Pivot Points (Camarilla, Classic, DeMark, Fibonacci, Woodie)
           </div>
@@ -1130,7 +610,7 @@
             <span class="data-cat-count">≈ 31 項指標</span>
           </div>
           <h3>利潤表、現金流量表與資產負債表 (TTM &amp; FQ)</h3>
-          <div class="data-cat-question">💡 解決問題：公司真實造血能力如何？賬面繁榮是否有真實現金流支撐？</div>
+          <div class="data-cat-question">解決問題：公司真實造血能力如何？賬面繁榮是否有真實現金流支撐？</div>
           <div class="data-cat-fields">
             total_revenue_ttm/fq, gross_profit_ttm/fq, ebit_ttm, ebitda_ttm/fq, net_income_ttm/fq, basic/diluted_eps_ttm, research_and_dev_ttm/fq, cash_f_operating_activities_ttm/fq, free_cash_flow_ttm/fq, capital_expenditures_ttm/fq, cash_n_equivalents_fq, total_assets_fq, total_liabilities_fq, net_debt_fq, total_equity_fq, goodwill_fq
           </div>
@@ -1146,7 +626,7 @@
             <span class="data-cat-count">≈ 15 項指標</span>
           </div>
           <h3>經典估值乘數與真實企業現金流倍數</h3>
-          <div class="data-cat-question">💡 解決問題：股價是否被高估？基於企業現金流的安全邊際有多大？</div>
+          <div class="data-cat-question">解決問題：股價是否被高估？基於企業現金流的安全邊際有多大？</div>
           <div class="data-cat-fields">
             market_cap_basic, price_earnings_ttm (P/E), price_earnings_growth_ttm (PEG), price_sales (P/S), price_book_fq (P/B), price_free_cash_flow_ttm (P/FCF), ev_to_ebitda_ttm, enterprise_value_to_ebit_ttm, enterprise_value_to_revenue_ttm, enterprise_value_to_free_cash_flow_ttm, earnings_yield_recent, buyback_yield_recent
           </div>
@@ -1162,7 +642,7 @@
             <span class="data-cat-count">≈ 8 項指標</span>
           </div>
           <h3>營收、利潤、現金流與資產負債擴張速度</h3>
-          <div class="data-cat-question">💡 解決問題：公司處於成長加速期、成熟平臺期還是衰退出清期？</div>
+          <div class="data-cat-question">解決問題：公司處於成長加速期、成熟平臺期還是衰退出清期？</div>
           <div class="data-cat-fields">
             total_revenue_yoy_growth_ttm, gross_profit_yoy_growth_ttm, ebitda_yoy_growth_ttm, net_income_yoy_growth_ttm, free_cash_flow_yoy_growth_ttm, capital_expenditures_yoy_growth_ttm, total_assets_yoy_growth_fq, total_debt_yoy_growth_fq
           </div>
@@ -1178,7 +658,7 @@
             <span class="data-cat-count">≈ 20 項指標</span>
           </div>
           <h3>回報率質量與經典信用/破產/盈餘操縱排雷</h3>
-          <div class="data-cat-question">💡 解決問題：是否存在財務暴雷、盈餘操縱或破產隱患？</div>
+          <div class="data-cat-question">解決問題：是否存在財務暴雷、盈餘操縱或破產隱患？</div>
           <div class="data-cat-fields">
             return_on_equity (ROE), return_on_assets (ROA), return_on_invested_capital (ROIC), gross_margin, operating_margin, net_margin, current_ratio, quick_ratio, debt_to_equity, altman_z_score_ttm, piotroski_f_score_ttm, sloan_ratio_ttm, zmijewski_score_ttm
           </div>
@@ -1194,7 +674,7 @@
             <span class="data-cat-count">≈ 8 項指標</span>
           </div>
           <h3>股息收益率、回購分紅與資本配置質量</h3>
-          <div class="data-cat-question">💡 解決問題：管理層是否注重股東回報？現金分紅是否具備可持續性？</div>
+          <div class="data-cat-question">解決問題：管理層是否注重股東回報？現金分紅是否具備可持續性？</div>
           <div class="data-cat-fields">
             dividends_yield, dividend_yield_indicated, dps_ttm, dps_common_stock_prim_issue_yoy_growth_fy, continuous_dividend_growth, continuous_dividend_payout, dividend_payout_ratio_ttm, total_cash_dividends_paid_ttm
           </div>
@@ -1219,34 +699,34 @@
     <div class="funnel-wrap">
       <div class="funnel-steps">
         <div class="funnel-box l1">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--amber-dim); font-weight:600;">第 1 層 · 極值焦點必選 (2 席)</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--accent); font-weight:600;">第 1 層 · 極值焦點必選 (2 席)</span>
           <h3>全市場極值焦點鎖定</h3>
           <p>全市場單日漲幅最大個股與跌幅最大個股自動佔位。若個股與板塊嚴重背離，打標爲 <code>EXTREMA_DIVERGENCE</code>（逆勢背離焦點），確保市場極端暴漲或暴跌黑天鵝不被漏掉。</p>
         </div>
         <div class="funnel-box l2">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--amber); font-weight:600;">第 2 層 · 5 維共振主線選拔 (18 席)</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--accent); font-weight:600;">第 2 層 · 5 維共振主線選拔 (18 席)</span>
           <h3>多因子共振引擎排序</h3>
           <p>剩餘 18 席嚴格由 5 維歸因模型篩選：共振星級 (<code>5/5★</code> → <code>4/5</code> → <code>3/5</code>) 優先 + 綜合歸因得分 + 行業同向率 (≥50%) 抗噪音過濾，剔除孤立無合力的雜音個案。</p>
         </div>
         <div class="funnel-box l3">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--green); font-weight:600;">第 3 層 · 產業多樣性硬約束</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--status-live); font-weight:600;">第 3 層 · 產業多樣性硬約束</span>
           <h3>防止行業過度集中</h3>
           <p>同一主題簇最多允許 3 只入選，同一細分行業最多允許 3 只入選。強制分散以全面覆蓋當日市場上所有核心產業主線，杜絕整份研報被單一板塊刷屏。</p>
         </div>
       </div>
 
-      <div style="background:var(--paper); border:1px solid var(--hairline); padding:24px; border-radius:2px;">
+      <div style="background:var(--bg); border:1px solid var(--rule); padding:24px; border-radius:2px;">
         <h3 style="font-size:16px; margin-bottom:12px;">遴選出來的標的有什麼鮮明特徵？</h3>
         <div style="margin-bottom:14px;">
-          <span style="font-family:var(--mono); font-size:12px; color:var(--green); font-weight:600; display:block; margin-bottom:4px;">🟢 多頭核心代表標的特徵</span>
-          <p style="font-size:13px; color:var(--steel); margin:0;">
-            高歸因共振星級 (`5/5★` 或 `4/5`)、K 線實體真實搶籌 (`BULLISH_DRIVE`)、收盤價站上 VWAP、多週期平臺突破 (ATH/52W)、財務造血健康 (Piotroski ≥ 3, Altman Z ≥ 1.81, Sloan ≤ 10%)、行業資金抱團順風。
+          <span style="font-family:var(--font-mono); font-size:12px; color:var(--status-live); font-weight:600; display:block; margin-bottom:4px;">多頭核心代表標的特徵</span>
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0;">
+            高歸因共振星級 (<code>5/5★</code> 或 <code>4/5</code>)、K 線實體真實搶籌 (<code>BULLISH_DRIVE</code>)、收盤價站上 VWAP、多週期平臺突破 (ATH/52W)、財務造血健康 (Piotroski ≥ 3, Altman Z ≥ 1.81, Sloan ≤ 10%)、行業資金抱團順風。
           </p>
         </div>
         <div>
-          <span style="font-family:var(--mono); font-size:12px; color:var(--red); font-weight:600; display:block; margin-bottom:4px;">🔴 空頭承壓與排雷標的特徵</span>
-          <p style="font-size:13px; color:var(--steel); margin:0;">
-            板塊系統性破位殺跌 (`BEARISH_DUMP`)、資金持續淨流出 (CMF < 0)、財務脆弱 (低 F-Score、困境 Altman Z、盈餘操縱 Sloan 紅旗)，或者觸發突發公司特異性利空導致的**板塊逆勢背離閃崩**。
+          <span style="font-family:var(--font-mono); font-size:12px; color:var(--status-neg); font-weight:600; display:block; margin-bottom:4px;">空頭承壓與排雷標的特徵</span>
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0;">
+            板塊系統性破位殺跌 (<code>BEARISH_DUMP</code>)、資金持續淨流出 (CMF &lt; 0)、財務脆弱 (低 F-Score、困境 Altman Z、盈餘操縱 Sloan 紅旗)，或者觸發突發公司特異性利空導致的<strong>板塊逆勢背離閃崩</strong>。
           </p>
         </div>
       </div>
@@ -1303,10 +783,10 @@
     </div>
 
     <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-      <span style="font-size:13px; font-weight:600; color:var(--steel);">共振星級標識說明：</span>
-      <span style="font-family:var(--mono); font-size:12px; background:var(--amber); color:#181207; font-weight:600; padding:2px 8px; border-radius:2px;">5/5★ 五維全能共振 (頂級重點 Highlight)</span>
-      <span style="font-family:var(--mono); font-size:12px; background:rgba(28,45,66,0.12); color:var(--navy); font-weight:600; padding:2px 8px; border-radius:2px; border:1px solid rgba(28,45,66,0.3);">4/5 強共振歸因 (次級重點)</span>
-      <span style="font-family:var(--mono); font-size:12px; background:var(--paper-raise); color:var(--steel); padding:2px 8px; border-radius:2px; border:1px solid var(--hairline);">3/5 主流歸因 (常規展示)</span>
+      <span style="font-size:13px; font-weight:600; color:var(--ink-secondary);">共振星級標識說明：</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--btn-bg); color:var(--btn-fg); font-weight:600; padding:2px 8px; border-radius:2px;">5/5★ 五維全能共振 (頂級重點 Highlight)</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--accent-soft); color:var(--accent); font-weight:600; padding:2px 8px; border-radius:2px; border:1px solid var(--accent-border);">4/5 強共振歸因 (次級重點)</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--surface-subtle); color:var(--ink-secondary); padding:2px 8px; border-radius:2px; border:1px solid var(--rule);">3/5 主流歸因 (常規展示)</span>
     </div>
   </div>
 </section>
@@ -1323,7 +803,7 @@
     </div>
 
     <div class="divergence-box">
-      <span class="divergence-tag">⚠️ 核心警示機制 · SECTOR DIVERGENCE</span>
+      <span class="divergence-tag">核心警示機制 · SECTOR DIVERGENCE</span>
       <h3 style="font-size:20px; margin-bottom:12px;">個股走勢脫離行業大勢：絕非單純的領跌或做空代表</h3>
       <p style="font-size:14.5px; color:var(--ink); line-height:1.7; margin:0;">
         當一隻個股的漲跌事實與所屬細分行業整體行情發生嚴重矛盾與撕裂時（例如黃金板塊全線均漲 +2.81%，80% 個股大漲，但某隻金礦股卻突發暴跌 -9.35%），這絕不是正常的順勢回調，而是觸發了<strong>公司特異性突發黑天鵝</strong>。
@@ -1331,21 +811,21 @@
 
       <div class="divergence-grid">
         <div>
-          <h4 style="font-size:15px; margin-bottom:10px; color:var(--amber-dim);">⚙️ K2J 模型的量化處理與懲罰邏輯</h4>
-          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--steel); line-height:1.75;">
-            <li><strong>D2 板塊共動強行扣分</strong>：強制賦予懲罰性負分 <code>-2.0</code>（❌ 板塊背離），判定其嚴重缺乏板塊資金合力。</li>
+          <h4 style="font-size:15px; margin-bottom:10px; color:var(--accent);">K2J 模型的量化處理與懲罰邏輯</h4>
+          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--ink-secondary); line-height:1.75;">
+            <li><strong>D2 板塊共動強行扣分</strong>：強制賦予懲罰性負分 <code>-2.0</code>（板塊背離），判定其嚴重缺乏板塊資金合力。</li>
             <li><strong>綜合歸因分合理壓低</strong>：綜合 Z 分直接扣減 <code>-0.50</code>（例如將某股 62.7 分壓至 38.2 分），確保其<strong>絕不會被誤判爲“領跌共振第一名”</strong>。</li>
             <li><strong>角色清晰打標</strong>：前端打標爲 <code>EXTREMA_DIVERGENCE</code>，展示爲「單日最大跌幅 (逆勢背離)」而非「順板塊做空代表」。</li>
-            <li><strong>AI 定向深度破案</strong>：觸發專屬新聞因果推理，挖掘導致其背離的公司特異性事件並在研報卡片頂部懸掛醒目的 <code>⚠️ 逆勢背離</code> 橙色預警橫幅。</li>
+            <li><strong>AI 定向深度破案</strong>：觸發專屬新聞因果推理，挖掘導致其背離的公司特異性事件並在研報卡片頂部懸掛醒目的 <code>逆勢背離</code> 橙色預警橫幅。</li>
           </ul>
         </div>
 
         <div class="divergence-card">
-          <h4>📌 真實研報經典案例 · SA (2026-08-24)</h4>
+          <h4>真實研報經典案例 · SA (2026-08-24)</h4>
           <p style="font-size:13px; color:var(--ink); margin-bottom:8px; line-height:1.6;">
             <strong>行情反差</strong>：所屬【非能源礦產 - 黃金白銀】板塊當日均漲 <strong>+2.81%</strong>（IAG、BTG 等全線大漲），但 SA 卻逆勢暴跌 <strong>-9.35%</strong>。
           </p>
-          <p style="font-size:13px; color:var(--steel); margin:0; line-height:1.6;">
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0; line-height:1.6;">
             <strong>AI 破案因果</strong>：研報定向檢索精準捕獲該公司突發折價增發稀釋股票的公告。背離警示提醒投資者：切勿因爲黃金大漲而盲目抄底 SA，避開接飛刀陷阱！
           </p>
         </div>
@@ -1373,7 +853,7 @@
             <span class="case-ticker">CART</span>
             <span class="case-ret up">+3.91%</span>
           </div>
-          <span class="case-type">🟢 多頭共振突破龍頭 · 4/5 共振</span>
+          <span class="case-type">多頭共振突破龍頭 · 4/5 共振</span>
           <h3>52 周平臺突破 + 盤中逼空搶籌</h3>
           <p>
             交通運輸物流賽道。收盤創 52 周新高，盤中收盤相對開盤 +3.9% 單邊逼空拉昇，收盤價相對 VWAP 偏離 +1.6%，D3 資金流與 D4 突破雙強，行業資金形成合力。
@@ -1384,8 +864,7 @@
           • 52W 平臺突破 (Badge: 52W_6M)<br>
           • 操盤意圖: BULLISH_DRIVE<br>
           • 歸因得分: 88.4 / 4/5 共振<br>
-          • 支撐維度: D1, D3, D4, D5 ✓
-        </div>
+          • 支撐維度: D1, D3, D4, D5 </div>
       </div>
 
       <!-- Case 2 -->
@@ -1395,7 +874,7 @@
             <span class="case-ticker">ALVO</span>
             <span class="case-ret up">+18.51%</span>
           </div>
-          <span class="case-type">⚡ 獨立利好突破極值 · 3/5 歸因</span>
+          <span class="case-type">獨立利好突破極值 · 3/5 歸因</span>
           <h3>單日極值暴漲 + 真實做多實體</h3>
           <p>
             生物製藥賽道。所屬板塊當日整體均跌，該股受 FDA 監管利好刺激逆勢暴拉 +18.5%，成交量達平日 3.4 倍。雖然觸發逆勢背離，但盤中真實搶籌實體確認了極強做多力量。
@@ -1417,7 +896,7 @@
             <span class="case-ticker">AAOI</span>
             <span class="case-ret down">-13.82%</span>
           </div>
-          <span class="case-type">🔴 空頭破位殺跌 · 財務排雷預警</span>
+          <span class="case-type">空頭破位殺跌 · 財務排雷預警</span>
           <h3>破位新低 + 資金加速出逃</h3>
           <p>
             電子科技光模組賽道。單邊破位殺跌，盤中較開盤 -7.8%，CMF 資金流加速爲負，多週期技術指標全面破位，模型提示警惕流動性失速與接飛刀風險。
@@ -1449,25 +928,25 @@
     <div class="workflow-grid">
       <div class="workflow-card">
         <span class="workflow-step">STEP 01 · 觀大盤體制</span>
-        <span class="workflow-time">⏱️ 耗時 1 分鐘</span>
+        <span class="workflow-time">⏱耗時 1 分鐘</span>
         <h3>看清順逆風方向</h3>
         <p>翻開報告先看 <code>01 宏觀圖景</code>：大盤是「強多進攻」還是「分化承壓」？四大 ETF 誰強誰弱？1,500+ 核心標的上漲比例是否超過 50%？據此定下今日多空倉位總預算。</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 02 · 察板塊資金</span>
-        <span class="workflow-time">⏱️ 耗時 2 分鐘</span>
+        <span class="workflow-time">⏱耗時 2 分鐘</span>
         <h3>鎖定資金抱團賽道</h3>
         <p>瀏覽 <code>02 主題簇畫像</code>：哪些細分行業在逆勢上漲？哪些板塊資金正在潰逃？同向率超過 70% 的領漲簇即爲今日最具合力的主線賽道。</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 03 · 覽 20 股總覽</span>
-        <span class="workflow-time">⏱️ 耗時 2 分鐘</span>
+        <span class="workflow-time">⏱耗時 2 分鐘</span>
         <h3>一屏掌握多空代表</h3>
-        <p>閱讀 <code>03 核心摘要</code> 與 <code>06 全域總覽表</code>：快速掃視 Top 10 上漲與 Top 10 下跌標的，重點關注帶有 <code>5/5★</code> 金色徽章與 <code>⚠️ 逆勢背離</code> 警示的個股。</p>
+        <p>閱讀 <code>03 核心摘要</code> 與 <code>06 全域總覽表</code>：快速掃視 Top 10 上漲與 Top 10 下跌標的，重點關注帶有 <code>5/5★</code> 金色徽章與 <code>逆勢背離</code> 警示的個股。</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 04 · 研個股深度</span>
-        <span class="workflow-time">⏱️ 按需深讀</span>
+        <span class="workflow-time">⏱按需深讀</span>
         <h3>穿透商業因果與排雷</h3>
         <p>點擊感興趣的股票代碼，直達 <code>04/05 深度研究卡片</code>：精讀 AI 提煉的異動因果 (Why it moved)、6 維商業護城河、華爾街目標價空間與財報日前瞻預警。</p>
       </div>
@@ -1633,9 +1112,9 @@
 
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <p class="disclaimer">
+    <p class="footer-disclaimer">
       K2J AI量化實驗室發佈的內容僅供參考與學習交流之用，不構成投資建議。本人（Justin）並非註冊投資顧問。文中出現的信號強度、統計權重與組合立場等描述，反映的是系統化量化研究過程的結果，而非具體的交易建議。請獨立判斷，並在做出投資決策前諮詢持牌專業人士。
     </p>
     <div class="footer-bottom">

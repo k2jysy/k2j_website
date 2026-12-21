@@ -11,7 +11,7 @@
 <meta name="keywords" content="US Equities Quantitative Research, Options Flow Anomaly, Volatility Structure, IV Rank, Expected Move, IV Crush, Days to Cover, Methodology Guide, Multi-Factor Attribution, Market Regime, Thematic Clustering, Sector Divergence, Piotroski F-Score, Altman Z-Score, Sloan Ratio, K2J AI Quantitative Lab">
 <meta name="author" content="Justin">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="theme-color" content="#0F1319">
+<meta name="theme-color" content="#F7F6F2">
 <meta name="format-detection" content="telephone=no">
 
 <!-- Canonical and Alternates -->
@@ -318,553 +318,35 @@
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-
-<style>
-  :root{
-    --ink:#14181F;
-    --paper:#EEF0EB;
-    --paper-raise:#E4E7DF;
-    --steel:#5B6472;
-    --hairline:#D7DAD2;
-    --amber:#B8823A;
-    --amber-dim:#8E6A32;
-    --amber-bg:rgba(184,130,58,0.08);
-    --green:#2F6F52;
-    --green-bg:rgba(47,111,82,0.1);
-    --red:#9C3A3A;
-    --red-bg:rgba(156,58,58,0.1);
-    --navy:#1C2D42;
-    --hero-bg:#0F1319;
-    --hero-text:#E9EAE4;
-    --hero-line:rgba(233,234,228,0.14);
-    --serif: 'Fraunces', Georgia, serif;
-    --sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
-  }
-
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  @media (prefers-reduced-motion: reduce){
-    html{scroll-behavior:auto;}
-    *{animation-duration:0.001ms !important; transition-duration:0.001ms !important;}
-  }
-
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--sans);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-
-  a{color:inherit;}
-  h1,h2,h3,h4{font-family:var(--serif); font-weight:500; margin:0;}
-
-  :focus-visible{
-    outline:2px solid var(--amber);
-    outline-offset:3px;
-  }
-
-  .wrap{max-width:1080px; margin:0 auto; padding:0 28px;}
-  @media (max-width:640px){
-    .wrap{padding:0 16px;}
-  }
-
-  /* nav */
-  .nav{
-    position:sticky; top:0; z-index:20;
-    background:rgba(238,240,235,0.95);
-    backdrop-filter:blur(8px);
-    -webkit-backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--hairline);
-  }
-  .nav .wrap{display:flex; align-items:center; justify-content:space-between; height:64px;}
-  .brand{font-family:var(--mono); font-weight:600; font-size:15px; letter-spacing:0.02em; text-decoration:none;}
-  .brand-sub{display:block; font-size:9.5px; letter-spacing:0.14em; color:var(--steel); font-weight:500; margin-top:2px;}
-  .nav-links{display:flex; gap:20px; font-size:13.5px; align-items:center;}
-  .nav-links a{text-decoration:none; color:var(--ink); opacity:0.8; transition:opacity .15s;}
-  .nav-links a:hover{opacity:1; color:var(--amber-dim);}
-  .lang-toggle{
-    font-family:var(--mono); font-size:12.5px; letter-spacing:0.03em;
-    background:none; border:1px solid var(--hairline); border-radius:20px;
-    padding:5px 12px; cursor:pointer; color:var(--ink); text-decoration:none;
-    display:inline-flex; align-items:center; gap:4px;
-    transition:all .15s;
-    touch-action:manipulation;
-  }
-  .lang-toggle:hover{border-color:var(--amber); color:var(--amber);}
-
-  @media (max-width:960px){
-    .nav .wrap{flex-wrap:wrap; height:auto; padding-top:10px; padding-bottom:8px; gap:8px;}
-    .nav-links{
-      order:3; width:100%; overflow-x:auto; padding-bottom:4px; gap:16px; font-size:12.5px;
-      scrollbar-width:none; -webkit-overflow-scrolling:touch;
-    }
-    .nav-links::-webkit-scrollbar{display:none;}
-    .nav-links a{white-space:nowrap; flex-shrink:0;}
-  }
-  @media (max-width:640px){
-    .brand{font-size:14px;}
-    .brand-sub{font-size:8.5px; letter-spacing:0.1em;}
-    .lang-toggle{font-size:11.5px; padding:4px 10px;}
-  }
-
-  /* hero */
-  .hero{
-    background:var(--hero-bg); color:var(--hero-text);
-    padding:72px 0 60px;
-    position:relative;
-    overflow:hidden;
-  }
-  .hero::before{
-    content:"";
-    position:absolute; inset:0;
-    background-image:
-      linear-gradient(var(--hero-line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--hero-line) 1px, transparent 1px);
-    background-size:56px 56px;
-    -webkit-mask-image:linear-gradient(to bottom, black, transparent 85%);
-    mask-image:linear-gradient(to bottom, black, transparent 85%);
-    opacity:0.5;
-    pointer-events:none;
-  }
-  .hero .wrap{position:relative;}
-  .eyebrow{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.16em; text-transform:uppercase;
-    color:var(--amber); margin:0 0 16px; font-weight:600;
-  }
-  .hero h1{
-    font-size:clamp(24px, 3.4vw, 42px);
-    line-height:1.25;
-    max-width:920px;
-    margin-bottom:18px;
-    letter-spacing:-0.01em;
-  }
-  .hero .subhead{
-    font-size:15.5px;
-    color:#C2C6BD;
-    max-width:860px;
-    margin-bottom:36px;
-    line-height:1.75;
-  }
-
-  @media (max-width:720px){
-    .hero{padding:44px 0 32px;}
-    .eyebrow{margin:0 0 12px; font-size:11px;}
-    .hero h1{margin-bottom:14px;}
-    .hero .subhead{font-size:14px; line-height:1.65; margin-bottom:24px;}
-  }
-
-  /* trust stats strip */
-  .trust-strip{
-    display:grid;
-    grid-template-columns:repeat(6, 1fr);
-    gap:1px;
-    background:var(--hero-line);
-    border:1px solid var(--hero-line);
-    margin-bottom:28px;
-    border-radius:2px;
-    overflow:hidden;
-  }
-  .trust-item{
-    background:rgba(15,19,25,0.85);
-    padding:16px 14px;
-    text-align:center;
-  }
-  .trust-num{
-    display:block; font-family:var(--mono); font-size:22px; font-weight:600;
-    color:var(--amber); margin-bottom:4px;
-  }
-  .trust-label{
-    display:block; font-size:11.5px; color:#A0A6AF; line-height:1.3;
-  }
-
-  @media (max-width:860px){
-    .trust-strip{grid-template-columns:repeat(3, 1fr);}
-  }
-  @media (max-width:520px){
-    .trust-strip{grid-template-columns:repeat(2, 1fr); margin-bottom:22px;}
-    .trust-item{padding:12px 8px;}
-    .trust-num{font-size:19px;}
-    .trust-label{font-size:11px;}
-  }
-
-  /* section general */
-  section{padding:68px 0;}
-  .section-head{margin-bottom:36px;}
-  .section-eyebrow{
-    font-family:var(--mono); font-size:11.5px; letter-spacing:0.14em; text-transform:uppercase;
-    color:var(--amber-dim); margin-bottom:10px; display:block; font-weight:600;
-  }
-  h2{font-size:clamp(22px,2.4vw,30px); margin-bottom:12px; line-height:1.35;}
-  .section-lede{color:var(--steel); font-size:15px; max-width:840px; margin:0;}
-
-  @media (max-width:720px){
-    section{padding:44px 0;}
-    .section-head{margin-bottom:24px;}
-    .section-lede{font-size:14px; line-height:1.6;}
-  }
-
-  .bg-raise{background:var(--paper-raise); border-top:1px solid var(--hairline); border-bottom:1px solid var(--hairline);}
-  .bg-dark{background:var(--hero-bg); color:var(--hero-text); border-top:1px solid rgba(233,234,228,0.1); border-bottom:1px solid rgba(233,234,228,0.1);}
-
-  /* philosophy grid */
-  .philosophy-grid{
-    display:grid; grid-template-columns:1fr 1fr; gap:28px;
-  }
-  @media (max-width:768px){
-    .philosophy-grid{grid-template-columns:1fr; gap:16px;}
-  }
-
-  /* chapter table */
-  .chapter-grid{
-    display:flex; flex-direction:column; gap:12px; margin-top:24px;
-  }
-  .chapter-card{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:20px 24px;
-    display:grid;
-    grid-template-columns:56px 220px 1fr 220px;
-    gap:20px;
-    align-items:center;
-    transition:border-color .15s, box-shadow .15s;
-  }
-  .chapter-card:hover{border-color:var(--amber); box-shadow:0 2px 10px rgba(0,0,0,0.04);}
-  .chapter-num{
-    font-family:var(--mono); font-size:16px; font-weight:600; color:var(--amber-dim);
-  }
-  .chapter-title{font-size:15.5px; font-weight:600;}
-  .chapter-desc{font-size:13.5px; color:var(--steel); margin:0;}
-  .chapter-goal{
-    font-size:12px; font-family:var(--mono); background:var(--paper-raise);
-    padding:8px 12px; border-radius:2px; border-left:2px solid var(--amber);
-    color:var(--ink);
-  }
-
-  @media (max-width:860px){
-    .chapter-card{grid-template-columns:1fr; gap:10px; padding:16px;}
-    .chapter-goal{margin-top:4px;}
-  }
-
-  /* top-down flow chart */
-  .flow-banner{
-    background:var(--paper-raise);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:28px 32px;
-    margin-bottom:32px;
-  }
-  .flow-title{
-    font-family:var(--mono); font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
-    color:var(--amber-dim); font-weight:600; margin-bottom:18px; display:block;
-  }
-  .flow-steps{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; position:relative;
-  }
-  .flow-step{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    padding:20px;
-    border-radius:2px;
-    position:relative;
-  }
-  .flow-step-num{
-    font-family:var(--mono); font-size:11px; color:var(--amber-dim); font-weight:600; margin-bottom:6px; display:block;
-  }
-  .flow-step h3{font-size:15px; margin-bottom:8px;}
-  .flow-step p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-
-  @media (max-width:760px){
-    .flow-banner{padding:18px 16px; margin-bottom:24px;}
-    .flow-steps{grid-template-columns:1fr; gap:12px;}
-    .flow-step{padding:16px;}
-  }
-
-  /* 8 data categories grid */
-  .data-cat-grid{
-    display:grid; grid-template-columns:repeat(2, 1fr); gap:18px; margin-top:28px;
-  }
-  .data-cat-card{
-    background:var(--paper);
-    border:1px solid var(--hairline);
-    border-radius:2px;
-    padding:24px;
-    display:flex; flex-direction:column; justify-content:space-between;
-    transition:border-color .15s;
-  }
-  .data-cat-card:hover{border-color:var(--amber);}
-  .data-cat-header{
-    display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:12px;
-    flex-wrap:wrap; gap:6px;
-  }
-  .data-cat-badge{
-    font-family:var(--mono); font-size:11px; font-weight:600; color:var(--amber-dim);
-    background:var(--amber-bg); padding:3px 8px; border-radius:2px;
-  }
-  .data-cat-count{
-    font-family:var(--mono); font-size:11px; color:var(--steel);
-  }
-  .data-cat-card h3{font-size:16px; margin-bottom:8px;}
-  .data-cat-question{
-    font-size:13px; color:var(--ink); font-weight:500; margin-bottom:12px;
-    background:rgba(184,130,58,0.06); padding:6px 10px; border-radius:2px; border-left:2px solid var(--amber);
-  }
-  .data-cat-fields{
-    font-family:var(--mono); font-size:11px; color:var(--steel); line-height:1.55;
-    background:var(--paper-raise); padding:10px 12px; border-radius:2px; margin-bottom:12px;
-    word-break:break-word; overflow-wrap:break-word;
-  }
-  .data-cat-role{
-    font-size:12.5px; color:#444B56; margin:0; line-height:1.5;
-  }
-
-  @media (max-width:760px){
-    .data-cat-grid{grid-template-columns:1fr; gap:14px; margin-top:20px;}
-    .data-cat-card{padding:18px 16px;}
-  }
-
-  /* 3-layer funnel */
-  .funnel-wrap{
-    display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; margin-top:28px;
-  }
-  .funnel-steps{
-    display:flex; flex-direction:column; gap:14px;
-  }
-  .funnel-box{
-    padding:18px 20px; border-radius:2px; border:1px solid var(--hairline);
-    background:var(--paper); position:relative;
-  }
-  .funnel-box.l1{border-left:4px solid var(--amber-dim); width:100%;}
-  .funnel-box.l2{border-left:4px solid var(--amber); width:95%;}
-  .funnel-box.l3{border-left:4px solid var(--green); width:90%;}
-  .funnel-box h3{font-size:15px; margin-bottom:6px;}
-  .funnel-box p{font-size:13px; color:var(--steel); margin:0;}
-
-  @media (max-width:768px){
-    .funnel-wrap{grid-template-columns:1fr; gap:20px; margin-top:20px;}
-    .funnel-box.l2, .funnel-box.l3{width:100%;}
-    .funnel-box{padding:16px;}
-  }
-
-  /* formula card */
-  .formula-card{
-    background:var(--paper-raise); border:1px solid var(--hairline);
-    padding:16px 14px; border-radius:2px; font-family:var(--mono);
-    font-size:clamp(11px, 2.9vw, 14px); text-align:center; margin-bottom:20px;
-    overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch;
-  }
-
-  /* 5D matrix cards */
-  .matrix-grid{
-    display:grid; grid-template-columns:repeat(5, 1fr); gap:12px; margin-top:24px;
-  }
-  .matrix-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    padding:18px 16px; border-radius:2px;
-  }
-  .matrix-code{font-family:var(--mono); font-size:13px; font-weight:600; color:var(--amber-dim); margin-bottom:4px; display:block;}
-  .matrix-weight{font-family:var(--mono); font-size:11px; color:var(--steel); margin-bottom:10px; display:block;}
-  .matrix-card h3{font-size:14.5px; margin-bottom:8px;}
-  .matrix-card p{font-size:12.5px; color:var(--steel); margin:0; line-height:1.45;}
-
-  @media (max-width:960px){
-    .matrix-grid{grid-template-columns:repeat(2, 1fr);}
-  }
-  @media (max-width:540px){
-    .matrix-grid{grid-template-columns:1fr; gap:10px; margin-top:16px;}
-    .matrix-card{padding:16px 14px;}
-  }
-
-  /* divergence highlight banner */
-  .divergence-box{
-    background:linear-gradient(135deg, rgba(156,58,58,0.06) 0%, rgba(184,130,58,0.06) 100%);
-    border:1.5px solid rgba(184,130,58,0.5);
-    border-radius:2px;
-    padding:32px 36px;
-    margin-top:24px;
-  }
-  .divergence-tag{
-    display:inline-flex; align-items:center; gap:6px;
-    background:var(--amber); color:#181207; font-weight:600; font-family:var(--mono);
-    font-size:11.5px; letter-spacing:0.06em; padding:3px 10px; border-radius:2px; margin-bottom:14px;
-  }
-  .divergence-grid{
-    display:grid; grid-template-columns:1.2fr 1fr; gap:32px; align-items:start; margin-top:20px;
-  }
-  .divergence-card{
-    background:var(--paper); border:1px solid var(--hairline); padding:20px; border-radius:2px;
-  }
-  .divergence-card h4{font-size:14.5px; margin-bottom:8px; color:var(--red);}
-
-  @media (max-width:800px){
-    .divergence-grid{grid-template-columns:1fr; gap:16px;}
-    .divergence-box{padding:20px 16px; margin-top:18px;}
-  }
-
-  /* case study cards */
-  .case-grid{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; margin-top:28px;
-  }
-  .case-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    border-radius:2px; padding:22px; display:flex; flex-direction:column; justify-content:space-between;
-    transition:border-color .15s;
-  }
-  .case-card:hover{border-color:var(--amber);}
-  .case-badge-row{display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;}
-  .case-ticker{font-family:var(--mono); font-size:18px; font-weight:600; letter-spacing:0.02em;}
-  .case-ret{font-family:var(--mono); font-size:14px; font-weight:600; padding:2px 8px; border-radius:2px;}
-  .case-ret.up{background:var(--green-bg); color:var(--green);}
-  .case-ret.down{background:var(--red-bg); color:var(--red);}
-  .case-type{font-family:var(--mono); font-size:11px; color:var(--amber-dim); margin-bottom:10px; display:block; font-weight:600;}
-  .case-card h3{font-size:15px; margin-bottom:8px;}
-  .case-card p{font-size:13px; color:var(--steel); margin:0 0 14px; line-height:1.5;}
-  .case-metrics{
-    background:var(--paper-raise); padding:10px 12px; border-radius:2px; font-family:var(--mono);
-    font-size:11.5px; color:var(--ink); line-height:1.6;
-  }
-
-  @media (max-width:860px){
-    .case-grid{grid-template-columns:1fr; gap:14px; margin-top:20px;}
-    .case-card{padding:18px 16px;}
-  }
-
-  /* 4-step workflow */
-  .workflow-grid{
-    display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; margin-top:28px;
-  }
-  .workflow-card{
-    background:var(--paper); border:1px solid var(--hairline);
-    border-radius:2px; padding:22px 18px; text-align:left;
-  }
-  .workflow-step{
-    font-family:var(--mono); font-size:12px; color:var(--amber-dim); font-weight:600; margin-bottom:6px; display:block;
-  }
-  .workflow-time{
-    display:inline-block; font-family:var(--mono); font-size:10.5px; background:var(--amber-bg);
-    color:var(--amber-dim); padding:2px 6px; border-radius:2px; margin-bottom:12px;
-  }
-  .workflow-card h3{font-size:15px; margin-bottom:8px;}
-  .workflow-card p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-
-  @media (max-width:860px){
-    .workflow-grid{grid-template-columns:repeat(2, 1fr);}
-  }
-  @media (max-width:480px){
-    .workflow-grid{grid-template-columns:1fr; gap:10px; margin-top:18px;}
-    .workflow-card{padding:16px 14px;}
-  }
-
-  /* accordion dictionary */
-  .dict-list{display:flex; flex-direction:column; gap:10px; margin-top:28px;}
-  .dict-item{
-    background:var(--paper); border:1px solid var(--hairline); border-radius:2px;
-    transition:border-color .15s;
-  }
-  .dict-item:hover{border-color:var(--amber);}
-  .dict-item[open]{border-color:var(--amber-dim);}
-  .dict-summary{
-    padding:14px 18px; font-weight:600; cursor:pointer; list-style:none;
-    display:flex; justify-content:space-between; align-items:center; font-size:15px;
-    gap:10px; touch-action:manipulation;
-  }
-  .dict-summary::-webkit-details-marker{display:none;}
-  .dict-term{font-family:var(--mono); font-size:14px; color:var(--ink); word-break:break-word;}
-  .dict-tag{font-family:var(--mono); font-size:10.5px; color:var(--amber-dim); background:var(--amber-bg); padding:2px 8px; border-radius:2px; flex-shrink:0;}
-  .dict-body{
-    padding:0 18px 16px; font-size:13.5px; color:var(--steel); line-height:1.6;
-    border-top:1px solid var(--hairline); padding-top:12px; margin-top:4px;
-  }
-
-  /* CTA row */
-  .cta-row{display:flex; gap:14px; flex-wrap:wrap;}
-  .cta-primary{
-    display:inline-flex; align-items:center; gap:8px;
-    background:var(--amber); color:#181207;
-    font-weight:600; font-size:15px;
-    padding:13px 24px; border-radius:2px;
-    text-decoration:none;
-    transition:background .15s;
-    touch-action:manipulation;
-  }
-  .cta-primary:hover{background:#CB934A;}
-  .cta-secondary{
-    display:inline-flex; align-items:center; gap:8px;
-    background:none; color:var(--ink);
-    font-weight:600; font-size:15px;
-    padding:12px 22px; border-radius:2px;
-    border:1px solid var(--hairline);
-    text-decoration:none;
-    transition:all .15s;
-    touch-action:manipulation;
-  }
-  .cta-secondary:hover{border-color:var(--amber); color:var(--amber);}
-
-  /* Key Takeaways & GEO Citation Box */
-  .takeaway-section{padding:48px 0 0;}
-  .takeaway-box{
-    background:var(--paper-raise);
-    border:1.5px solid var(--hairline);
-    border-left:4px solid var(--amber);
-    padding:28px 32px;
-    border-radius:2px;
-  }
-  .takeaway-grid{
-    display:grid; grid-template-columns:repeat(3, 1fr); gap:20px; margin-top:18px;
-  }
-  .takeaway-card{
-    background:var(--paper); border:1px solid var(--hairline); padding:16px 18px; border-radius:2px;
-  }
-  .takeaway-card h3{font-size:14.5px; margin-bottom:6px; color:var(--ink); font-weight:600;}
-  .takeaway-card p{font-size:13px; color:var(--steel); margin:0; line-height:1.5;}
-  @media (max-width:768px){
-    .takeaway-grid{grid-template-columns:1fr; gap:12px;}
-    .takeaway-box{padding:20px 16px;}
-  }
-
-  @media (max-width:540px){
-    .cta-row{flex-direction:column; align-items:stretch;}
-    .cta-primary, .cta-secondary{justify-content:center; text-align:center; width:100%; padding:12px 16px; font-size:14.5px;}
-  }
-
-  footer{border-top:1px solid var(--hairline); padding:40px 0 50px;}
-  .disclaimer{font-size:12.5px; color:var(--steel); max-width:880px; line-height:1.6; margin-bottom:18px;}
-  .footer-bottom{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; font-family:var(--mono); font-size:11.5px; color:var(--steel);}
-  .footer-links{display:flex; gap:18px;}
-  .footer-links a{color:var(--steel); text-decoration:none;}
-  .footer-links a:hover{color:var(--ink); text-decoration:underline;}
-
-  @media (max-width:640px){
-    .footer-bottom{flex-direction:column; align-items:flex-start; gap:12px;}
-    .footer-links{gap:14px; flex-wrap:wrap;}
-  }
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
-<body>
+<body class="guide-page">
 
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="/">K2J<span class="brand-sub">AI QUANTITATIVE LAB</span></a>
-    <nav class="nav-links" aria-label="Main Navigation">
-      <a href="/#research">Methodology</a>
-      <a href="#structure">Structure</a>
-      <a href="#data-system">8 Data Pillars</a>
-      <a href="#funnel">Funnel</a>
-      <a href="#attribution">5-D Attribution</a>
-      <a href="#divergence">Divergence</a>
-      <a href="#cases">Case Studies</a>
-      <a href="#workflow">4-Step Guide</a>
-      <a href="#dictionary">Dictionary</a>
-      <a href="/#archive">Archive</a>
-    </nav>
-    <a class="lang-toggle" href="./guide.zh.html">
-      <span>中文</span> / <strong>EN</strong>
+<header class="site-nav">
+  <div class="container nav-inner">
+    <a class="brand-lockup" href="/" aria-label="K2J AI Quantitative Lab">
+      <svg class="brand-emblem" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4L28 11L16 18L4 11L16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 17.5L16 24.5L28 17.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/><path d="M4 22.5L16 29L28 22.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/></svg>
+      <span class="brand-wordmark">
+        <span class="brand-k2j">K2J</span>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-descriptor">AI Quantitative Lab</span>
+      </span>
     </a>
+    <nav class="nav-menu" aria-label="Guide Navigation">
+      <a href="#structure">Structure</a>
+      <a href="#data-system">8 Pillars</a>
+      <a href="#funnel">Funnel</a>
+      <a href="#attribution">5-D Model</a>
+      <a href="#divergence">Divergence</a>
+      <a href="#cases">Cases</a>
+      <a href="#dictionary">Dictionary</a>
+      <a href="/reports/">Archive</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-lang-toggle" href="./guide.zh.html">繁中</a>
+    </div>
   </div>
 </header>
 
@@ -907,7 +389,7 @@
 
     <div class="cta-row">
       <a class="cta-primary" href="/#archive">Read the Latest Daily Report →</a>
-      <a class="cta-secondary" href="#structure" style="color:var(--hero-text); border-color:var(--hero-line);">Start Reading Guide ↓</a>
+      <a class="cta-secondary" href="#structure" style="color:var(--ink); border-color:var(--rule-strong);">Start Reading Guide ↓</a>
     </div>
   </div>
 </section>
@@ -918,7 +400,7 @@
     <div class="takeaway-box">
       <span class="section-eyebrow" style="margin-bottom:6px;">EXECUTIVE SUMMARY · KEY TAKEAWAYS</span>
       <h2 id="takeaways-title" style="font-size:18px; margin:0 0 10px;">Three Core Pillars of K2J Quantitative Research Framework</h2>
-      <p style="font-size:13.5px; color:var(--steel); margin:0; line-height:1.6;">
+      <p style="font-size:13.5px; color:var(--ink-secondary); margin:0; line-height:1.6;">
         Quotable takeaways and system highlights for investors and generative AI search engines:
       </p>
       <div class="takeaway-grid">
@@ -951,17 +433,17 @@
     </div>
 
     <div class="philosophy-grid">
-      <div style="background:var(--paper-raise); border:1px solid var(--hairline); padding:26px; border-radius:2px;">
-        <h3 style="font-size:16px; margin-bottom:12px; color:var(--red);">❌ What We Strictly Avoid</h3>
-        <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--steel); line-height:1.8;">
+      <div style="background:var(--surface-subtle); border:1px solid var(--rule); padding:26px; border-radius:2px;">
+        <h3 style="font-size:16px; margin-bottom:12px; color:var(--status-neg);">What We Strictly Avoid</h3>
+        <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--ink-secondary); line-height:1.8;">
           <li><strong>Discretionary Stock Tipping</strong>: Zero buy/sell calls or trade recommendations.</li>
           <li><strong>Mechanical Price Targets</strong>: No subjective "support / resistance" guesswork.</li>
           <li><strong>Single-Headline Speculation</strong>: No narrative chasing based on isolated headlines.</li>
           <li><strong>Black-Box Scoring</strong>: Every single score is mathematically auditable.</li>
         </ul>
       </div>
-      <div style="background:var(--paper-raise); border:1px solid var(--hairline); padding:26px; border-radius:2px;">
-        <h3 style="font-size:16px; margin-bottom:12px; color:var(--green);">✅ Core Questions Answered Daily</h3>
+      <div style="background:var(--surface-subtle); border:1px solid var(--rule); padding:26px; border-radius:2px;">
+        <h3 style="font-size:16px; margin-bottom:12px; color:var(--status-live);">Core Questions Answered Daily</h3>
         <ul style="margin:0; padding-left:18px; font-size:14px; color:var(--ink); line-height:1.8;">
           <li><strong>What is the macro regime?</strong> Is the market Risk-On, Risk-Off, or in Compression?</li>
           <li><strong>Where is institutional capital rotating?</strong> Which sub-industries are accumulating?</li>
@@ -1012,49 +494,49 @@
         <span class="chapter-num">00</span>
         <div class="chapter-title">Key Takeaways (GEO)</div>
         <p class="chapter-desc">High-density AI executive summary detailing macro regime, primary long themes, divergent risks, and portfolio posture.</p>
-        <div class="chapter-goal">⏱️ 30s Executive Summary</div>
+        <div class="chapter-goal">⏱30s Executive Summary</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">01</span>
         <div class="chapter-title">Macro Regime &amp; Environment</div>
         <p class="chapter-desc">Macro state classification banner, 4 benchmark ETF quotes (SPY/QQQ/DIA/IWM), full-market advance-decline ratios, and systemic commentary.</p>
-        <div class="chapter-goal">🎯 Set the Stage: Wind at Back vs Headwind</div>
+        <div class="chapter-goal">Set the Stage: Wind at Back vs Headwind</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">02</span>
         <div class="chapter-title">Thematic Clusters &amp; Rotation</div>
         <p class="chapter-desc">Unsupervised clustering table showing cluster size, 1D/1M mean returns, alignment win rates, binomial Z-scores, and constituent movers.</p>
-        <div class="chapter-goal">🧭 Track Smart Money Migration</div>
+        <div class="chapter-goal">Track Smart Money Migration</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">03</span>
         <div class="chapter-title">Executive Stock Summary</div>
         <p class="chapter-desc">Actionable summary lists for Long Leaders and Short Pressures, with direct anchor links to deep-dive cards and sector divergence flags.</p>
-        <div class="chapter-goal">⚡ Scan All 20 Focus Tickers in 1 View</div>
+        <div class="chapter-goal">Scan All 20 Focus Tickers in 1 View</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">04</span>
         <div class="chapter-title">5-D Long Leader Studies</div>
         <p class="chapter-desc">Deep-dive cards for Top 10 Longs: Causal News Intelligence, 5-D Microstructure Breakdown, 6-Pillar Moat, Analyst Targets, and Earnings Warnings.</p>
-        <div class="chapter-goal">🔍 Explain Why Longs Surged</div>
+        <div class="chapter-goal">Explain Why Longs Surged</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">05</span>
         <div class="chapter-title">5-D Short Pressure Studies</div>
         <p class="chapter-desc">Deep-dive cards for Top 10 Shorts: Breakdown drivers, forensic accounting red flags, and dedicated AI Sector Divergence detective breakdowns.</p>
-        <div class="chapter-goal">🛡️ Forensics on Drops &amp; Traps</div>
+        <div class="chapter-goal">Forensics on Drops &amp; Traps</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">06</span>
         <div class="chapter-title">Master Overview Table</div>
         <p class="chapter-desc">Comprehensive 10-column comparison matrix across all 20 focus equities (Direction, Ticker, Industry, Score, Resonance, Price, 1D %, RelVol, Health, Earnings Date).</p>
-        <div class="chapter-goal">📊 Side-by-Side Factor Benchmarking</div>
+        <div class="chapter-goal">Side-by-Side Factor Benchmarking</div>
       </div>
       <div class="chapter-card">
         <span class="chapter-num">07</span>
         <div class="chapter-title">Quantitative Methodology</div>
         <p class="chapter-desc">Mathematical formulas, 5-D weighting parameters, robust Z-score metrics, and forensic accounting threshold proofs ensuring zero black-box obscurity.</p>
-        <div class="chapter-goal">📐 Verify Algorithm &amp; Math Integrity</div>
+        <div class="chapter-goal">Verify Algorithm &amp; Math Integrity</div>
       </div>
     </div>
   </div>
@@ -1080,7 +562,7 @@
             <span class="data-cat-count">≈ 22 Metrics</span>
           </div>
           <h3>Identification, Share Structure &amp; Wall Street Outlook</h3>
-          <div class="data-cat-question">💡 Solves: Which industry? What is the float size? What is Wall Street's expectation gap?</div>
+          <div class="data-cat-question">Solves: Which industry? What is the float size? What is Wall Street's expectation gap?</div>
           <div class="data-cat-fields">
             type, subtype, exchange, market, sector, industry, cusip, isin, figi, number_of_shareholders, total_shares_outstanding, float_shares_outstanding, float_shares_percent_calc, earnings_release_date, earnings_release_next_date, price_target_average, target_price_performance, Recommend.All
           </div>
@@ -1096,12 +578,12 @@
             <span class="data-cat-count">≈ 52 Metrics</span>
           </div>
           <h3>Intraday Candlestick Intent, Breakouts &amp; Extended Hours</h3>
-          <div class="data-cat-question">💡 Solves: Is capital genuinely driving the bid, or is it a fading gap-and-dump trap?</div>
+          <div class="data-cat-question">Solves: Is capital genuinely driving the bid, or is it a fading gap-and-dump trap?</div>
           <div class="data-cat-fields">
             open, high, low, close, gap, change, change_from_open, volume, volume_change, average_volume_10d/30d/60d/90d, relative_volume, Value.Traded (Turnover), Volatility.D/W/M, beta_1/3/5Y, Perf.W/1M/3M/6M/Y/YTD, High/Low.1M/3M/6M/52W/ATH/ATL, premarket/postmarket_open/high/low/close/volume/gap
           </div>
         </div>
-        <p class="data-cat-role"><strong>Quant Role</strong>: Powers <strong>D3 Capital Flow &amp; Microstructure</strong> (labels `BULLISH_DRIVE` vs `FADING_GAP_DUMP` penalty); powers <strong>D4 Breakout Recognition</strong> (ATH, 52-Week High, 6-Month platform vs Breakdown).</p>
+        <p class="data-cat-role"><strong>Quant Role</strong>: Powers <strong>D3 Capital Flow &amp; Microstructure</strong> (labels <code>BULLISH_DRIVE</code> vs <code>FADING_GAP_DUMP</code> penalty); powers <strong>D4 Breakout Recognition</strong> (ATH, 52-Week High, 6-Month platform vs Breakdown).</p>
       </div>
 
       <!-- Category 3 -->
@@ -1112,7 +594,7 @@
             <span class="data-cat-count">≈ 56 Metrics</span>
           </div>
           <h3>Moving Averages, Oscillators &amp; 5 Pivot Systems</h3>
-          <div class="data-cat-question">💡 Solves: How strong is trend persistence? Where is institutional average cost?</div>
+          <div class="data-cat-question">Solves: How strong is trend persistence? Where is institutional average cost?</div>
           <div class="data-cat-fields">
             SMA 5/20/50/100/200, EMA 5/10/20/50/100/200, HullMA9, Ichimoku (Tenkan/Kijun/Span A/B), RSI (14), Stochastic, Stoch.RSI, ADX (+DI/-DI), ATR, ADR, CCI20, Williams %R, Momentum, ROC, UO, AO, BBPower, VWAP, VWMA, BB.upper/lower/basis, ChaikinMoneyFlow (CMF), MoneyFlow (MFI), P.SAR, Pivot Points (Camarilla, Classic, DeMark, Fibonacci, Woodie)
           </div>
@@ -1128,7 +610,7 @@
             <span class="data-cat-count">≈ 31 Metrics</span>
           </div>
           <h3>Income Statement, Cash Flow &amp; Balance Sheet (TTM &amp; FQ)</h3>
-          <div class="data-cat-question">💡 Solves: Does the company generate real organic free cash flow, or is it paper revenue?</div>
+          <div class="data-cat-question">Solves: Does the company generate real organic free cash flow, or is it paper revenue?</div>
           <div class="data-cat-fields">
             total_revenue_ttm/fq, gross_profit_ttm/fq, ebit_ttm, ebitda_ttm/fq, net_income_ttm/fq, basic/diluted_eps_ttm, research_and_dev_ttm/fq, cash_f_operating_activities_ttm/fq, free_cash_flow_ttm/fq, capital_expenditures_ttm/fq, cash_n_equivalents_fq, total_assets_fq, total_liabilities_fq, net_debt_fq, total_equity_fq, goodwill_fq
           </div>
@@ -1144,7 +626,7 @@
             <span class="data-cat-count">≈ 15 Metrics</span>
           </div>
           <h3>Cash Flow Multiples &amp; Enterprise Value (EV) Ratios</h3>
-          <div class="data-cat-question">💡 Solves: What is the true margin of safety based on cash generation?</div>
+          <div class="data-cat-question">Solves: What is the true margin of safety based on cash generation?</div>
           <div class="data-cat-fields">
             market_cap_basic, price_earnings_ttm (P/E), price_earnings_growth_ttm (PEG), price_sales (P/S), price_book_fq (P/B), price_free_cash_flow_ttm (P/FCF), ev_to_ebitda_ttm, enterprise_value_to_ebit_ttm, enterprise_value_to_revenue_ttm, enterprise_value_to_free_cash_flow_ttm, earnings_yield_recent, buyback_yield_recent
           </div>
@@ -1160,7 +642,7 @@
             <span class="data-cat-count">≈ 8 Metrics</span>
           </div>
           <h3>Revenue, Profitability &amp; Balance Sheet Acceleration</h3>
-          <div class="data-cat-question">💡 Solves: Is fundamental expansion accelerating, plateauing, or stalling?</div>
+          <div class="data-cat-question">Solves: Is fundamental expansion accelerating, plateauing, or stalling?</div>
           <div class="data-cat-fields">
             total_revenue_yoy_growth_ttm, gross_profit_yoy_growth_ttm, ebitda_yoy_growth_ttm, net_income_yoy_growth_ttm, free_cash_flow_yoy_growth_ttm, capital_expenditures_yoy_growth_ttm, total_assets_yoy_growth_fq, total_debt_yoy_growth_fq
           </div>
@@ -1176,7 +658,7 @@
             <span class="data-cat-count">≈ 20 Metrics</span>
           </div>
           <h3>Capital Efficiency &amp; 4 Classic Forensic Risk Models</h3>
-          <div class="data-cat-question">💡 Solves: Are there hidden bankruptcy risks, aggressive accruals, or manipulation?</div>
+          <div class="data-cat-question">Solves: Are there hidden bankruptcy risks, aggressive accruals, or manipulation?</div>
           <div class="data-cat-fields">
             return_on_equity (ROE), return_on_assets (ROA), return_on_invested_capital (ROIC), gross_margin, operating_margin, net_margin, current_ratio, quick_ratio, debt_to_equity, altman_z_score_ttm, piotroski_f_score_ttm, sloan_ratio_ttm, zmijewski_score_ttm
           </div>
@@ -1192,7 +674,7 @@
             <span class="data-cat-count">≈ 8 Metrics</span>
           </div>
           <h3>Shareholder Yield, Buybacks &amp; Payout Consistency</h3>
-          <div class="data-cat-question">💡 Solves: Does management allocate capital efficiently to shareholders?</div>
+          <div class="data-cat-question">Solves: Does management allocate capital efficiently to shareholders?</div>
           <div class="data-cat-fields">
             dividends_yield, dividend_yield_indicated, dps_ttm, dps_common_stock_prim_issue_yoy_growth_fy, continuous_dividend_growth, continuous_dividend_payout, dividend_payout_ratio_ttm, total_cash_dividends_paid_ttm
           </div>
@@ -1217,34 +699,34 @@
     <div class="funnel-wrap">
       <div class="funnel-steps">
         <div class="funnel-box l1">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--amber-dim); font-weight:600;">LAYER 1 · EXTREME MOVERS (2 SEATS)</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--accent); font-weight:600;">LAYER 1 · EXTREME MOVERS (2 SEATS)</span>
           <h3>Locking Market Extremes</h3>
           <p>The single largest gainer and single largest decliner in the market automatically take positions #1. If divergent from their sector, they are flagged as <code>EXTREMA_DIVERGENCE</code> to ensure no black swan is ignored.</p>
         </div>
         <div class="funnel-box l2">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--amber); font-weight:600;">LAYER 2 · 5-D RESONANCE ENGINE (18 SEATS)</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--accent); font-weight:600;">LAYER 2 · 5-D RESONANCE ENGINE (18 SEATS)</span>
           <h3>Multi-Factor Ranking</h3>
           <p>The remaining 18 seats are strictly sorted by resonance tiers (<code>5/5★</code> → <code>4/5</code> → <code>3/5</code>), composite attribution score, and an Industry Alignment filter (≥50%) to eliminate isolated noise.</p>
         </div>
         <div class="funnel-box l3">
-          <span style="font-family:var(--mono); font-size:11px; color:var(--green); font-weight:600;">LAYER 3 · DIVERSITY CONSTRAINTS</span>
+          <span style="font-family:var(--font-mono); font-size:11px; color:var(--status-live); font-weight:600;">LAYER 3 · DIVERSITY CONSTRAINTS</span>
           <h3>Preventing Sector Clustering</h3>
           <p>A maximum of 3 tickers per thematic cluster and 3 tickers per sub-industry are permitted. This guarantees broad market representation rather than a single industry dominating the report.</p>
         </div>
       </div>
 
-      <div style="background:var(--paper); border:1px solid var(--hairline); padding:24px; border-radius:2px;">
+      <div style="background:var(--bg); border:1px solid var(--rule); padding:24px; border-radius:2px;">
         <h3 style="font-size:16px; margin-bottom:12px;">What Characterizes the Selected Stocks?</h3>
         <div style="margin-bottom:14px;">
-          <span style="font-family:var(--mono); font-size:12px; color:var(--green); font-weight:600; display:block; margin-bottom:4px;">🟢 Bullish Leader Characteristics</span>
-          <p style="font-size:13px; color:var(--steel); margin:0;">
-            High factor resonance (`5/5★` or `4/5`), genuine intraday buying drive (`BULLISH_DRIVE`), closing price above VWAP, multi-period breakout (ATH/52W), robust balance sheet (Piotroski ≥ 3, Altman Z ≥ 1.81, Sloan ≤ 10%), and industry momentum tailwinds.
+          <span style="font-family:var(--font-mono); font-size:12px; color:var(--status-live); font-weight:600; display:block; margin-bottom:4px;">Bullish Leader Characteristics</span>
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0;">
+            High factor resonance (<code>5/5★</code> or <code>4/5</code>), genuine intraday buying drive (<code>BULLISH_DRIVE</code>), closing price above VWAP, multi-period breakout (ATH/52W), robust balance sheet (Piotroski ≥ 3, Altman Z ≥ 1.81, Sloan ≤ 10%), and industry momentum tailwinds.
           </p>
         </div>
         <div>
-          <span style="font-family:var(--mono); font-size:12px; color:var(--red); font-weight:600; display:block; margin-bottom:4px;">🔴 Bearish Pressure Characteristics</span>
-          <p style="font-size:13px; color:var(--steel); margin:0;">
-            Broad sector breakdown (`BEARISH_DUMP`), persistent capital outflow (CMF < 0), balance sheet vulnerability (low F-score, distressed Altman Z, Sloan accrual red flag), or sudden company-specific **sector divergence shocks**.
+          <span style="font-family:var(--font-mono); font-size:12px; color:var(--status-neg); font-weight:600; display:block; margin-bottom:4px;">Bearish Pressure Characteristics</span>
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0;">
+            Broad sector breakdown (<code>BEARISH_DUMP</code>), persistent capital outflow (CMF &lt; 0), balance sheet vulnerability (low F-score, distressed Altman Z, Sloan accrual red flag), or sudden company-specific <strong>sector divergence shocks</strong>.
           </p>
         </div>
       </div>
@@ -1301,10 +783,10 @@
     </div>
 
     <div style="margin-top:24px; display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
-      <span style="font-size:13px; font-weight:600; color:var(--steel);">Resonance Tier Legend:</span>
-      <span style="font-family:var(--mono); font-size:12px; background:var(--amber); color:#181207; font-weight:600; padding:2px 8px; border-radius:2px;">5/5★ Five-Star Resonance (Highest Conviction Highlight)</span>
-      <span style="font-family:var(--mono); font-size:12px; background:rgba(28,45,66,0.12); color:var(--navy); font-weight:600; padding:2px 8px; border-radius:2px; border:1px solid rgba(28,45,66,0.3);">4/5 Strong Attribution (Primary Focus)</span>
-      <span style="font-family:var(--mono); font-size:12px; background:var(--paper-raise); color:var(--steel); padding:2px 8px; border-radius:2px; border:1px solid var(--hairline);">3/5 Mainstream Attribution (Standard Entry)</span>
+      <span style="font-size:13px; font-weight:600; color:var(--ink-secondary);">Resonance Tier Legend:</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--btn-bg); color:var(--btn-fg); font-weight:600; padding:2px 8px; border-radius:2px;">5/5★ Five-Star Resonance (Highest Conviction Highlight)</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--accent-soft); color:var(--accent); font-weight:600; padding:2px 8px; border-radius:2px; border:1px solid var(--accent-border);">4/5 Strong Attribution (Primary Focus)</span>
+      <span style="font-family:var(--font-mono); font-size:12px; background:var(--surface-subtle); color:var(--ink-secondary); padding:2px 8px; border-radius:2px; border:1px solid var(--rule);">3/5 Mainstream Attribution (Standard Entry)</span>
     </div>
   </div>
 </section>
@@ -1321,7 +803,7 @@
     </div>
 
     <div class="divergence-box">
-      <span class="divergence-tag">⚠️ FORENSIC WARNING · SECTOR DIVERGENCE</span>
+      <span class="divergence-tag">FORENSIC WARNING · SECTOR DIVERGENCE</span>
       <h3 style="font-size:20px; margin-bottom:12px;">Diverging from Sector Reality: Not a Standard Short Candidate</h3>
       <p style="font-size:14.5px; color:var(--ink); line-height:1.7; margin:0;">
         When a ticker moves in sharp opposition to its underlying sub-industry (e.g., gold miners rally +2.81% with 80% participation, but one specific miner plunges -9.35%), this is not normal cyclical pressure — it signals an <strong>isolated company-specific black swan</strong>.
@@ -1329,21 +811,21 @@
 
       <div class="divergence-grid">
         <div>
-          <h4 style="font-size:15px; margin-bottom:10px; color:var(--amber-dim);">⚙️ K2J Model Penalty Logic</h4>
-          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--steel); line-height:1.75;">
+          <h4 style="font-size:15px; margin-bottom:10px; color:var(--accent);">K2J Model Penalty Logic</h4>
+          <ul style="margin:0; padding-left:18px; font-size:13.5px; color:var(--ink-secondary); line-height:1.75;">
             <li><strong>D2 Sector Penalty</strong>: Assigns a mandatory punitive score of <code>-2.0</code> (Sector Divergence), reflecting total lack of group support.</li>
             <li><strong>Composite Z-Score Deduction</strong>: Automatically deducts <code>-0.50</code> from overall Z-score (compressing a 62.7 score down to 38.2), ensuring it is <strong>never misclassified as a "Resonant Short Leader"</strong>.</li>
             <li><strong>Role Clarification</strong>: Front-end tags the ticker as <code>EXTREMA_DIVERGENCE</code> (Isolated Divergence Drop) rather than a group short.</li>
-            <li><strong>Targeted AI Forensics</strong>: Triggers deep-dive news retrieval to uncover the exact corporate catalyst and embeds a prominent <code>⚠️ Divergent</code> orange alert banner atop the card.</li>
+            <li><strong>Targeted AI Forensics</strong>: Triggers deep-dive news retrieval to uncover the exact corporate catalyst and embeds a prominent <code>Divergent</code> orange alert banner atop the card.</li>
           </ul>
         </div>
 
         <div class="divergence-card">
-          <h4>📌 Real Case Study · SA (August 24, 2026)</h4>
+          <h4>Real Case Study · SA (August 24, 2026)</h4>
           <p style="font-size:13px; color:var(--ink); margin-bottom:8px; line-height:1.6;">
             <strong>The Anomaly</strong>: The Gold &amp; Silver Mining sector gained <strong>+2.81%</strong> (peers IAG, BTG surged), but SA plummeted <strong>-9.35%</strong>.
           </p>
-          <p style="font-size:13px; color:var(--steel); margin:0; line-height:1.6;">
+          <p style="font-size:13px; color:var(--ink-secondary); margin:0; line-height:1.6;">
             <strong>AI Forensic Finding</strong>: Targeted news retrieval uncovered a surprise dilutive secondary equity offering. The alert warned investors: Do not blind-buy SA just because gold is rallying!
           </p>
         </div>
@@ -1371,7 +853,7 @@
             <span class="case-ticker">CART</span>
             <span class="case-ret up">+3.91%</span>
           </div>
-          <span class="case-type">🟢 Long Breakout Leader · 4/5 Resonance</span>
+          <span class="case-type">Long Breakout Leader · 4/5 Resonance</span>
           <h3>52-Week Breakout + Bullish Intraday Drive</h3>
           <p>
             Logistics &amp; Delivery. Broke out to 52-week highs with an intraday gain of +3.9% from open, closing +1.6% above VWAP. D3 Capital Flow and D4 Breakout confirm strong institutional backing.
@@ -1382,8 +864,7 @@
           • Breakout Badge: 52W_6M<br>
           • Intraday Intent: BULLISH_DRIVE<br>
           • Composite Score: 88.4 / 4/5 Tier<br>
-          • Confirmed: D1, D3, D4, D5 ✓
-        </div>
+          • Confirmed: D1, D3, D4, D5 </div>
       </div>
 
       <!-- Case 2 -->
@@ -1393,7 +874,7 @@
             <span class="case-ticker">ALVO</span>
             <span class="case-ret up">+18.51%</span>
           </div>
-          <span class="case-type">⚡ Catalyst Surge · 3/5 Attribution</span>
+          <span class="case-type">Catalyst Surge · 3/5 Attribution</span>
           <h3>Extreme Gain + Genuine Buying Volume</h3>
           <p>
             Biotechnology. Despite broad sector weakness, surged +18.5% on 3.4x average volume following an FDA regulatory resolution. While sector-divergent, strong intraday buying confirmed institutional demand.
@@ -1415,7 +896,7 @@
             <span class="case-ticker">AAOI</span>
             <span class="case-ret down">-13.82%</span>
           </div>
-          <span class="case-type">🔴 Bearish Breakdown · Forensic Warning</span>
+          <span class="case-type">Bearish Breakdown · Forensic Warning</span>
           <h3>Platform Breakdown + Capital Outflow</h3>
           <p>
             Optical Technology. Unilateral selling saw price drop -7.8% from open. CMF accelerated into negative territory with multi-timeframe moving averages broken. Model warned of sharp downside liquidity traps.
@@ -1447,25 +928,25 @@
     <div class="workflow-grid">
       <div class="workflow-card">
         <span class="workflow-step">STEP 01 · MACRO REGIME</span>
-        <span class="workflow-time">⏱️ 1 Minute</span>
+        <span class="workflow-time">⏱1 Minute</span>
         <h3>Gauge Systemic Wind Direction</h3>
         <p>Open <code>01 Macro Environment</code>: Is the market Risk-On or Compression? Are benchmark ETFs diverging? Is 1,500+ liquid stock breadth > 50%? Calibrate overall portfolio exposure accordingly.</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 02 · SECTOR THEMES</span>
-        <span class="workflow-time">⏱️ 2 Minutes</span>
+        <span class="workflow-time">⏱2 Minutes</span>
         <h3>Spot Capital Accumulation</h3>
         <p>Scan <code>02 Thematic Clusters</code>: Which sub-industries are surging with high internal win rates (>70%)? Locate the dominant institutional sector rotations.</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 03 · 20 FOCUS TICKERS</span>
-        <span class="workflow-time">⏱️ 2 Minutes</span>
+        <span class="workflow-time">⏱2 Minutes</span>
         <h3>Scan the Multi-Factor Roster</h3>
-        <p>Review <code>03 Executive Summary</code> and <code>06 Master Table</code>: Scan the Top 10 Long and Top 10 Short rosters, noting golden <code>5/5★</code> badges and <code>⚠️ Divergent</code> alerts.</p>
+        <p>Review <code>03 Executive Summary</code> and <code>06 Master Table</code>: Scan the Top 10 Long and Top 10 Short rosters, noting golden <code>5/5★</code> badges and <code>Divergent</code> alerts.</p>
       </div>
       <div class="workflow-card">
         <span class="workflow-step">STEP 04 · DEEP-DIVES</span>
-        <span class="workflow-time">⏱️ On-Demand</span>
+        <span class="workflow-time">⏱On-Demand</span>
         <h3>Verify Moats &amp; Earnings Risk</h3>
         <p>Click ticker links to explore <code>04/05 Deep-Dive Cards</code>: Read the AI causal synthesis (Why It Moved), 6-pillar business moat, Wall Street price targets, and binary earnings gap warnings.</p>
       </div>
@@ -1631,9 +1112,9 @@
 
 </main>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <p class="disclaimer">
+    <p class="footer-disclaimer">
       K2J AI Quantitative Lab publishes independent research for informational and educational purposes only. Nothing here constitutes investment advice, and Justin is not a registered investment adviser. Signal strength, statistical weighting, and stance descriptions reflect a systematic research process, not trade recommendations. Do your own research and consult a licensed professional before making investment decisions.
     </p>
     <div class="footer-bottom">

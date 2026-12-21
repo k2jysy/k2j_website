@@ -11,7 +11,7 @@
 <meta name="keywords" content="US Equities Quantitative Research, Methodology Guide, Multi-Factor Attribution, Market Regime, 13F Filings, SEC EDGAR, Smart Money Tracking, Piotroski F-Score, Altman Z-Score, Sloan Ratio, K2J AI Quantitative Lab">
 <meta name="author" content="Justin">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="theme-color" content="#0F1319">
+<meta name="theme-color" content="#F7F6F2">
 <meta name="format-detection" content="telephone=no">
 
 <!-- Canonical and Alternate Links -->
@@ -105,67 +105,87 @@
     }
   })();
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 <style>
-  * { box-sizing: border-box; }
   body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #EEF0EB;
-    color: #14181F;
     display: flex;
     align-items: center;
     justify-content: center;
-    min-height: 100vh;
-    margin: 0;
-    text-align: center;
-    padding: 20px;
+    min-height: 100dvh;
+    padding: clamp(20px, 5vw, 40px);
+    background: var(--bg);
   }
   .card {
-    background: #E4E7DF;
-    border: 1px solid #D7DAD2;
-    padding: 32px 40px;
-    border-radius: 4px;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-top: 3px solid var(--ink);
+    border-radius: var(--radius);
+    padding: clamp(28px, 4.5vw, 42px);
     max-width: 560px;
     width: 100%;
     text-align: left;
+    box-shadow: var(--shadow-whisper);
   }
-  h1 { font-size: 19px; margin: 0 0 14px; font-weight: 600; line-height: 1.4; text-align: center; }
-  .summary { font-size: 13.5px; color: #5B6472; line-height: 1.6; margin: 12px 0 20px; }
-  .links { display: flex; gap: 14px; justify-content: center; margin-top: 20px; flex-wrap: wrap; }
-  .links a {
-    color: #14181F;
+  .card h1 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(1.6rem, 3vw, 2.05rem);
+    line-height: 1.22;
+    margin: 0 0 14px;
+    color: var(--ink);
+  }
+  .card p {
+    color: var(--ink-secondary);
+    font-size: 14px;
+    line-height: 1.72;
+    margin: 0 0 24px;
+  }
+  .links { display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 20px;
+    background: var(--btn-bg);
+    color: var(--btn-fg);
+    border: 1px solid var(--btn-bg);
+    border-radius: var(--radius);
     text-decoration: none;
     font-size: 14px;
-    font-weight: 600;
-    padding: 10px 20px;
-    border: 1px solid #D7DAD2;
-    border-radius: 2px;
-    background: #EEF0EB;
-    transition: all .15s;
-    touch-action: manipulation;
+    font-weight: 500;
+    transition: background-color 0.2s ease, transform 0.12s ease;
   }
-  .links a:hover { border-color: #B8823A; color: #B8823A; }
-  @media (max-width: 480px) {
-    body { padding: 16px; }
-    .card { padding: 24px 18px; }
-    h1 { font-size: 17px; margin-bottom: 12px; }
-    .links { flex-direction: column; gap: 10px; }
-    .links a { display: block; width: 100%; text-align: center; padding: 12px 14px; }
+  .btn:hover { background: var(--btn-bg-hover); }
+  .btn:active { transform: translateY(1px); }
+  .btn.secondary {
+    background: transparent;
+    color: var(--ink);
+    border-color: var(--rule-strong);
+  }
+  .btn.secondary:hover { border-color: var(--ink); background: var(--bg); }
+  @media (max-width: 540px) {
+    .links { flex-direction: column; }
+    .btn { width: 100%; }
   }
 </style>
 </head>
 <body>
 <main id="main-content" class="card">
-  <h1>Methodology &amp; Stock Selection Guide<br><span style="font-size:15px; font-weight:500; color:#5B6472;">量化投研方法論與研報導讀指南</span></h1>
+  <h1>Methodology &amp; Stock Selection Guide<br><span style="font-size:15px; font-weight:500; color:var(--ink-muted); font-family:var(--font-sans);">量化投研方法論與研報導讀指南</span></h1>
   <p class="summary">
     Official methodology &amp; reading guide for K2J Daily US Equities Quantitative Reports — 8 data pillars across 1,500+ liquid equities, top-down macro-to-stock logic, 5-D orthogonal factor attribution, 20 focus equities funnel, and sector divergence forensics.<br><br>
     K2J 美股每日多因子量化研報導讀指南：全景拆解 1,500+ 只高流動性核心標的的 8 大維度 100+ 項底層數據體系、「宏觀→板塊→個股」自上而下分析邏輯、20 支焦點股票 5 維共振遴選機制與「板塊逆勢背離」量化破案。
   </p>
   <noscript>
-    <p style="font-size: 12.5px; color: #B8823A; margin: 10px 0; text-align:center;">JavaScript is disabled in your browser. Please select your language below / 請選擇您的語言：</p>
+    <p style="font-size: 12.5px; color: var(--accent); margin: 10px 0; text-align:center;">JavaScript is disabled in your browser. Please select your language below / 請選擇您的語言：</p>
   </noscript>
   <div class="links">
-    <a href="./guide.zh.html">中文完整導讀指南 (Chinese) →</a>
-    <a href="./guide.en.html">English Reading Guide →</a>
+    <a class="btn" href="./guide.zh.html">中文完整導讀指南 (Chinese) →</a>
+    <a class="btn secondary" href="./guide.en.html">English Reading Guide →</a>
   </div>
 </main>
 </body>

@@ -5,56 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>404 — Page Not Found | K2J AI Quantitative Lab</title>
 <meta name="robots" content="noindex, follow">
-<meta name="theme-color" content="#0F1319">
+<meta name="theme-color" content="#F7F6F2">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="alternate" type="text/plain" href="https://k2j.net/llms.txt" title="LLM Knowledge Summary">
 <link rel="alternate" type="application/rss+xml" href="https://k2j.net/feed.xml" title="K2J Daily Quantitative Reports RSS Feed">
-<style>
-  :root{--ink:#E9EAE4;--bg:#0F1319;--card:#14181F;--line:rgba(233,234,228,0.14);--amber:#B8823A;--muted:#9CA3AF;}
-  *{box-sizing:border-box;}
-  body{
-    margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
-    background:var(--bg); color:var(--ink); padding:28px;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans TC",sans-serif;
-  }
-  .box{
-    max-width:600px; width:100%; background:var(--card); border:1px solid var(--line);
-    border-radius:14px; padding:42px 36px; text-align:center;
-  }
-  .code{
-    font-family:ui-monospace,"SFMono-Regular",Menlo,monospace; font-size:13px;
-    letter-spacing:0.18em; color:var(--amber); text-transform:uppercase; margin-bottom:14px;
-  }
-  h1{font-family:Georgia,"Noto Serif TC",serif; font-size:32px; font-weight:500; margin:0 0 12px;}
-  p{color:var(--muted); font-size:15px; line-height:1.65; margin:0 0 28px;}
-  .links{display:flex; flex-wrap:wrap; gap:12px; justify-content:center;}
-  a{
-    display:inline-flex; align-items:center; gap:6px; padding:10px 18px; border-radius:6px;
-    text-decoration:none; font-size:14px; font-weight:500; transition:all .15s;
-  }
-  a.primary{background:var(--amber); color:#181207;}
-  a.primary:hover{filter:brightness(1.08);}
-  a.ghost{border:1px solid var(--line); color:var(--ink);}
-  a.ghost:hover{border-color:var(--amber); color:var(--amber);}
-  .brand{margin-top:28px; padding-top:18px; border-top:1px solid var(--line); font-size:12px; color:var(--muted); letter-spacing:0.08em;}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-  <main class="box">
-    <div class="code">HTTP 404 · Page Not Found</div>
-    <h1>This link has moved or no longer exists</h1>
-    <p>找不到此頁面。美股多因子日報已遷移至 <code>/reports/stocks/</code>，美股期權異動日報位於 <code>/reports/options/</code>。請由下方入口返回最新研報與方法論。</p>
-    <div class="links">
-      <a class="primary" href="/">Homepage 首頁 →</a>
-      <a class="ghost" href="/reports/">All Reports 研報總覽</a>
-      <a class="ghost" href="/guide.en.html">Guide (EN)</a>
-      <a class="ghost" href="/guide.zh.html">導讀 (繁中)</a>
-      <a class="ghost" href="/#services">Institutional Services</a>
-    </div>
-    <div class="brand">K2J AI QUANTITATIVE LAB · k2j.net</div>
-  </main>
+  <div class="center-shell">
+    <main class="center-card">
+      <p class="sec-kicker" style="margin-bottom:14px;">HTTP 404 · Page Not Found</p>
+      <h1 class="page-masthead-title" style="font-size:clamp(1.85rem, 3.4vw, 2.5rem); margin-bottom:14px;">This link has moved or no longer exists</h1>
+      <p class="sec-prose" style="margin-bottom:26px;">
+        找不到此頁面。美股多因子日報已遷移至 <code>/reports/stocks/</code>，美股期權異動日報位於 <code>/reports/options/</code>。請由下方入口返回最新研報與方法論。
+      </p>
+      <div style="display:flex; flex-wrap:wrap; gap:10px; align-items:center;">
+        <a class="btn-primary" href="/">Homepage 首頁 <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        <a class="btn-outline" href="/reports/">All Reports 研報總覽</a>
+        <a class="btn-outline" href="/guide.en.html">Guide (EN)</a>
+        <a class="btn-outline" href="/guide.zh.html">導讀 (繁中)</a>
+        <a class="btn-outline" href="/#services">Institutional Services</a>
+      </div>
+      <div style="margin-top:28px; padding-top:16px; border-top:1px solid var(--rule); font-family:var(--font-mono); font-size:11px; letter-spacing:0.12em; color:var(--ink-muted); text-transform:uppercase;">
+        K2J AI QUANTITATIVE LAB · k2j.net
+      </div>
+    </main>
+  </div>
 </body>
 </html>
