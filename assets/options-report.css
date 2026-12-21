@@ -416,7 +416,8 @@ html[lang="zh-Hant"] .sec-head h2 {
   font-size: 13px;
   margin: -6px 0 16px;
   line-height: 1.65;
-  max-width: 82ch;
+  max-width: none;
+  text-wrap: pretty;
 }
 .etf-group-wrap {
   margin-top: 16px;
