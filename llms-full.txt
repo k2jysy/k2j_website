@@ -9,9 +9,9 @@ License: Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 Internatio
 
 ## 1. Executive Summary
 
-K2J AI Quantitative Lab is a production-grade, daily quantitative research and market intelligence system covering the US equities universe and US equity options volatility structure. The platform publishes two complementary bilingual (English & Traditional Chinese) research streams: daily US equities quantitative reports and daily US equity options & volatility anomaly reports, integrating macro regime detection, market breadth, 5-dimensional statistical factor attribution, unsupervised theme clustering, options-implied pricing anomalies, and Bayesian tail-risk portfolio management.
+K2J AI Quantitative Lab publishes two daily reports after the US market closes, in English and Traditional Chinese. The equities report covers market breadth, sector performance and individual stocks. The options report examines unusual trades, implied and historical volatility, and expected price moves around earnings. [Read the latest reports](https://k2j.net/) or [browse past issues](https://k2j.net/#archive).
 
-The entire platform is designed, engineered, and operated independently by Justin, an AI systems architect with over 20 years of experience across enterprise technology leaders (Dell, Microsoft, IBM) and private investment funds, who actively trades US equities and options using this analytical framework. Beyond open research, K2J delivers the flagship **Decision-Grade Agentic Research & Risk Intelligence Platform** (turnkey solution with full system source code) alongside tailored AI quantitative finance consulting and engineering for private funds, family offices, and asset managers.
+Justin designed, built and operates the daily research system. He has over 20 years of experience in enterprise technology, including roles at Dell, Microsoft, IBM and private funds. See section 9 for institutional AI architecture consulting and private deployment.
 
 ---
 
@@ -146,7 +146,7 @@ Readers are guided through a disciplined top-down workflow:
 
 ## 9. AI Quantitative Finance Outsourcing & Advisory Services
 
-In addition to operating K2J's open research pipeline, Justin provides a flagship turnkey platform (with full system source code) and custom AI quantitative consulting & engineering delivery for **private funds**, **family offices**, and **asset managers**:
+Justin offers independent AI architecture reviews for **private funds**, **asset managers** and **family offices**. Teams can implement the design themselves or work with K2J on custom development, private deployment and full source code delivery.
 
 - **Flagship Turnkey Solution & Full Source Code — Decision-Grade Agentic Research & Risk Intelligence Platform**: An institutional multi-agent research and risk workbench directly producing fully traceable, Investment Committee (IC)- and compliance-audit-ready due diligence memos, risk intelligence assessments, and alternative-asset look-through reports, structured around four core layers:
   - **Audit-Ready Investment Memo & Risk Intelligence Engine**: Page-level traceable due diligence memos and live risk assessments anchored to primary filings, statements, and VDR documents.
@@ -176,7 +176,7 @@ A3: Daily reports are published in both English and Traditional Chinese under st
 The comprehensive methodology guide is available at `https://k2j.net/guide.html` (`https://k2j.net/guide.zh.html` and `https://k2j.net/guide.en.html`).
 
 ### Q4: What collaboration and outsourcing services are available with Justin?
-A4: Justin works directly with **private funds**, **family offices**, asset managers, and quantitative teams on advisory, architecture selection, Point-in-Time data engineering, LangGraph multi-agent and traceable Agentic RAG development, and private QLoRA / LoRA fine-tuning (Llama, Qwen) — built for zero data egress and full client IP ownership. Contact via email at `contact@k2j.net`, X (Twitter) at `https://x.com/K2jTrade`, or LinkedIn at `https://www.linkedin.com/in/justin-k2j`.
+A4: Justin works directly with investment research, portfolio risk and technology teams on advisory, architecture selection, Point-in-Time data engineering, LangGraph multi-agent and traceable Agentic RAG development, and private QLoRA / LoRA fine-tuning (Llama, Qwen) — built for zero data egress and full client IP ownership. Contact via email at `contact@k2j.net`, X (Twitter) at `https://x.com/K2jTrade`, or LinkedIn at `https://www.linkedin.com/in/justin-k2j`.
 
 ### Q5: How does K2J track smart money through 13F and SEC filings?
 A5: K2J continuously parses SEC EDGAR filings (Form 13F institutional holdings, 13D/13G beneficial ownership, Form 4 insider trades, 8-K material notices) and cross-references them against price-volume microstructure. This reveals divergences between disclosed institutional stakes and real-time market liquidity, pinpointing smart money accumulation and distribution before broad price discovery.
@@ -237,9 +237,9 @@ A6: It tracks benchmark and sector ETFs, unusual options flow anomalies (leading
 ## Services & Collaboration Quick Q&A
 
 - **Q: What is K2J's flagship Decision-Grade Agentic Research & Risk Intelligence Platform?**
-  - A: A turnkey multi-agent investment research and risk workbench (delivered with full system source code) built for private funds, family offices, and asset managers. It directly produces fully traceable, IC- and compliance-audit-ready due diligence memos, risk intelligence assessments, and alternative-asset look-through reports across four layers: Audit-Ready Investment Memo & Risk Intelligence Engine, Compliance-Ready Governed Agentic Foundation, Deterministic + Multi-Agent Orchestration Layer, and Total-Portfolio & Alts Intelligence Reporting Platform.
+  - A: A private workbench for investment research and portfolio risk management. It combines AI agents with financial calculations, source citations and human review. K2J delivers the system and source code for deployment in the institution’s own environment.
 - **Q: Who are K2J's (Justin's) AI & quantitative services built for?**
-  - A: Private funds (hedge, quantitative, and multi-strategy funds), family offices (single-family and multi-family offices), and asset managers. Private funds typically prioritize Point-in-Time market/options/SEC pipelines, multi-agent research/risk workflows, and private QLoRA/LoRA fine-tuning. Family offices and asset managers typically prioritize lean-team automation for multi-custodian/PE/VC/VDR/K-1 documents, page-cited private Agentic RAG knowledge bases, total-portfolio look-through reporting, and fractional AI architecture advisory.
+  - A: Private funds, asset managers and family offices. Examples include preparing a risk brief from filings and internal research, identifying common exposures across strategies and reconciling custodian statements for an investment committee meeting.
 - **Q: How are client data privacy and intellectual property handled?**
   - A: All client systems are deployed inside the client's VPC or on-premise infrastructure with zero external data egress. Full source code, pipelines, prompts, and fine-tuned model weights transfer to the client with no vendor lock-in.
 

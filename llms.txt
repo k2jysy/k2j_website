@@ -1,6 +1,6 @@
 # K2J AI Quantitative Lab
 
-> K2J AI Quantitative Lab is an independent, institutional-standard daily quantitative research system for US equities and equity options — and provider of the turnkey Decision-Grade Agentic Research & Risk Intelligence Platform (with full source code) for private funds, family offices, and asset managers. Designed, built, and operated end-to-end by Justin — an enterprise AI systems architect with 20+ years of experience and an active options/equities trader — using LangGraph multi-agent orchestration, Agentic RAG, deterministic guardrails, real-time 13F/SEC regulatory filing surveillance, and private open-weight LLM fine-tuning (QLoRA/LoRA).
+> Daily US equity and options reports from K2J. Compare market breadth, sector trends, unusual options trades and expected moves around earnings. Each trading day after the US close, K2J publishes both reports in English and Traditional Chinese. Find the [latest reports](https://k2j.net/) and [past issues](https://k2j.net/#archive).
 
 ## Core Quantitative Research Methodology
 
@@ -31,7 +31,7 @@
 
 ## AI Quantitative Outsourcing, Consulting & Engineering Services
 
-- [Services & Collaboration](https://k2j.net/#services): Direct offerings from Justin & K2J — turnkey solutions with full source code, plus AI quantitative finance consulting and engineering delivery for **private funds**, **family offices**, and **asset managers**:
+- [Services & Collaboration](https://k2j.net/#services): Independent AI architecture reviews, custom development and private deployment for **private funds**, **asset managers** and **family offices**.
   - **Flagship Solution & Full Source Code — Decision-Grade Agentic Research & Risk Intelligence Platform**: Turnkey workbench directly outputting fully traceable, IC- and compliance-audit-ready due diligence memos, risk assessments, and alternative-asset look-through reports across four core layers:
     - *Audit-Ready Investment Memo & Risk Intelligence Engine*
     - *Compliance-Ready, Governed Agentic Foundation*
@@ -47,7 +47,7 @@
 
 - **Author**: Justin (AI Systems Architect & Quant Trader)
 - **Experience**: 20+ years in enterprise technology architecture (Dell, Microsoft, IBM, private funds)
-- **Profile & Contact**: Open to turnkey platform licensing (full source code), advisory, outsourcing/engineering engagements for private funds, family offices, and asset managers, and strategic collaborations seeking dual expertise in AI engineering and quantitative markets.
+- **Profile & Contact**: Ask Justin about an architecture review, a workbench demonstration, research licensing or joint development. A hypothetical example is enough to start a discussion.
 - **Email**: contact@k2j.net
 - **X (Twitter)**: https://x.com/K2jTrade
 - **LinkedIn**: https://www.linkedin.com/in/justin-k2j

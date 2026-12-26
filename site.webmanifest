@@ -1,7 +1,7 @@
 {
   "name": "K2J AI Quantitative Lab",
   "short_name": "K2J Quant",
-  "description": "Daily US equities multi-factor & options flow/volatility anomaly research, plus the Decision-Grade Agentic Research & Risk Intelligence Platform (full source code) and institutional AI services for private funds, family offices, and asset managers.",
+  "description": "Daily US equity and options reports from K2J. Compare market breadth, sector trends, unusual options trades and expected moves around earnings.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

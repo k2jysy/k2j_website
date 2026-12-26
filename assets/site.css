@@ -610,7 +610,7 @@ html.lang-zh .nav-lang-toggle .lt-zh {
 }
 
 /* =========================================================================
- * 5. 非对称 7:5 瑞士机构首屏
+ * 5. 双日报首屏
  * ========================================================================= */
 .hero {
   background: var(--bg);
@@ -629,9 +629,7 @@ html.lang-zh .nav-lang-toggle .lt-zh {
 .hero-main {
   grid-column: span 7;
   padding-right: clamp(24px, 4vw, 56px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  align-self: center;
 }
 
 .hero-eyebrow {
@@ -684,7 +682,7 @@ html[lang="zh-Hant"] .hero-title em {
   line-height: 1.72;
   color: var(--ink-secondary);
   max-width: 58ch;
-  margin: 0 0 32px;
+  margin: 0 0 22px;
   animation: riseIn 0.48s var(--ease-editorial) 0.12s both;
 }
 
@@ -692,77 +690,90 @@ html.lang-zh .hero-lede {
   font-size: 15px;
   line-height: 1.85;
   max-width: 48ch;
+  text-wrap: balance;
 }
 
 .hero-actions {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  flex-wrap: wrap;
-  padding-top: 6px;
-  animation: riseIn 0.48s var(--ease-editorial) 0.18s both;
-}
-
-.hero-stack-note {
-  margin: 28px 0 0;
-  padding-top: 16px;
-  border-top: 1px solid var(--rule);
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  line-height: 1.65;
-  color: var(--ink-muted);
-  max-width: 66ch;
-}
-
-/* 右侧 5 列：每日研报派发台账 */
-.hero-ledger {
-  grid-column: span 5;
-  border-left: 1px solid var(--rule);
-  padding-left: clamp(24px, 3.6vw, 44px);
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
-.ledger-header {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  padding-bottom: 14px;
-  border-bottom: 1px solid var(--rule-strong);
+  max-width: 560px;
 }
 
-.ledger-kicker {
-  font-family: var(--font-mono);
-  font-size: 11px;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-muted);
+.hero-actions .btn-primary {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2px 10px;
+  padding: 12px 18px;
+  line-height: 1.5;
+}
+
+.hero-actions .arrow {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  font-size: 19px;
 }
 
 .ledger-date {
   font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 11.5px;
+  font-size: 12px;
+  letter-spacing: 0.07em;
+  color: var(--vault-accent);
+}
+
+.hero-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+  margin-top: 10px;
+}
+
+.hero-resources .text-link {
+  font-size: 13px;
+}
+
+.research-capabilities {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+  color: var(--ink-secondary);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.research-capabilities li {
+  padding: 10px 0;
+  border-top: 1px solid var(--rule);
+  text-wrap: balance;
+}
+
+.research-capabilities strong {
   color: var(--accent);
-  font-weight: 500;
+  font-weight: 600;
+}
+
+html.lang-zh .research-capabilities strong {
+  margin-right: 0.75em;
+}
+
+/* 现货与期权日报的阅读重点 */
+.hero-ledger {
+  grid-column: span 5;
+  border-left: 1px solid var(--rule);
+  padding-left: clamp(24px, 3.6vw, 44px);
+  align-self: center;
 }
 
 .dispatch-row {
-  padding: 18px 0;
-  border-bottom: 1px solid var(--rule);
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.dispatch-top {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
+.dispatch-row + .dispatch-row {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--rule);
 }
 
 .dispatch-code {
@@ -774,7 +785,8 @@ html.lang-zh .hero-lede {
 }
 
 .dispatch-title {
-  font-size: 15.5px;
+  text-wrap: balance;
+  font-size: 18px;
   font-weight: 600;
   margin: 2px 0 0;
   color: var(--ink);
@@ -794,34 +806,6 @@ html.lang-zh .hero-lede {
   gap: 8px;
   flex-wrap: wrap;
   padding-top: 4px;
-}
-
-.scope-matrix {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  padding-top: 18px;
-  gap: 16px 24px;
-}
-
-.scope-cell {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
-}
-
-.scope-num {
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 19px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
-  color: var(--ink);
-}
-
-.scope-label {
-  font-size: 12px;
-  color: var(--ink-muted);
-  line-height: 1.45;
 }
 
 /* =========================================================================
@@ -1097,7 +1081,7 @@ html.lang-zh .research-block-title {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--vault-rule);
   border-bottom: 1px solid var(--vault-rule);
-  margin: 34px 0 14px;
+  margin: 34px 0 48px;
 }
 
 .context-cell {
@@ -1108,15 +1092,11 @@ html.lang-zh .research-block-title {
 .context-cell:not(:first-child) { padding-left: 24px; }
 .context-cell:last-child { border-right: none; padding-right: 0; }
 
-.context-num {
-  display: block;
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 28px;
-  font-weight: 500;
-  color: var(--vault-ink);
-  letter-spacing: -0.02em;
-  margin-bottom: 6px;
+.context-heading {
+  margin: 0 0 8px;
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--vault-accent);
 }
 
 .context-text {
@@ -1124,14 +1104,6 @@ html.lang-zh .research-block-title {
   color: var(--vault-secondary);
   line-height: 1.58;
   margin: 0;
-}
-
-.context-footnote {
-  font-family: var(--font-mono);
-  font-size: 11.5px;
-  color: var(--vault-muted);
-  margin: 0 0 48px;
-  line-height: 1.6;
 }
 
 .flagship-split {
@@ -1251,7 +1223,7 @@ html.lang-zh .flagship-title {
   line-height: 1.66;
 }
 
-/* 客群对照（私募基金 vs 家族办公室） */
+/* 客群对照（美股与期权投研、多资产管理与风控） */
 .audience-split {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2036,8 +2008,16 @@ html.lang-zh .page-masthead-title {
 }
 
 /* =========================================================================
- * 13. 响应式收拢（<= 1024px / <= 768px / <= 540px）
+ * 13. 响应式收拢（<= 1024px / <= 768px / <= 480px）
  * ========================================================================= */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .nav-inner { gap: 12px; }
+  .nav-menu { gap: 16px; }
+  .brand-sep, .brand-descriptor { display: none; }
+  .hero-ledger { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+  .dispatch-row + .dispatch-row { margin: 0; padding: 0; border: 0; }
+}
+
 @media (max-width: 1024px) {
   .hero-main { grid-column: span 12; padding-right: 0; padding-bottom: 34px; }
   .hero-ledger {
@@ -2076,6 +2056,7 @@ html.lang-zh .page-masthead-title {
     padding: 22px 0 !important;
   }
   .module-cell:last-child { border-bottom: none !important; }
+  .flagship-split, .contact-grid { column-gap: 0; }
   .contact-profile, .contact-details { grid-column: span 12; }
 }
 
@@ -2086,7 +2067,10 @@ html.lang-zh .page-masthead-title {
   .nav-menu-btn { display: inline-flex; }
   .nav-lang-toggle { min-height: 44px; min-width: 44px; padding: 0 14px; }
 
-  .hero-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+  main#top > .hero { padding-block: 32px; }
+  .hero-eyebrow { text-wrap: balance; }
+  html.lang-en .hero-eyebrow { letter-spacing: 0.035em; }
+  .hero-resources { column-gap: 16px; }
   .btn-primary, .btn-vault, .btn-outline { width: 100%; min-height: 48px; }
   .text-link { justify-content: center; }
 
@@ -2125,21 +2109,26 @@ html.lang-zh .page-masthead-title {
   .fact-val { text-align: left; }
 }
 
-@media (max-width: 540px) {
-  .scope-matrix { grid-template-columns: 1fr; gap: 0; padding-top: 10px; }
-  .scope-cell {
-    flex-direction: row;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 12px;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--rule);
+@media (max-width: 480px) {
+  .hero-main { padding-bottom: 18px; }
+  .hero-eyebrow { margin-bottom: 14px; }
+  .hero-title { margin-bottom: 16px; }
+  .hero-actions { gap: 8px; }
+  .hero-actions .btn-primary {
+    grid-template-columns: 1fr auto;
+    padding: 10px 12px;
+    font-size: 13px;
+    gap: 3px;
   }
-  .scope-cell:last-child { border-bottom: none; }
-  .scope-label { text-align: right; }
+  .hero-actions .arrow { grid-row: 1; font-size: 15px; }
+  .hero-actions [data-lang] { grid-column: 1 / 3; }
+  .hero-actions .ledger-date { font-size: 11px; }
+  html.lang-en .hero-actions [data-lang] { text-wrap: balance; }
+  html.lang-zh .hero-title { font-size: clamp(1.7rem, 8.6vw, 2.3rem); }
 }
 
 /* =========================================================================
+ * 14./* =========================================================================
  * 14. 导读指南（guide.{en,zh}.html）与隐私政策（privacy.{en,zh}.html）专用组件
  * ========================================================================= */
 .guide-page .wrap,
